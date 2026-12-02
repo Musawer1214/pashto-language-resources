@@ -1,6 +1,6 @@
 {
   "version": "1.1.1",
-  "updated_on": "2026-11-14",
+  "updated_on": "2026-12-02",
   "resources": [
     {
       "id": "dataset-google-fleurs",
@@ -8152,6 +8152,42 @@
         "paper",
         "zenodo"
       ]
+    },
+    {
+      "id": "pushto-dictionary-1000-words",
+      "title": "Pushto Dictionary — 1,000-word Pashto lexicon sample",
+      "url": "https://huggingface.co/datasets/Aziz0346/pushto-dictionary-1000-words",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "summary": "CC BY 4.0 sample of 1,000 Pashto words with romanization, English and Urdu glosses, and part-of-speech tags, drawn from Pushto Dictionary; also archived on Zenodo (DOI 10.5281/zenodo.24692597).",
+      "primary_use": "Pashto NLP lexicon seed data",
+      "license": "CC BY 4.0",
+      "tasks": ["nlp", "lexicography", "machine-translation"],
+      "pashto_evidence": {
+        "evidence_text": "Dataset card explicitly describes a Pashto lexicon sample with Pashto headwords, romanization, and English/Urdu glosses.",
+        "evidence_url": "https://huggingface.co/datasets/Aziz0346/pushto-dictionary-1000-words",
+        "markers": ["Pashto", "پښتو"]
+      },
+      "tags": ["pashto", "lexicon", "dictionary", "dataset", "urdu", "english"]
+    },
+    {
+      "id": "pushto-dictionary",
+      "title": "Pushto Dictionary",
+      "url": "https://pushtodictionary.com/",
+      "category": "project",
+      "source": "other",
+      "status": "verified",
+      "summary": "Free online Pashto-English-Urdu dictionary with 126,232 entries, Kandahari and Peshawari IPA, 504,916 morphological inflections, and 29,557 proverbs.",
+      "primary_use": "Pashto lexicography and pronunciation reference",
+      "license": "Free to read; lexicon proprietary (bulk use on request); 1,000-word sample CC BY 4.0",
+      "tasks": ["lexicography", "nlp", "tts"],
+      "pashto_evidence": {
+        "evidence_text": "Site is a Pashto dictionary with Pashto headwords, dual-dialect IPA fields, inflections, and a proverb corpus.",
+        "evidence_url": "https://pushtodictionary.com/",
+        "markers": ["Pashto", "Pushto", "پښتو"]
+      },
+      "tags": ["pashto", "dictionary", "lexicon", "ipa", "proverbs"]
     }
   ]
 }
