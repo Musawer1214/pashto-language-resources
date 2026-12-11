@@ -1,6 +1,6 @@
 {
   "version": "1.1.1",
-  "updated_on": "2026-11-14",
+  "updated_on": "2026-12-11",
   "resources": [
     {
       "id": "dataset-google-fleurs",
@@ -8150,6 +8150,141 @@
       "tags": [
         "pashto",
         "paper",
+        "zenodo"
+      ]
+    },
+    {
+      "id": "candidate-hf-dataset-anwarosmani1-pashto-news-24k",
+      "title": "anwarosmani1/pashto-news-24k",
+      "url": "https://huggingface.co/datasets/anwarosmani1/pashto-news-24k",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
+      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
+        "evidence_url": "https://huggingface.co/datasets/anwarosmani1/pashto-news-24k",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "dataset"
+      ]
+    },
+    {
+      "id": "candidate-zenodo-paper-essential-skills-for-a-lexicographer-based-on-pashto-lexicography",
+      "title": "Essential Skills for a Lexicographer: Based on Pashto Lexicography",
+      "url": "https://zenodo.org/records/24845999",
+      "category": "paper",
+      "source": "zenodo",
+      "status": "verified",
+      "summary": "How Pashto dictionaries meet rules of modern lexicography? Lexicography is a division of linguistic working on recording and developing data of languages. Pashto is one of the languages which do not have many resources in lexicography. Most",
+      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
+        "evidence_url": "https://zenodo.org/records/24845999",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "paper",
+        "zenodo"
+      ]
+    },
+    {
+      "id": "candidate-hf-dataset-hussainshafiq-pashto-sft-mixture",
+      "title": "hussainshafiq/Pashto-SFT-Mixture",
+      "url": "https://huggingface.co/datasets/hussainshafiq/Pashto-SFT-Mixture",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
+      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
+        "evidence_url": "https://huggingface.co/datasets/hussainshafiq/Pashto-SFT-Mixture",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "dataset"
+      ]
+    },
+    {
+      "id": "candidate-hf-model-noor-khan-pashto-sentiment",
+      "title": "Noor-Khan/pashto-sentiment",
+      "url": "https://huggingface.co/Noor-Khan/pashto-sentiment",
+      "category": "model",
+      "source": "huggingface",
+      "status": "verified",
+      "summary": "Candidate model returned from Hugging Face search for Pashto.",
+      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
+        "evidence_url": "https://huggingface.co/Noor-Khan/pashto-sentiment",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "model"
+      ]
+    },
+    {
+      "id": "candidate-zenodo-dataset-pushto-dictionary-top-1-000-core-pashto-words-open-sample",
+      "title": "Pushto Dictionary — Top 1,000 Core Pashto Words (Open Sample)",
+      "url": "https://zenodo.org/records/24692597",
+      "category": "dataset",
+      "source": "zenodo",
+      "status": "verified",
+      "summary": "Pushto Dictionary (https://pushtodictionary.com) is a free online Pashto–English–Urdu dictionary launched on 15 November 2026. The full dictionary contains 126,232 entries (70,893 primary lemmas), 197,679 senses, 29,557 proverbs and 504,916",
+      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
+        "evidence_url": "https://zenodo.org/records/24692597",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "dataset",
+        "zenodo"
+      ]
+    },
+    {
+      "id": "candidate-zenodo-dataset-the-language-and-style-of-qiyomiddin-khodim-s-essays",
+      "title": "The Language and Style of Qiyomiddin Khodim's Essays",
+      "url": "https://zenodo.org/records/24220075",
+      "category": "dataset",
+      "source": "zenodo",
+      "status": "verified",
+      "summary": "This article examines the artistic language and style of the essays by Qiyomiddin Khodim, a prolific writer, poet, and public figure who made significant contributions to Pashto literature in the mid-twentieth century.",
+      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
+        "evidence_url": "https://zenodo.org/records/24220075",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "dataset",
         "zenodo"
       ]
     }
