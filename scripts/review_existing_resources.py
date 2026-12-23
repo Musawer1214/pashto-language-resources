@@ -21,6 +21,7 @@ import re
 import socket
 from dataclasses import dataclass
 from datetime import date, datetime, timezone
+from http.client import HTTPException
 from pathlib import Path
 from typing import Any
 from urllib.error import HTTPError, URLError
@@ -276,7 +277,9 @@ def _request_url(url: str, method: str, timeout: float) -> UrlProbe:
             content_sample=sample,
             hard_missing=exc.code in HARD_REMOVE_HTTP_CODES,
         )
-    except (URLError, TimeoutError, socket.timeout) as exc:
+    except (URLError, TimeoutError, socket.timeout, ConnectionError, HTTPException) as exc:
+        # Servers can close or interrupt an HTTP exchange without a status.
+        # These are inconclusive probes, not evidence that a resource is gone.
         return UrlProbe(uncertain_error=str(exc))
 
 

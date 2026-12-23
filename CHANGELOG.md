@@ -18,7 +18,7 @@ and this project uses semantic version tags with a fixed role per figure:
 - None yet.
 
 ### Fixed
-- None yet.
+- Treat interrupted HTTP connections during resource URL probes as inconclusive, preventing the daily sync from crashing on a transient disconnect.
 
 ## [v1.2.1] - 2026-02-22
 ### Added
