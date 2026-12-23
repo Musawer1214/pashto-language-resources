@@ -1,6 +1,8 @@
 from datetime import date
+from http.client import RemoteDisconnected
 
 import scripts.promote_candidates as promote_module
+import scripts.review_existing_resources as review_module
 from scripts.promote_candidates import PLACEHOLDER_PRIMARY_USE, promote_candidates
 from scripts.review_existing_resources import UrlProbe
 
@@ -264,3 +266,41 @@ def test_promote_candidates_can_allow_review_confidence_entries() -> None:
 
     assert len(promoted) == 1
     assert stats["needs_review"] == 0
+
+
+def test_promote_candidates_continues_after_remote_disconnect(monkeypatch) -> None:
+    catalog = _catalog()
+    pending = {
+        "candidates": [
+            _candidate(rid="dataset-disconnected", title="Pashto Disconnected", url="https://example.org/disconnected"),
+            _candidate(rid="dataset-available", title="Pashto Available", url="https://example.org/available"),
+        ]
+    }
+
+    def urlopen(request, timeout):
+        if request.full_url.endswith("/disconnected"):
+            raise RemoteDisconnected("Remote end closed connection without response")
+
+        class Response:
+            status = 200
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *_args):
+                return None
+
+            def geturl(self):
+                return request.full_url
+
+            def read(self, _size):
+                return b"Pashto dataset"
+
+        return Response()
+
+    monkeypatch.setattr(review_module, "urlopen", urlopen)
+
+    promoted, stats = promote_candidates(catalog, pending, verify_urls=True)
+
+    assert "dataset-available" in {resource["id"] for resource in promoted}
+    assert stats["unavailable"] == 0

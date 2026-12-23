@@ -1,4 +1,9 @@
-from scripts.review_existing_resources import UrlProbe, review_resources
+from http.client import BadStatusLine, RemoteDisconnected
+
+import pytest
+
+import scripts.review_existing_resources as review_module
+from scripts.review_existing_resources import UrlProbe, probe_resource_url, review_resources
 
 
 def _resource(*, rid: str, title: str, url: str) -> dict:
@@ -198,3 +203,24 @@ def test_review_resources_removes_github_profile_candidate() -> None:
     assert report["removed"] == 1
     assert updated["resources"] == []
     assert any("profile/config repository" in reason for reason in report["removals"][0]["reasons"])
+
+
+@pytest.mark.parametrize(
+    "network_error",
+    [
+        RemoteDisconnected("Remote end closed connection without response"),
+        ConnectionResetError("Connection reset by peer"),
+        BadStatusLine("Invalid HTTP response"),
+    ],
+)
+def test_probe_resource_url_classifies_interrupted_http_as_inconclusive(monkeypatch, network_error) -> None:
+    def disconnected(*_args, **_kwargs):
+        raise network_error
+
+    monkeypatch.setattr(review_module, "urlopen", disconnected)
+
+    probe = probe_resource_url("https://example.org/pashto", 1)
+
+    assert probe.uncertain_error == str(network_error)
+    assert probe.status_code is None
+    assert not probe.hard_missing
