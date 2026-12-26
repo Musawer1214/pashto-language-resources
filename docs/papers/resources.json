@@ -1,6 +1,6 @@
 {
   "generated_on": "2026-12-26T00:00:00Z",
-  "count": 185,
+  "count": 181,
   "resources": [
     {
       "id": "paper-s2-psocr-lmm-pashto",
@@ -282,37 +282,6 @@
       "quality_flags": [
         "generic_summary"
       ]
-    },
-    {
-      "id": "paper-arxiv-from-scarcity-to-scale-pashto-common-voice",
-      "title": "From Scarcity to Scale: A Release-Level Analysis of the Pashto Common Voice Dataset",
-      "url": "http://arxiv.org/abs/2602.14062v1",
-      "category": "paper",
-      "source": "arxiv",
-      "status": "verified",
-      "review_state": "verified",
-      "suggested_tasks": [],
-      "summary": "Research paper analyzing Pashto Common Voice releases and dataset scaling characteristics.",
-      "primary_use": "ASR data quality and release trend reference",
-      "tasks": [
-        "asr",
-        "benchmarking"
-      ],
-      "tags": [
-        "pashto",
-        "paper",
-        "arxiv",
-        "asr",
-        "common-voice"
-      ],
-      "evidence_text": "Matched by Pashto marker in paper title from arXiv query results.",
-      "evidence_url": "http://arxiv.org/abs/2602.14062v1",
-      "markers": [
-        "pashto"
-      ],
-      "signal_origin": "direct",
-      "direct_pashto_signal": true,
-      "quality_flags": []
     },
     {
       "id": "paper-arxiv-tuning-traditional-pashto-text-classification",
@@ -2561,25 +2530,26 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
-      "summary": "How Pashto dictionaries meet rules of modern lexicography? Lexicography is a division of linguistic working on recording and developing data of languages. Pashto is one of the languages which do not have many resources in lexicography. Most",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
-      "tasks": [],
+      "summary": "Study of Pashto dictionaries and the skills involved in compiling them.",
+      "primary_use": "Compare lexicographic methods.",
+      "tasks": [
+        "lexicography",
+        "dictionary"
+      ],
       "tags": [
         "pashto",
         "candidate",
         "paper"
       ],
-      "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
-      "evidence_url": "https://www.semanticscholar.org/paper/8fc45aa567cb78713e2fef41d5e748e8ee1d8470",
+      "evidence_text": "The abstract explicitly discusses Pashto dictionaries.",
+      "evidence_url": "https://zenodo.org/records/24845999",
       "markers": [
         "pashto"
       ],
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "placeholder_primary_use",
-        "missing_tasks"
+        "automated_discovery"
       ]
     },
     {
@@ -2867,12 +2837,13 @@
       "source": "datacite",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [
-        "ocr"
+      "suggested_tasks": [],
+      "summary": "A synthetic Pashto OCR dataset and an evaluation of vision-language models on 10,000 images.",
+      "primary_use": "Compare printed Pashto OCR systems.",
+      "tasks": [
+        "ocr",
+        "benchmarking"
       ],
-      "summary": "This paper evaluates the performance of Large Multimodal Models (LMMs) on Optical Character Recognition (OCR) in the low-resource Pashto language. Natural Language Processing (NLP) in Pashto faces several challenges due to the cursive natur",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
-      "tasks": [],
       "tags": [
         "pashto",
         "candidate",
@@ -2887,41 +2858,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "placeholder_primary_use",
-        "missing_tasks"
-      ]
-    },
-    {
-      "id": "candidate-arxiv-psocr-benchmarking-large-multimodal-models-for-optical-character-recognition-in-",
-      "title": "PsOCR: Benchmarking Large Multimodal Models for Optical Character Recognition in Low-resource Pashto Language",
-      "url": "http://arxiv.org/abs/2505.10055v2",
-      "category": "paper",
-      "source": "arxiv",
-      "status": "verified",
-      "review_state": "automated_verified",
-      "suggested_tasks": [
-        "ocr"
-      ],
-      "summary": "This paper evaluates the performance of Large Multimodal Models (LMMs) on Optical Character Recognition (OCR) in the low-resource Pashto language. Natural Language Processing (NLP) in Pashto faces several challenges due to the cursive natur",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
-      "tasks": [],
-      "tags": [
-        "pashto",
-        "candidate",
-        "paper"
-      ],
-      "evidence_text": "Matched by Pashto marker in paper title from arXiv query results.",
-      "evidence_url": "http://arxiv.org/abs/2505.10055v2",
-      "markers": [
-        "pashto"
-      ],
-      "signal_origin": "direct",
-      "direct_pashto_signal": true,
-      "quality_flags": [
-        "automated_discovery",
-        "placeholder_primary_use",
-        "missing_tasks"
+        "automated_discovery"
       ]
     },
     {
@@ -4138,37 +4075,6 @@
       ],
       "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
       "evidence_url": "https://zenodo.org/records/18809719",
-      "markers": [
-        "pashto"
-      ],
-      "signal_origin": "direct",
-      "direct_pashto_signal": true,
-      "quality_flags": [
-        "automated_discovery",
-        "placeholder_primary_use",
-        "missing_tasks"
-      ]
-    },
-    {
-      "id": "candidate-datacite-paper-linguistics-imperialism-and-the-hegemonic-influence-english-on-modern-pashto-lan",
-      "title": "Linguistics Imperialism and The Hegemonic Influence English On Modern Pashto Language",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.18809719",
-      "category": "paper",
-      "source": "datacite",
-      "status": "verified",
-      "review_state": "automated_verified",
-      "suggested_tasks": [],
-      "summary": "Candidate record returned from DataCite DOI search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
-      "tasks": [],
-      "tags": [
-        "pashto",
-        "candidate",
-        "paper",
-        "datacite"
-      ],
-      "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
-      "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.18809719",
       "markers": [
         "pashto"
       ],
@@ -5610,61 +5516,35 @@
       ]
     },
     {
-      "id": "candidate-zenodo-paper-essential-skills-for-a-lexicographer-based-on-pashto-lexicography",
-      "title": "Essential Skills for a Lexicographer: Based on Pashto Lexicography",
-      "url": "https://zenodo.org/records/24845999",
+      "id": "candidate-zenodo-dataset-the-language-and-style-of-qiyomiddin-khodim-s-essays",
+      "title": "The Language and Style of Qiyomiddin Khodim's Essays",
+      "url": "https://zenodo.org/records/24220075",
       "category": "paper",
       "source": "zenodo",
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
-      "summary": "How Pashto dictionaries meet rules of modern lexicography? Lexicography is a division of linguistic working on recording and developing data of languages. Pashto is one of the languages which do not have many resources in lexicography. Most",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "license": "cc-by-4.0",
+      "license_url": "https://zenodo.org/records/24220075",
+      "summary": "An analysis of style in Qiyomiddin Khodim’s Pashto essays.",
+      "primary_use": "Study Pashto literary prose.",
+      "tasks": [
+        "literature"
+      ],
       "tags": [
         "pashto",
-        "paper",
+        "dataset",
         "zenodo"
       ],
       "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
-      "evidence_url": "https://zenodo.org/records/24845999",
+      "evidence_url": "https://zenodo.org/records/24220075",
       "markers": [
         "pashto"
       ],
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "missing_tasks"
-      ]
-    },
-    {
-      "id": "candidate-zenodo-paper-from-macaulay-s-codifications-to-the-adaptation-of-laws-order-of-1947-and-the-pe",
-      "title": "From Macaulay's codifications to the Adaptation of Laws Order of 1947 and the persistence of English forms",
-      "url": "https://zenodo.org/records/25197070",
-      "category": "paper",
-      "source": "zenodo",
-      "status": "verified",
-      "review_state": "automated_verified",
-      "suggested_tasks": [],
-      "summary": "The law administered in Pakistan in 1998 is recognisably the law assembled for British India between the 1830s and the first decade of the twentieth century, retained after partition by a series of adaptation orders and rewritten only in fr",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
-      "tags": [
-        "pashto",
-        "paper",
-        "zenodo"
-      ],
-      "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
-      "evidence_url": "https://zenodo.org/records/25197070",
-      "markers": [
-        "pashto"
-      ],
-      "signal_origin": "direct",
-      "direct_pashto_signal": true,
-      "quality_flags": [
-        "automated_discovery",
-        "missing_tasks"
+        "automated_discovery"
       ]
     },
     {
@@ -5675,12 +5555,13 @@
       "source": "arxiv",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [
-        "asr"
+      "suggested_tasks": [],
+      "summary": "Compares recognition errors on read and unscripted Pashto speech across varieties.",
+      "primary_use": "Compare FLEURS results with spontaneous speech.",
+      "tasks": [
+        "asr",
+        "benchmarking"
       ],
-      "summary": "Published Pashto speech recognition results come from read speech or broadcast news, and a single word error rate (WER) mixes several error sources. We evaluate eleven systems (four multilingual models, seven Pashto fine-tunes) on FLEURS re",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
       "tags": [
         "pashto",
         "paper"
@@ -5693,8 +5574,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "missing_tasks"
+        "automated_discovery"
       ]
     }
   ]

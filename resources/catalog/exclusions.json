@@ -1,0 +1,67 @@
+[
+  {
+    "id": "paper-arxiv-from-scarcity-to-scale-pashto-common-voice",
+    "url": "http://arxiv.org/abs/2602.14062v1",
+    "reason": "Alternate source or version of a catalog entry."
+  },
+  {
+    "id": "candidate-zenodo-dataset-smajram-a-large-scale-synthetic-ocr-dataset-for-punjabi-shahmukhi-perso-arabic-s",
+    "url": "https://zenodo.org/records/15868719",
+    "reason": "No dedicated Pashto subset established. Confirm the original language inventory before inclusion."
+  },
+  {
+    "id": "candidate-dataverse-dataset-trad-arabic-french-parallel-text-newsgroup",
+    "url": "https://hdl.handle.net/11272.1/AB2/0DET8M",
+    "reason": "No dedicated Pashto subset established. Confirm the original language inventory before inclusion."
+  },
+  {
+    "id": "candidate-dataverse-dataset-trad-arabic-french-parallel-text-newswire",
+    "url": "https://doi.org/10.35111/Z1WG-9X78",
+    "reason": "No dedicated Pashto subset established. Confirm the original language inventory before inclusion."
+  },
+  {
+    "id": "candidate-dataverse-dataset-trad-chinese-french-parallel-text-blog",
+    "url": "https://hdl.handle.net/11272.1/AB2/ATYE6I",
+    "reason": "No dedicated Pashto subset established. Confirm the original language inventory before inclusion."
+  },
+  {
+    "id": "candidate-dataverse-dataset-trad-chinese-french-parallel-text-broadcast-news",
+    "url": "https://doi.org/10.35111/7FW4-EV85",
+    "reason": "No dedicated Pashto subset established. Confirm the original language inventory before inclusion."
+  },
+  {
+    "id": "candidate-datacite-project-negation-in-pashto",
+    "url": "https://zenodo.org/doi/10.5281/zenodo.18233956",
+    "reason": "Alternate source or version of a catalog entry."
+  },
+  {
+    "id": "candidate-arxiv-psocr-benchmarking-large-multimodal-models-for-optical-character-recognition-in-",
+    "url": "http://arxiv.org/abs/2505.10055v2",
+    "reason": "Alternate source or version of a catalog entry."
+  },
+  {
+    "id": "candidate-datacite-project-hindko-language-historical-origin-linguistic-structure-sociolinguistic-role-and-",
+    "url": "https://zenodo.org/doi/10.5281/zenodo.18765319",
+    "reason": "Alternate source or version of a catalog entry."
+  },
+  {
+    "id": "candidate-datacite-paper-linguistics-imperialism-and-the-hegemonic-influence-english-on-modern-pashto-lan",
+    "url": "https://zenodo.org/doi/10.5281/zenodo.18809719",
+    "reason": "Alternate source or version of a catalog entry."
+  },
+  {
+    "id": "candidate-zenodo-paper-essential-skills-for-a-lexicographer-based-on-pashto-lexicography",
+    "url": "https://zenodo.org/records/24845999",
+    "reason": "Alternate source or version of a catalog entry."
+  },
+  {
+    "id": "candidate-zenodo-paper-from-macaulay-s-codifications-to-the-adaptation-of-laws-order-of-1947-and-the-pe",
+    "url": "https://zenodo.org/records/25197070",
+    "reason": "No dedicated Pashto subset established. Confirm the original language inventory before inclusion."
+  },
+  {
+    "id": "candidate-zenodo-dataset-pushto-dictionary-top-1-000-core-pashto-words-open-sample",
+    "url": "https://zenodo.org/records/25469680",
+    "reason": "Alternate source or version of a catalog entry."
+  }
+]
