@@ -41,7 +41,7 @@ ALLOWED_SOURCES = {
 ALLOWED_STATUS = {"verified", "candidate"}
 ALLOWED_CATALOG_FIELDS = {"version", "updated_on", "resources"}
 OPTIONAL_RESOURCE_FIELDS = {
-    "license", "tasks", "license_url", "dialect", "script", "domain", "access_type", "review"
+    "license", "tasks", "license_url", "dialect", "script", "domain", "access_type", "review", "authors", "year", "concept"
 }
 ALLOWED_RESOURCE_FIELDS = {
     "id",
@@ -60,7 +60,7 @@ ALLOWED_EVIDENCE_FIELDS = {"evidence_text", "evidence_url", "markers"}
 RESOURCE_ID_RE = re.compile(r"^[a-z0-9][a-z0-9._-]*$")
 STRICT_PASHTO_CATEGORIES = {"model", "paper", "tool", "code", "project"}
 PASHTO_PUSHTO_WORD_RE = re.compile(r"(?<![a-z0-9])pushto(?![a-z0-9])")
-PASHTO_CODE_RE = re.compile(r"\b(ps(_af)?|pus|pbt[_-]?arab)\b")
+PASHTO_CODE_RE = re.compile(r"\b(ps(_af)?|pus|pbt(?:[_-]?arab)?|pbu|pst|ps_pk)\b")
 
 
 def _load_json(path: Path) -> dict[str, Any]:

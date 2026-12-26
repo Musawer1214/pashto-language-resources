@@ -7,9 +7,13 @@ Usage:
 
 from __future__ import annotations
 
+if __package__:
+    from .catalog_identity import canonical_url as _canonical_url
+else:
+    from catalog_identity import canonical_url as _canonical_url
+
 import argparse
 import json
-import re
 from datetime import date
 from pathlib import Path
 from typing import Any
@@ -31,16 +35,6 @@ except ModuleNotFoundError:
 
 
 AUTO_PROMOTED_PRIMARY_USE = "Cataloged Pashto resource discovered through the automated intake pipeline."
-def _canonical_url(value: str) -> str:
-    paper = re.fullmatch(
-        r"https?://(?:www\.)?arxiv\.org/(?:abs|pdf)/(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?/?(?:[?#].*)?",
-        value, re.I,
-    )
-    if paper:
-        return "https://arxiv.org/abs/" + paper[1]
-    return value.rstrip("/")
-
-
 def _normalized_tasks(value: Any) -> list[str]:
     if isinstance(value, list):
         return [item for item in value if isinstance(item, str) and item.strip()]

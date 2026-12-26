@@ -13,7 +13,10 @@ def test_daily_limit_and_replay():
     catalog = {"resources": [old.copy()]}
     feed = {"candidates": [paper(i) for i in range(7)]}
     def get(url):
-        return paper(int(url[-3]))["title"].encode()
+        title = paper(int(url[-1]))["title"]
+        return (f'<meta name="citation_title" content="{title}">'
+                '<meta name="citation_author" content="Researcher">'
+                '<meta name="citation_date" content="2026/01/01">').encode()
     assert len(update(catalog, feed, (), get)) == 5
     assert catalog["resources"][0] == old
     assert len(update(catalog, feed, (), get)) == 2
@@ -35,7 +38,7 @@ def test_card_requirements():
     name = "group/Pashto-ASR"
     feed = {"candidates": [dict(paper(), title=name, category="model", source="huggingface",
                                 url="https://huggingface.co/" + name)]}
-    card = dict(id=name, private=False, gated=False, siblings=[{"rfilename":"model.safetensors"}],
+    card = dict(id=name, private=False, gated=False, siblings=[{"rfilename":"model.safetensors"}, {"rfilename":"config.json"}],
                 cardData={"language":["ps"],"license":"mit"}, pipeline_tag="automatic-speech-recognition")
     def run(**changes):
         return update({"resources":[]}, feed, (), lambda _: json.dumps(dict(card, **changes)).encode())

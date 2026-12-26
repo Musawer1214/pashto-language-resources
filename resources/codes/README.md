@@ -6,6 +6,7 @@ _Tip: check the linked evidence and original terms before reuse. Inclusion can b
 
 | Resource | Link | Pashto Evidence | Primary Use |
 |---|---|---|---|
+| Jawadnoori1718/PashtoBench | [github](https://github.com/Jawadnoori1718/PashtoBench) | [Pashto usage documented in the README with source files and a declared license. (`pashto`)](https://github.com/Jawadnoori1718/PashtoBench) | Explore native-authored Pashto evaluation tasks. |
 | LGUG2Z/tashkil | [github](https://github.com/LGUG2Z/tashkil) | [Repository metadata (name/description/topics) includes Pashto markers. (`pashto`)](https://github.com/LGUG2Z/tashkil) | Automated discovery entry for Pashto resource tracking. |
 | mrychlik/worldly-ocr | [github](https://github.com/mrychlik/worldly-ocr) | [Repository metadata (name/description/topics) includes Pashto markers. (`pashto`)](https://github.com/mrychlik/worldly-ocr) | Automated discovery entry for Pashto resource tracking. |
 | nlpashto Toolkit | [github](https://github.com/ijazul-haq/nlpashto) | [Repository name and description explicitly identify a Pashto NLP toolkit. (`Pashto`, `NLP`)](https://api.github.com/repos/ijazul-haq/nlpashto) | Pashto NLP code integration and experimentation |

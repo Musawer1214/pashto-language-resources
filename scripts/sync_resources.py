@@ -10,7 +10,14 @@ Usage:
 
 from __future__ import annotations
 
+if __package__:
+    from .catalog_identity import canonical_url as _canonical_url
+else:
+    from catalog_identity import canonical_url as _canonical_url
+
 import argparse
+import hashlib
+from functools import lru_cache
 import json
 import re
 import socket
@@ -51,7 +58,7 @@ BLOCKING_REMOVAL_REASON_MARKERS = (
     "personal",
     "generic web page",
 )
-PASHTO_QUERY_TERMS = ["pashto", "pukhto", "pushto", "pakhto"]
+PASHTO_QUERY_TERMS = ["pashto", "pukhto", "pushto", "pakhto", "پښتو", "پشتو"]
 PASHTO_TEXT_MARKERS = ("pashto", "pukhto", "pushto", "pakhto")
 PASHTO_SCRIPT_MARKERS = ("پښتو", "پشتو")
 PASHTO_WORD_RE = re.compile(
@@ -62,19 +69,16 @@ PASHTO_CAMEL_RE = re.compile(
     r"(?<![A-Za-z0-9])(pashto|pukhto|pakhto)(?=[A-Z])",
     re.IGNORECASE,
 )
-PASHTO_CODE_RE = re.compile(r"\b(ps(_af)?|pus|pbt[_-]?arab)\b", re.IGNORECASE)
+PASHTO_CODE_RE = re.compile(r"\b(ps(_af)?|pus|pbt(?:[_-]?arab)?|pbu|pst|ps_pk)\b", re.IGNORECASE)
 LOW_SIGNAL_RE = re.compile(r"(^|[-_/ ])(test|tmp|trial|scratch)([-_/ ]|$)", re.IGNORECASE)
 
 
 def _slug(value: str) -> str:
+    original = value
     value = value.lower()
     value = re.sub(r"[^a-z0-9]+", "-", value)
     value = re.sub(r"-+", "-", value).strip("-")
-    return value[:80] if value else "resource"
-
-
-def _canonical_url(value: str) -> str:
-    return value.rstrip("/")
+    return value[:80] if value else "resource-" + hashlib.sha256(original.encode()).hexdigest()[:16]
 
 
 def _contains_pashto_marker(value: str) -> bool:
@@ -92,7 +96,12 @@ def _contains_pashto_marker(value: str) -> bool:
 
 
 def _is_pashto_centric(*values: str) -> bool:
-    return any(_contains_pashto_marker(value) for value in values)
+    if any(_contains_pashto_marker(value) for value in values):
+        return True
+    # Regional references are leads for reviewers only, never sufficient for publication.
+    text = " ".join(values).casefold()
+    return bool(re.search(r"\b(orakzai|waziri|kandahari|yousafzai|yusufzai|afridi|khattak)\b", text)
+                and re.search(r"\b(dialect|language|grammar|speech|phonology|linguistics)\b", text))
 
 
 def _is_low_signal_name(value: str) -> bool:
@@ -165,6 +174,7 @@ def _retry_delay(attempt: int, retry_after: str | None = None) -> float:
     return min(2 ** (attempt - 1), 30.0)
 
 
+@lru_cache(maxsize=12)
 def _fetch_bytes(
     url: str,
     *,
@@ -173,6 +183,8 @@ def _fetch_bytes(
     source_name: str = "remote",
 ) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    if source_name in ("semantic-scholar", "dataverse"):
+        req.add_header("Accept", "application/json")
     last_exc: BaseException | None = None
 
     for attempt in range(1, MAX_FETCH_RETRIES + 1):
@@ -181,6 +193,10 @@ def _fetch_bytes(
                 return response.read()
         except HTTPError as exc:
             last_exc = exc
+            if exc.code == 429:
+                wait = _parse_retry_after_seconds(exc.headers.get("Retry-After"))
+                if (wait and wait > 30) or (source_name == "semantic-scholar" and attempt >= 2):
+                    raise
             if exc.code in RETRYABLE_HTTP_CODES and attempt < MAX_FETCH_RETRIES:
                 delay = _retry_delay(attempt, exc.headers.get("Retry-After"))
                 print(
@@ -271,14 +287,14 @@ def _candidate(
     }
 
 
-def fetch_huggingface(kind: str, limit: int) -> list[dict[str, Any]]:
+def fetch_huggingface(kind: str, limit: int, existing=None) -> list[dict[str, Any]]:
     if kind not in {"datasets", "models"}:
         return []
 
     combined: dict[str, dict[str, Any]] = {}
     errors: list[str] = []
     for term in PASHTO_QUERY_TERMS:
-        query = urllib.parse.urlencode({"search": term, "limit": str(limit)})
+        query = urllib.parse.urlencode({"search": term, "limit": str(min(100, limit * 4)), "sort": "lastModified", "direction": "-1"})
         url = f"https://huggingface.co/api/{kind}?{query}"
         try:
             payload = _fetch_json(url, source_name=f"huggingface-{kind}")
@@ -291,20 +307,30 @@ def fetch_huggingface(kind: str, limit: int) -> list[dict[str, Any]]:
                 continue
             combined[repo_id] = item
 
+    if existing is not None:
+        try:
+            for item in _fetch_json(f"https://huggingface.co/api/{kind}?filter=ps&sort=lastModified&direction=-1&limit=30",
+                                    source_name=f"huggingface-{kind}"):
+                if item.get("id"):
+                    combined[item["id"]] = item
+        except (OSError, ValueError, RuntimeError) as exc:
+            print(f"[warn] language tag discovery unavailable: {exc}")
     if not combined and errors:
         raise RuntimeError("; ".join(errors))
-
     category = "dataset" if kind == "datasets" else "model"
     out: list[dict[str, Any]] = []
     for item in combined.values():
         repo_id = item.get("id") or item.get("modelId")
         if not repo_id:
             continue
-        if not _is_pashto_centric(repo_id):
+        language_tags = item.get("tags") or []
+        if not _is_pashto_centric(repo_id) and not {"ps", "pus", "pbt", "pbu", "pst"}.intersection(language_tags):
             continue
         if _is_low_signal_name(repo_id):
             continue
         repo_url = f"https://huggingface.co/{'datasets/' if kind == 'datasets' else ''}{repo_id}"
+        if existing and _canonical_url(repo_url) in existing:
+            continue
         rid = f"candidate-hf-{kind[:-1]}-{_slug(repo_id)}"
         out.append(
             _candidate(
@@ -671,7 +697,7 @@ def fetch_crossref_papers(limit: int) -> list[dict[str, Any]]:
 
         doi = (item.get("DOI") or "").strip()
         paper_url = (item.get("URL") or "").strip()
-        if not paper_url and doi:
+        if doi:
             paper_url = f"https://doi.org/{doi}"
         if not paper_url:
             continue
@@ -787,6 +813,8 @@ def fetch_dataverse_datasets(limit: int) -> list[dict[str, Any]]:
             payload = _fetch_json(url, timeout=30.0, source_name="dataverse")
         except Exception as exc:  # noqa: BLE001
             errors.append(f"{term}: {exc}")
+            if isinstance(exc, HTTPError) and exc.code in (401, 403, 429):
+                break
             continue
         for item in payload.get("data", {}).get("items", []):
             key = str(item.get("global_id") or item.get("identifier") or item.get("url") or "").strip()
@@ -910,6 +938,8 @@ def fetch_datacite_records(limit: int) -> list[dict[str, Any]]:
         else:
             category = "project"
 
+        if category == "paper" and doi and not record_url.startswith(("https://arxiv.org/", "http://arxiv.org/")):
+            record_url = f"https://doi.org/{doi}"
         rid = f"candidate-datacite-{category}-{_slug(title)}"
         summary = description_blob or "Candidate record returned from DataCite DOI search for Pashto."
         out.append(
@@ -942,18 +972,8 @@ def fetch_arxiv(limit: int) -> list[dict[str, Any]]:
         try:
             xml_text = _fetch_text(url, timeout=30.0, source_name="arxiv")
         except Exception as exc:  # noqa: BLE001
-            if not _is_ssl_cert_error(exc):
-                errors.append(f"{term}: {exc}")
-                continue
-            # arXiv occasionally fails cert chain validation in some runner images.
-            insecure_context = ssl._create_unverified_context()
-            print("[warn] arxiv SSL verification failed; retrying with unverified TLS context")
-            xml_text = _fetch_text(
-                url,
-                timeout=30.0,
-                ssl_context=insecure_context,
-                source_name="arxiv",
-            )
+            errors.append(f"{term}: {exc}")
+            continue
         roots.append(ET.fromstring(xml_text))
 
     if not roots and errors:
@@ -1016,6 +1036,8 @@ def fetch_semantic_scholar(limit: int) -> list[dict[str, Any]]:
             )
         except Exception as exc:  # noqa: BLE001
             errors.append(f"{term}: {exc}")
+            if isinstance(exc, HTTPError) and exc.code in (401, 403, 429):
+                break
             continue
         for item in payload.get("data", []):
             title = (item.get("title") or "").strip()
@@ -1193,8 +1215,8 @@ def main() -> int:
 
     fetch_steps = [
         ("kaggle-datasets", lambda: fetch_kaggle_datasets(args.limit)),
-        ("huggingface-datasets", lambda: fetch_huggingface("datasets", args.limit)),
-        ("huggingface-models", lambda: fetch_huggingface("models", args.limit)),
+        ("huggingface-datasets", lambda: fetch_huggingface("datasets", args.limit, existing_urls | blocked_urls)),
+        ("huggingface-models", lambda: fetch_huggingface("models", args.limit, existing_urls | blocked_urls)),
         ("huggingface-spaces", lambda: fetch_huggingface_spaces(args.limit)),
         ("github-repositories", lambda: fetch_github_pashto_repos(args.limit)),
         ("gitlab-projects", lambda: fetch_gitlab_pashto_projects(args.limit)),

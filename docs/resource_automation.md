@@ -4,11 +4,33 @@ This project uses automation to keep Pashto, Pukhto, and Pushto AI resources cur
 
 ## Daily publishing
 
-At 04:00 UTC (09:00 Pakistan time) GitHub Actions checks for new resources. The start may be delayed. The daily job can merge up to five additions from its own run on main. It cannot approve community PRs or delete existing records. No qualifying records means no PR.
+At 04:00 UTC (09:00 Pakistan time) GitHub Actions runs discovery. It may start later. A daily PR can refresh the health report alone or append up to five checked entries. Scheduled runs never edit prior records or accept community PRs. They run repository tests and compare the exact base and head commits before merging.
 
-- arXiv papers must mention Pashto and a recognized topic in the title. The published title is checked again.
-- Hugging Face models and datasets need a Pashto repository name, a public ungated card tagged ps, a recognized license, a task signal and a data or weight file.
-- The job checks normalized titles, IDs, URLs and exclusions. It runs tests and validates the generated indexes before merging the exact commit. A changed main branch or blocked merge stops publication.
+### Reading the report
+
+The [health dashboard](./#health) shows the latest checked feed and a snapshot of catalog metadata. Download [the JSON report](health.json) to see scores, per-candidate reasons, source coverage, alternate URLs and historical flags. Candidate links are unreviewed. A flag requests investigation and does not establish that an entry is invalid. The historical pass is offline and never removes a record.
+
+Scores measure available evidence, not scientific quality. Language support contributes 25 points (22 for multilingual coverage, 8 for related, 0 for incidental). Publisher identity adds 10, access 10, content 15, documentation 10, license or bibliographic citation 10, task 10, metadata 5 and a revision identifier 5. A score of 80 is necessary but cannot override a failed check. Eligible records are sorted by score then ID. Overflow waits for rediscovery.
+
+- **Publish** requires verified evidence, category checks, a task and a unique identity.
+- **Enrich / review** holds incomplete records, possible versions and unsupported sources. Scores below 40 stay visible for review when evidence is scarce. Hard exclusions cover duplicate identities, blocked URLs and invalid inputs.
+- **Retry** identifies failed or incomplete publisher responses. Later runs retry records if rediscovered. The artifact is a snapshot, not a persistent job queue.
+
+### Source requirements
+
+- arXiv requires matching citation title, author and date. DOI papers from Crossref, DataCite, OpenAlex or Semantic Scholar need a matching Crossref publication, Pashto abstract, authors and year. Update notices go to review. This cannot rule out every retraction.
+- Zenodo deposited files must match the publication, software or dataset category. Check the declared license, access, description and citation. Different versions of the same concept are flagged where identifiers are available.
+- GitHub requires an active original repository, recognized license, Pashto README with usage instructions and a nontrivial source file. Stars are irrelevant. Code is never executed.
+- Hugging Face requires a public ungated repository, explicit language tag and supported license. Models need weights and configuration or GGUF. Datasets need a recognized data file. A multilingual title is acceptable when confirmed by the publisher.
+- Other sources and archive-only data stay in review. The system never infers Pashto support from geography alone. File checks use publisher inventories, not content downloads.
+- DOI, arXiv and Zenodo aliases share canonical identities. Ambiguous similar titles go to review. Prior hard removals are filtered before scoring. Discovery caches responses within a run, respects rate limits and stops repeating blocked Dataverse and Semantic Scholar queries.
+
+Replay an archived feed from the repository root without changing the catalog. The command reads public publisher metadata.
+
+```bash
+python -m scripts.daily_catalog --feed daily-feed.json --dry-run --report replay.json
+```
+
 - Download the daily-review artifact from the workflow run within 14 days to inspect other candidates. The repository pending feed belongs to the separate manual review path.
 - For a manual review PR leave the daily checkbox off. Select it on main to run the scheduled policy immediately. Disable Resource Sync in Actions to pause scheduling. Revert the merge PR to undo an update and add rejected URLs to the exclusion file.
 

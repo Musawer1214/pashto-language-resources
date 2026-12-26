@@ -35,7 +35,7 @@ html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] .logo {letter-spacing:normal;lin
 .tiles a,article,#compare,#join {border:1px solid var(--line);border-radius:16px;background:white;padding:24px}
 .tiles strong {display:block;font-size:2em;color:var(--teal)}
 .tiles a:hover,article:hover {border-color:#62a195;box-shadow:0 6px 18px #062f3310}
-#compare,#join {margin-top:26px;padding:clamp(18px,4vw,44px)}
+#health,#compare,#join {margin-top:26px;padding:clamp(18px,4vw,44px)}
 #compare h2,#join h2 {font-size:clamp(1.5em,3.5vw,2.1em)}
 .choices {margin:18px 0}
 .choices strong {margin-inline-end:auto}
@@ -65,6 +65,15 @@ dialog form {text-align:end}
 dt {font-weight:700;margin-top:12px}
 dd {margin:0;color:var(--muted)}
 footer {border-top:1px solid var(--line);padding:26px 0;margin-top:32px}
+#health {background:white;border:1px solid var(--line);border-radius:16px;overflow-wrap:anywhere}
+#health details {border-top:1px solid var(--line);padding:12px 0}
+#health summary {cursor:pointer;font-weight:650;color:var(--teal)}
+#health ol {max-height:22rem;overflow:auto}
+#health li {margin:10px 0}
+#health small,.health-counts strong {display:block}
+.health-counts {display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:10px;margin-bottom:18px}
+.health-counts div {background:#e8f4ee;padding:12px;border-radius:10px}
+.health-counts strong {font-size:1.65em;color:var(--teal)}
 @media(max-width:950px){
   #results {grid-template-columns:repeat(2,minmax(0,1fr))}
   .filters {grid-template-columns:repeat(3,minmax(0,1fr))}

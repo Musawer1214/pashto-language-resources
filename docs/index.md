@@ -13,6 +13,7 @@ description: A curated hub for Pashto datasets, papers, tools, ASR, TTS, OCR, NL
   <link rel="stylesheet" href="hub.css">
   <script defer src="discovery.js"></script>
   <script defer src="urdu.js"></script>
+  <script defer src="health.js"></script>
   <script defer src="hub.js"></script>
 </head>
 <body data-page="home">

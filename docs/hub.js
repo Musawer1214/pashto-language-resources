@@ -80,10 +80,11 @@ function landing() {
   <div class="choices"><select id="study" aria-label="${t("Study","څېړنه")}"><option value="asr">FLEURS · ${label("asr")}</option><option value="ocr">PsOCR · ${label("ocr")}</option></select>
   <select id="metric" aria-label="${t("Rank by","ترتیب")}"><option value="wer">${t("Word error rate","د کلمو تېروتنې")} (WER)</option><option value="cer">${t("Character error rate","د تورو تېروتنې")} (CER)</option></select></div>
   <div id="scores" aria-live="polite"></div></section>
+  <section id="health"></section>
   <section id="join"><h2>${t("Help improve the catalog","د لړلیک په ښه کولو کې مرسته وکړئ")}</h2>
   <p>${items.filter(r=>r.tasks.length).length} ${t("records have assigned tasks","سرچینې ټاکلې دندې لري")} · ${items.filter(r=>r.license).length} ${t("have license information","د جواز معلومات لري")}</p>
   <p>${t("Check one record against its source. Include the ID and evidence in your suggestion. Matching titles can be different editions.","یوه سرچینه له اصلي پاڼې سره پرتله کړئ. په وړاندیز کې پېژند او ثبوت ولیکئ. ورته سرلیکونه کېدای شي بېلابېلې نسخې وي.")}</p>
-  <div class="choices"><button id="queue">${t("Download review CSV","د کتنې لړلیک ښکته کړئ")} ↓</button>
+  <div class="choices"><a href="#health">${t("Catalog health","د لړلیک وضعیت")}</a><button id="queue">${t("Download review CSV","د کتنې لړلیک ښکته کړئ")} ↓</button>
   ${link(repo+"/issues/new?template=resource_addition.md",t("Suggest a resource","سرچینه وړاندیز کړئ"))}
   ${link(repo+"/graphs/contributors",t("Contributors","ګډونوال"))}</div>
   <p>${t("Community spotlight","د ټولنې ونډه")} · ${link(repo+"/pull/71","Aziz0346")} · <a href="search/?id=pushto-dictionary-1000-words">${t("1,000-word dictionary sample","د قاموس د زرو کلمو بېلګه")}</a></p>
@@ -239,7 +240,8 @@ function render() {
     $("study").onchange=$("metric").onchange=scores;
     scores();
     $("queue").onclick=downloadQueue;
-    if(["#compare","#join"].includes(location.hash)) $(location.hash.slice(1)).scrollIntoView();
+    showHealth();
+    if(["#compare","#join","#health"].includes(location.hash)) $(location.hash.slice(1)).scrollIntoView();
   } else bind();
 }
 async function get(path) {

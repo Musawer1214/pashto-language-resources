@@ -1,6 +1,6 @@
 {
   "version": "1.1.1",
-  "updated_on": "2026-12-26",
+  "updated_on": "2026-12-27",
   "resources": [
     {
       "id": "dataset-google-fleurs",
@@ -8310,6 +8310,60 @@
       "license_url": "https://pushtodictionary.com/",
       "access_type": "restricted",
       "dialect": "Kandahari / Peshawari"
+    },
+    {
+      "id": "candidate-gh-code-jawadnoori1718-pashtobench",
+      "title": "Jawadnoori1718/PashtoBench",
+      "url": "https://github.com/Jawadnoori1718/PashtoBench",
+      "category": "code",
+      "source": "github",
+      "status": "verified",
+      "summary": "Community benchmark for evaluating the capabilities and safety of AI models in Pashto.",
+      "primary_use": "Explore native-authored Pashto evaluation tasks.",
+      "tasks": [
+        "benchmarking"
+      ],
+      "tags": [
+        "pashto",
+        "code"
+      ],
+      "pashto_evidence": {
+        "evidence_text": "Pashto usage documented in the README with source files and a declared license.",
+        "evidence_url": "https://github.com/Jawadnoori1718/PashtoBench",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "license": "mit",
+      "license_url": "https://github.com/Jawadnoori1718/PashtoBench",
+      "access_type": "open"
+    },
+    {
+      "id": "candidate-gh-project-sabtain-dev-stt-whisper-pashto",
+      "title": "Sabtain-Dev/STT-Whisper-Pashto",
+      "url": "https://github.com/Sabtain-Dev/STT-Whisper-Pashto",
+      "category": "project",
+      "source": "github",
+      "status": "verified",
+      "summary": "Pashto speech-to-text project with a Whisper fine-tuning workflow.",
+      "primary_use": "Explore training a Pashto speech recognizer.",
+      "tasks": [
+        "asr"
+      ],
+      "tags": [
+        "pashto",
+        "project"
+      ],
+      "pashto_evidence": {
+        "evidence_text": "Pashto usage documented in the README with source files and a declared license.",
+        "evidence_url": "https://github.com/Sabtain-Dev/STT-Whisper-Pashto",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "license": "mit",
+      "license_url": "https://github.com/Sabtain-Dev/STT-Whisper-Pashto",
+      "access_type": "open"
     }
   ]
 }
