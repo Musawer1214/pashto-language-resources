@@ -1,6 +1,6 @@
 {
-  "generated_on": "2026-12-26T00:00:00Z",
-  "count": 149,
+  "generated_on": "2026-12-27T00:00:00Z",
+  "count": 151,
   "resources": [
     {
       "id": "dataset-google-fleurs",
@@ -4781,6 +4781,70 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": []
+    },
+    {
+      "id": "candidate-gh-code-jawadnoori1718-pashtobench",
+      "title": "Jawadnoori1718/PashtoBench",
+      "url": "https://github.com/Jawadnoori1718/PashtoBench",
+      "category": "code",
+      "source": "github",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "mit",
+      "license_url": "https://github.com/Jawadnoori1718/PashtoBench",
+      "access_type": "open",
+      "summary": "Community benchmark for evaluating the capabilities and safety of AI models in Pashto.",
+      "primary_use": "Explore native-authored Pashto evaluation tasks.",
+      "tasks": [
+        "benchmarking"
+      ],
+      "tags": [
+        "pashto",
+        "code"
+      ],
+      "evidence_text": "Pashto usage documented in the README with source files and a declared license.",
+      "evidence_url": "https://github.com/Jawadnoori1718/PashtoBench",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-gh-project-sabtain-dev-stt-whisper-pashto",
+      "title": "Sabtain-Dev/STT-Whisper-Pashto",
+      "url": "https://github.com/Sabtain-Dev/STT-Whisper-Pashto",
+      "category": "project",
+      "source": "github",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "mit",
+      "license_url": "https://github.com/Sabtain-Dev/STT-Whisper-Pashto",
+      "access_type": "open",
+      "summary": "Pashto speech-to-text project with a Whisper fine-tuning workflow.",
+      "primary_use": "Explore training a Pashto speech recognizer.",
+      "tasks": [
+        "asr"
+      ],
+      "tags": [
+        "pashto",
+        "project"
+      ],
+      "evidence_text": "Pashto usage documented in the README with source files and a declared license.",
+      "evidence_url": "https://github.com/Sabtain-Dev/STT-Whisper-Pashto",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
     }
   ]
 }

@@ -9,7 +9,7 @@ from typing import Any
 AUTOMATED_PRIMARY_USE = "Automated discovery entry for Pashto resource tracking."
 PLACEHOLDER_PRIMARY_USE = "Needs maintainer review before promotion to verified catalog."
 PASHTO_PUSHTO_WORD_RE = re.compile(r"(?<![a-z0-9])pushto(?![a-z0-9])")
-PASHTO_CODE_RE = re.compile(r"\b(ps(_af)?|pus|pbt[_-]?arab)\b")
+PASHTO_CODE_RE = re.compile(r"\b(ps(_af)?|pus|pbt(?:[_-]?arab)?|pbu|pst|ps_pk)\b")
 PASHTO_SCRIPT_MARKERS = ("\u067e\u069a\u062a\u0648", "\u067e\u0634\u062a\u0648")
 GENERIC_DISCOVERY_SUMMARY_PREFIXES = (
     "candidate dataset returned from",

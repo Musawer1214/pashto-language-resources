@@ -1,114 +1,130 @@
-"""Append only independently checked, task-specific discoveries to the daily catalog."""
-
+"""Rank candidates, apply non-negotiable publisher checks and append at most five."""
+import argparse
 import json
 import re
+from functools import lru_cache
+from http.client import HTTPException
 from pathlib import Path
-from urllib.request import urlopen
+from urllib.request import HTTPRedirectHandler, Request, build_opener
 
-from scripts.generate_resource_views import suggested_tasks
+from scripts.catalog_identity import canonical_url
+from scripts.filter_report import Index, report, score
 from scripts.promote_candidates import promote_candidates
-from scripts.resource_quality import normalized_title
+from scripts.source_checks import Hold, relevance, task_hints, verify
 
 ROOT = Path("resources/catalog")
-LANGUAGE = re.compile(r"\b(?:pashto|pushto|pakhto|pukhto|پښتو|پشتو)\b", re.I)
-PIPELINES = {"automatic-speech-recognition": "asr", "text-to-speech": "tts",
-             "translation": "mt", "text-generation": "llm", "fill-mask": "nlp"}
 
 
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+
+@lru_cache(maxsize=32)
 def fetch(url):
-    with urlopen(url, timeout=12) as response:
-        if response.status != 200 or response.geturl() != url:
-            return b""
-        return response.read(2_000_000)
+    request = Request(url, headers={"User-Agent": "Pashto-Resources/2.0"})
+    with build_opener(NoRedirect).open(request, timeout=10) as response:
+        if response.status != 200:
+            raise Hold("publisher_unavailable")
+        data = response.read(2_000_001)
+        if len(data) > 2_000_000:
+            raise Hold("response_too_large")
+        return data
 
 
-def checked(row, get=fetch):
-    """Allow only constrained source paths. Reconstruct fields rather than trusting feed HTML."""
-    title, url = row["title"], row["url"]
-    category, source = row["category"], row["source"]
-    if not row["id"].startswith("candidate-") or row["status"] != "candidate":
-        return None
-    if not LANGUAGE.search(normalized_title(title)) or len(title) > 220:
-        return None
-    if not re.fullmatch(r"[\w .,:;!?+()'’–—/-]+", title):
-        return None
-    tasks = suggested_tasks({"title": title})
-    extra = {}
-    if source == "arxiv" and category == "paper":
-        if not re.fullmatch(r"https?://arxiv\.org/abs/\d{4}\.\d{4,5}(v\d+)?", url) or not tasks:
-            return None
-        url = url.replace("http:", "https:")
-        page = get(url).decode("utf-8")
-        if normalized_title(title) not in normalized_title(page):
-            return None
-        evidence = "The arXiv paper title identifies Pashto and a research topic."
-    elif source == "huggingface" and category in ("dataset", "model"):
-        if not re.fullmatch(r"[\w-]+/[\w.-]+", title, re.ASCII):
-            return None
-        if not LANGUAGE.search(normalized_title(title.split("/")[1])):
-            return None
-        path = "datasets/" if category == "dataset" else ""
-        if url != "https://huggingface.co/" + path + title:
-            return None
-        card = json.loads(get(f"https://huggingface.co/api/{category}s/{title}"))
-        if card.get("id") != title or card.get("private") is not False or card.get("gated") is not False:
-            return None
-        if not any(s.get("rfilename","").endswith((".safetensors", ".bin", ".gguf", ".parquet",
-                                                   ".csv", ".jsonl", ".tsv", ".wav", ".zip"))
-                   for s in card.get("siblings", [])):
-            return None
-        meta = card.get("cardData") or {}
-        languages = meta.get("language", [])
-        if isinstance(languages, str):
-            languages = [languages]
-        license_id = meta.get("license")
-        if "ps" not in languages or not isinstance(license_id, str) or not re.fullmatch(
-            r"(apache-2\.0|mit|cc0-1\.0|cc-by(-sa)?-4\.0)", license_id
-        ):
-            return None
-        pipeline = PIPELINES.get(card.get("pipeline_tag"))
-        if pipeline:
-            tasks = [pipeline]
-        if not tasks:
-            return None
-        extra = dict(license=license_id, license_url=url, access_type="open")
-        evidence = "The public Hugging Face card identifies Pashto (ps) and declares a license."
-    else:
-        return None
-    return dict(id=row["id"], title=title, url=url, category=category, source=source,
-                status="candidate", summary=evidence, primary_use="Check source for " + ", ".join(tasks),
-                tasks=[], tags=["pashto", category, "candidate"],
-                pashto_evidence=dict(evidence_text=evidence, evidence_url=url, markers=["pashto"]), **extra)
+def candidate(row, facts):
+    extra = {k: facts[k] for k in ("concept", "authors") if facts.get(k)}
+    if facts.get("year"):
+        extra["year"] = str(facts["year"])
+    if facts.get("license"):
+        extra.update(license=facts["license"], license_url=facts["evidence_url"], access_type="open")
+    return dict(id=row["id"], title=row["title"], url=facts.get("url", row["url"]),
+                category=row["category"], source=row["source"], status="candidate",
+                summary=facts["evidence"], primary_use="Explore Pashto " + ", ".join(facts["tasks"]),
+                tasks=facts["tasks"], tags=["pashto", row["category"], "candidate"],
+                pashto_evidence=dict(evidence_text=facts["evidence"], evidence_url=facts["evidence_url"],
+                                     markers=["pashto"]), **extra)
 
 
-def update(catalog, feed, exclusions, get=fetch):
-    seen = {normalized_title(r["title"]) for r in catalog["resources"]}
-    added = []
+def update(catalog, feed, exclusions, get=fetch, decisions=None):
+    log = [] if decisions is None else decisions
+    index = Index(catalog["resources"])
+    blocked = {canonical_url(url) for url in exclusions}
+    ranked, added = [], []
     for row in feed["candidates"]:
-        title = normalized_title(row["title"])
-        if title in seen:
-            continue
+        facts = {"relevance": relevance(row), "tasks": task_hints(row["title"])}
+        entry = dict(id=row["id"], source=row["source"], url=row["url"], title=row["title"])
+        log.append(entry)
         try:
-            candidate = checked(row, get)
-        except (OSError, ValueError, TypeError, KeyError, AttributeError):
-            continue  # Incomplete responses stay in the review artifact.
-        if not candidate:
-            continue
-        new, _ = promote_candidates(catalog, {"candidates": [candidate]}, excluded_urls=exclusions)
-        if new:
-            seen.add(title)
-            added.extend(new)
-        if len(added) == 5:
-            break
+            if not re.fullmatch(r"candidate-[a-z0-9._-]+", row["id"]) or row.get("status") != "candidate":
+                raise Hold("invalid_input")
+            if canonical_url(row["url"]) in blocked:
+                raise Hold("prior_exclusion")
+            match = index.match(row)
+            if match:
+                entry["related_id"] = match[1]
+                raise Hold(match[0])
+            if facts["relevance"] in ("related", "incidental") and row["source"] != "huggingface":
+                raise Hold("weak_language_evidence")
+            verify(row, get, facts)
+            entry["metadata"] = {k: facts[k] for k in ("authors", "year", "license", "tasks", "concept") if k in facts}
+            entry["reason"] = "eligible"
+        except Hold as exc:
+            entry["reason"] = str(exc)
+        except (OSError, HTTPException, ValueError, TypeError, KeyError, IndexError, AttributeError) as exc:
+            entry["failure"] = type(exc).__name__
+            if getattr(exc, "code", None):
+                entry["http_status"] = exc.code
+            entry["reason"] = "publisher_unavailable_or_invalid"
+        entry["relevance"] = facts["relevance"]
+        entry["points"] = score(row, facts)
+        entry["score"] = sum(entry["points"].values())
+        reason = entry["reason"]
+        if reason in ("prior_exclusion", "duplicate_id", "duplicate_url", "invalid_input", "unsafe_title", "unsafe_url"):
+            entry["decision"] = "exclude"
+        elif reason == "publisher_unavailable_or_invalid":
+            entry["decision"] = "retry"
+        elif reason in ("matching_title", "similar_title", "weak_language_evidence", "source_review"):
+            entry["decision"] = "review"
+        elif reason != "eligible":
+            entry["decision"] = "enrich" if entry["score"] >= 60 else "review"
+        elif entry["score"] < 80:
+            entry.update(decision="enrich" if entry["score"] >= 60 else "review", reason="below_threshold")
+        else:
+            ranked.append((entry, row, facts))
+    for entry, row, facts in sorted(ranked, key=lambda triple: (-triple[0]["score"], triple[0]["id"])):
+        match = index.match(row, facts)
+        if match:
+            entry.update(decision="review", reason=match[0], related_id=match[1])
+        elif len(added) >= 5:
+            entry.update(decision="defer", reason="daily_limit")
+        else:
+            new, _ = promote_candidates(catalog, {"candidates": [candidate(row, facts)]}, excluded_urls=exclusions)
+            if new:
+                index.add(new[0], facts)
+                added.extend(new)
+                entry.update(decision="publish", reason="checks_passed")
+            else:
+                entry.update(decision="review", reason="catalog_validation")
     return added
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--feed", default="daily-feed.json")
+    parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--report", default="docs/health.json")
+    args = parser.parse_args()
     path = ROOT / "resources.json"
     catalog = json.loads(path.read_text(encoding="utf-8"))
-    pending = json.loads(Path("daily-feed.json").read_text(encoding="utf-8"))
+    original = list(catalog["resources"])
+    pending = json.loads(Path(args.feed).read_text(encoding="utf-8"))
     blocked = json.loads((ROOT / "exclusions.json").read_text(encoding="utf-8"))
-    additions = update(catalog, pending, tuple(r["url"] for r in blocked))
-    if additions:
-        path.write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"Daily additions: {len(additions)}. Source errors: {len(pending.get('errors', []))}.")
+    decisions = []
+    additions = update(catalog, pending, tuple(r["url"] for r in blocked), decisions=decisions)
+    if additions and not args.dry_run:
+        path.write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+    result = report(pending, decisions, original if args.dry_run else catalog["resources"])
+    result["simulation"] = args.dry_run
+    Path(args.report).write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+    print(result["decisions"], result["reasons"])

@@ -203,6 +203,21 @@
             "restricted",
             "unknown"
           ]
+        },
+        "authors": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "year": {
+          "type": "string",
+          "pattern": "^[0-9]{4}$"
+        },
+        "concept": {
+          "type": "string",
+          "pattern": "^[0-9]+$"
         }
       }
     }

@@ -8,8 +8,8 @@ This folder is the indexed Pashto resource library used by docs and GitHub Pages
 - 🧪 Benchmarks (3): [benchmarks/README.md](benchmarks/README.md)
 - 🛠️ Tools (0): [tools/README.md](tools/README.md)
 - 📄 Papers (181): [papers/README.md](papers/README.md)
-- 🚀 Projects (45): [projects/README.md](projects/README.md)
-- 💻 Code (5): [codes/README.md](codes/README.md)
+- 🚀 Projects (46): [projects/README.md](projects/README.md)
+- 💻 Code (6): [codes/README.md](codes/README.md)
 
 ## 📑 Machine-Readable Files
 - Canonical catalog: [catalog/resources.json](catalog/resources.json)
@@ -22,4 +22,4 @@ This folder is the indexed Pashto resource library used by docs and GitHub Pages
 - Run `python scripts/validate_resource_catalog.py` before opening a PR.
 - Run `python scripts/generate_resource_views.py` after catalog changes.
 
-Indexed record count: `330`
+Indexed record count: `332`

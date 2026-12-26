@@ -132,6 +132,8 @@ python -m pytest -q
 
 ## How Updates Work
 
+[Catalog health](https://musawer1214.github.io/pashto-language-resources/#health) · [Decision report](docs/health.json) · [Filtering policy](docs/resource_automation.md)
+
 The catalog has both manual review and automation:
 
 - Daily GitHub Actions discover new candidates.

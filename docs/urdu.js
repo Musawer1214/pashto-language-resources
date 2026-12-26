@@ -1,4 +1,5 @@
 const urdu = {
+  "Catalog health": "فہرست کی حالت",
   "Linguistics": "لسانیات",
   "Speech": "گفتار",
   "Typography": "حروف نگاری",
