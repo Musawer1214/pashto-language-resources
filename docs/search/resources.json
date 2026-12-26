@@ -1,6 +1,6 @@
 {
-  "generated_on": "2026-12-26T00:00:00Z",
-  "count": 161,
+  "generated_on": "2026-12-27T00:00:00Z",
+  "count": 166,
   "resources": [
     {
       "id": "dataset-google-fleurs",
@@ -5158,6 +5158,166 @@
       ],
       "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
       "evidence_url": "https://huggingface.co/datasets/PLDA-Pashto/pashto-clean-sentences-v1",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-hf-model-ihanif-pashto-kenlm-5gram",
+      "title": "ihanif/pashto-kenlm-5gram",
+      "url": "https://huggingface.co/ihanif/pashto-kenlm-5gram",
+      "category": "model",
+      "source": "huggingface",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc-by-4.0",
+      "license_url": "https://huggingface.co/ihanif/pashto-kenlm-5gram",
+      "access_type": "open",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto nlp",
+      "tasks": [
+        "nlp"
+      ],
+      "tags": [
+        "pashto",
+        "model"
+      ],
+      "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "evidence_url": "https://huggingface.co/ihanif/pashto-kenlm-5gram",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-hf-model-ihanif-pashto-tokenizer",
+      "title": "ihanif/pashto-tokenizer",
+      "url": "https://huggingface.co/ihanif/pashto-tokenizer",
+      "category": "tool",
+      "source": "huggingface",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc-by-4.0",
+      "license_url": "https://huggingface.co/ihanif/pashto-tokenizer",
+      "access_type": "open",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto nlp",
+      "tasks": [
+        "nlp"
+      ],
+      "tags": [
+        "pashto",
+        "tool"
+      ],
+      "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "evidence_url": "https://huggingface.co/ihanif/pashto-tokenizer",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-kaggle-dataset-junaidaslam00-roman-pashto-transliteration-pairs",
+      "title": "Roman Pashto Transliteration Pairs",
+      "url": "https://www.kaggle.com/datasets/junaidaslam00/pakistan-roman-pashto-transliteration",
+      "category": "dataset",
+      "source": "kaggle",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc-by-4.0",
+      "license_url": "https://www.kaggle.com/datasets/junaidaslam00/pakistan-roman-pashto-transliteration",
+      "access_type": "open",
+      "summary": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
+      "primary_use": "Explore Pashto nlp",
+      "tasks": [
+        "nlp"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
+      "evidence_url": "https://www.kaggle.com/datasets/junaidaslam00/pakistan-roman-pashto-transliteration",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-kaggle-dataset-karimnaimy-pashto-common-voice-26-0-preprocessed",
+      "title": "Pashto Common Voice 26.0 Preprocessed",
+      "url": "https://www.kaggle.com/datasets/karimnaimy/pashto-common-voice-26-0-preprocessed",
+      "category": "dataset",
+      "source": "kaggle",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc-by-sa-4.0",
+      "license_url": "https://www.kaggle.com/datasets/karimnaimy/pashto-common-voice-26-0-preprocessed",
+      "access_type": "open",
+      "summary": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
+      "primary_use": "Explore Pashto speech",
+      "tasks": [
+        "speech"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
+      "evidence_url": "https://www.kaggle.com/datasets/karimnaimy/pashto-common-voice-26-0-preprocessed",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-kaggle-dataset-karimnaimy-pashto-common-voice-26-0-preprocessed-subset",
+      "title": "Pashto Common Voice 26.0 Preprocessed Subset",
+      "url": "https://www.kaggle.com/datasets/karimnaimy/pashto-common-voice-26-0-preprocessed-subset",
+      "category": "dataset",
+      "source": "kaggle",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc-by-sa-4.0",
+      "license_url": "https://www.kaggle.com/datasets/karimnaimy/pashto-common-voice-26-0-preprocessed-subset",
+      "access_type": "open",
+      "summary": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
+      "primary_use": "Explore Pashto speech",
+      "tasks": [
+        "speech"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
+      "evidence_url": "https://www.kaggle.com/datasets/karimnaimy/pashto-common-voice-26-0-preprocessed-subset",
       "markers": [
         "pashto"
       ],

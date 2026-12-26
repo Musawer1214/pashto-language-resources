@@ -13,8 +13,12 @@ Select a count to filter decisions or select it again to reset. The [health dash
 Scores measure available evidence, not scientific quality. Language support contributes 25 points (22 for multilingual coverage, 8 for related, 0 for incidental). Publisher identity adds 10, access 10, content 15, documentation 10, license or bibliographic citation 10, task 10, metadata 5 and a revision identifier 5. A score of 80 is necessary but cannot override a failed check. Eligible records are sorted by score then ID. Overflow waits for rediscovery.
 
 - **Publish** requires verified evidence, category checks, a task and a unique identity.
-- **Enrich / review** holds incomplete records, possible versions and unsupported sources. Scores below 40 stay visible for review when evidence is scarce. Hard exclusions cover duplicate identities, blocked URLs and invalid inputs.
-- **Retry** identifies failed or incomplete publisher responses. Later runs retry records if rediscovered. The artifact is a snapshot, not a persistent job queue.
+- **Missing data / on hold** holds incomplete records, possible versions and unsupported sources. Scores below 40 stay visible for review when evidence is scarce. Hard exclusions cover duplicate identities, blocked URLs and invalid inputs.
+- **Retry** identifies failed or incomplete publisher responses. Scheduled runs retain public identifiers in the health report until an item qualifies or is excluded.
+
+### Automatic rechecks
+
+No manual approval is required for daily additions. The workflow retries temporary publisher failures after 1, 2, 4 and then 7 days. It revisits missing evidence after 7, 14 and then 30 days. Eligible overflow returns the next day. Each run picks up to 20 additional due records alongside fresh discoveries, checks publisher evidence again, and publishes up to five entries overall. An entry remains unpublished while required evidence is missing. Rechecks never carry over an earlier score, license or approval.
 
 ### Source requirements
 

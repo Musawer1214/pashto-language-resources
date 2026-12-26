@@ -3,11 +3,11 @@
   "candidates": 104,
   "decisions": {
     "defer": 25,
-    "review": 45,
     "enrich": 15,
     "exclude": 8,
     "retry": 6,
-    "publish": 5
+    "publish": 5,
+    "hold": 45
   },
   "reasons": {
     "daily_limit": 25,
@@ -47,14 +47,14 @@
   ],
   "errors": [],
   "catalog": {
-    "count": 342,
+    "count": 347,
     "flags": {
       "metadata_only_pashto_signal": 1,
       "check_language": 56,
       "missing_license": 80,
       "matching_title": 22,
       "generic_summary": 97,
-      "automated_discovery": 252,
+      "automated_discovery": 257,
       "placeholder_primary_use": 185,
       "missing_tasks": 221
     },
@@ -2974,6 +2974,41 @@
         "flags": [
           "automated_discovery"
         ]
+      },
+      {
+        "id": "candidate-hf-model-ihanif-pashto-kenlm-5gram",
+        "relevance": "specific",
+        "flags": [
+          "automated_discovery"
+        ]
+      },
+      {
+        "id": "candidate-hf-model-ihanif-pashto-tokenizer",
+        "relevance": "specific",
+        "flags": [
+          "automated_discovery"
+        ]
+      },
+      {
+        "id": "candidate-kaggle-dataset-junaidaslam00-roman-pashto-transliteration-pairs",
+        "relevance": "specific",
+        "flags": [
+          "automated_discovery"
+        ]
+      },
+      {
+        "id": "candidate-kaggle-dataset-karimnaimy-pashto-common-voice-26-0-preprocessed",
+        "relevance": "specific",
+        "flags": [
+          "automated_discovery"
+        ]
+      },
+      {
+        "id": "candidate-kaggle-dataset-karimnaimy-pashto-common-voice-26-0-preprocessed-subset",
+        "relevance": "specific",
+        "flags": [
+          "automated_discovery"
+        ]
       }
     ],
     "title_groups": [
@@ -3053,7 +3088,8 @@
         "revision": 5
       },
       "score": 100,
-      "decision": "defer"
+      "decision": "defer",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-datacite-paper-a-poplackian-analysis-of-english-pashto-code-switching-in-pashto-television-talk",
@@ -3074,7 +3110,8 @@
         "revision": 0
       },
       "score": 45,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-s2-a-study-of-the-syntactic-relationship-between-subject-and-verb-in-pashto",
@@ -3105,7 +3142,8 @@
         "revision": 5
       },
       "score": 100,
-      "decision": "defer"
+      "decision": "defer",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-s2-a-study-on-the-agreement-of-transitive-compounds-in-the-pashto-language",
@@ -3126,7 +3164,8 @@
         "revision": 5
       },
       "score": 90,
-      "decision": "enrich"
+      "decision": "enrich",
+      "next_check": "2027-01-02"
     },
     {
       "id": "candidate-hf-model-abdulrazaqkamarkhail-pashto-sentiment-xlmr",
@@ -3147,7 +3186,8 @@
         "revision": 0
       },
       "score": 45,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-hf-dataset-ahmadsajid2026-pashto-engineering-dictionary",
@@ -3174,7 +3214,8 @@
         "revision": 5
       },
       "score": 97,
-      "decision": "defer"
+      "decision": "defer",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-s2-an-analytical-study-of-emotions-and-feelings-in-the-poetry-of-several-contempora",
@@ -3205,7 +3246,8 @@
         "revision": 5
       },
       "score": 100,
-      "decision": "defer"
+      "decision": "defer",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-openalex-anglicism-in-pashto-a-case-study-of-pashto-media",
@@ -3226,7 +3268,8 @@
         "revision": 0
       },
       "score": 25,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-datacite-code-awesome-afghanistan-datasets-v3-0-normalized-multi-domain-open-database-sqlite-d",
@@ -3247,7 +3290,8 @@
         "revision": 0
       },
       "score": 0,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-s2-between-afghanistan-and-the-caucasus-historical-linguistic-connections-and-cultu",
@@ -3278,7 +3322,8 @@
         "revision": 5
       },
       "score": 100,
-      "decision": "defer"
+      "decision": "defer",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-datacite-paper-bridging-upstream-ai-flood-forecasting-and-multilingual-last-mile-dissemination-",
@@ -3299,7 +3344,8 @@
         "revision": 0
       },
       "score": 0,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-s2-comparative-study-of-human-translation-and-google-translation-error-analysis-ofe",
@@ -3343,7 +3389,8 @@
         "revision": 0
       },
       "score": 25,
-      "decision": "retry"
+      "decision": "retry",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-hf-model-cptn-maazff37-whisper-small-pashto",
@@ -3370,7 +3417,8 @@
         "revision": 5
       },
       "score": 100,
-      "decision": "defer"
+      "decision": "defer",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-s2-detection-of-hate-and-dehumanizing-speech-in-pashto-text-using-machine-learning-",
@@ -3401,7 +3449,8 @@
         "revision": 5
       },
       "score": 100,
-      "decision": "defer"
+      "decision": "defer",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-gh-code-dynamatic-net-jalali-php",
@@ -3422,7 +3471,8 @@
         "revision": 0
       },
       "score": 0,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-s2-english-pashto-language-contact-perceived-positive-impacts-of-english-lexical-bo",
@@ -3466,7 +3516,8 @@
         "revision": 0
       },
       "score": 25,
-      "decision": "retry"
+      "decision": "retry",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-zenodo-paper-essential-skills-for-a-lexicographer-based-on-pashto-lexicography",
@@ -3529,7 +3580,8 @@
         "revision": 0
       },
       "score": 18,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-gh-project-hamidafghan-lorem",
@@ -3550,7 +3602,8 @@
         "revision": 0
       },
       "score": 8,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-hf-model-hamzanaseem47-whisper-small-pashto-admissions",
@@ -3571,7 +3624,8 @@
         "revision": 0
       },
       "score": 55,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-hf-model-hussainshafiq-pashto-frontier-blindspots",
@@ -3592,7 +3646,8 @@
         "revision": 0
       },
       "score": 45,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-hf-dataset-hussainshafiq-pashto-sft-mixture",
@@ -3613,7 +3668,8 @@
         "revision": 5
       },
       "score": 85,
-      "decision": "enrich"
+      "decision": "enrich",
+      "next_check": "2027-01-02"
     },
     {
       "id": "candidate-hf-model-ihanif-pashto-kenlm-5gram",
@@ -3690,7 +3746,8 @@
         "revision": 0
       },
       "score": 25,
-      "decision": "retry"
+      "decision": "retry",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-s2-implementation-specific-performance-evaluation-and-security-strength-interpretat",
@@ -3721,7 +3778,8 @@
         "revision": 5
       },
       "score": 100,
-      "decision": "defer"
+      "decision": "defer",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-openalex-intermediate-pashto-interim-pashto-english-glossary",
@@ -3763,7 +3821,8 @@
         "revision": 0
       },
       "score": 55,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-hf-dataset-junaid008-pak-pashto-roman",
@@ -3790,7 +3849,8 @@
         "revision": 5
       },
       "score": 97,
-      "decision": "defer"
+      "decision": "defer",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-datacite-code-khairullah-ibrahim-khail-pashto-toolkit-pashto-faker-v0-1-0",
@@ -3811,7 +3871,8 @@
         "revision": 0
       },
       "score": 45,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-gh-code-laal-community-dataset-solar-hijri-calendar",
@@ -3832,7 +3893,8 @@
         "revision": 0
       },
       "score": 8,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-openalex-learning-pashto-intensive-elementary-and-secondary-pashto-for-students-and-profe",
@@ -3853,7 +3915,8 @@
         "revision": 0
       },
       "score": 25,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-hf-model-maimoonakifayat-mms-1b-pashto-urdu-asr",
@@ -3874,7 +3937,8 @@
         "revision": 0
       },
       "score": 55,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-gh-project-masoudalizai-poha",
@@ -3895,7 +3959,8 @@
         "revision": 0
       },
       "score": 8,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-hf-model-mibarhim-whisper-small-pashto",
@@ -3922,7 +3987,8 @@
         "revision": 5
       },
       "score": 100,
-      "decision": "defer"
+      "decision": "defer",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-s2-multilevel-deep-feature-fusion-and-dimensionality-reduction-for-handwriting-base",
@@ -3952,7 +4018,8 @@
         "revision": 5
       },
       "score": 100,
-      "decision": "defer"
+      "decision": "defer",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-hf-model-muumair11-qehwa-pashto-llm-q4-k-m-gguf",
@@ -3979,7 +4046,8 @@
         "revision": 5
       },
       "score": 97,
-      "decision": "defer"
+      "decision": "defer",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-hf-model-nassimjp-bassarki-x2-6-4b-mid-training-pashto-checkpoint",
@@ -4000,7 +4068,8 @@
         "revision": 0
       },
       "score": 45,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-hf-model-nassimjp-bassarki-x2-6-4b-pashto",
@@ -4021,7 +4090,8 @@
         "revision": 0
       },
       "score": 45,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-hf-model-nassimjp-bassarki-x2-6-4b-pashto-gguf",
@@ -4042,7 +4112,8 @@
         "revision": 0
       },
       "score": 55,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-hf-dataset-nassimjp-pashto-chat-9k",
@@ -4096,7 +4167,8 @@
         "revision": 5
       },
       "score": 97,
-      "decision": "defer"
+      "decision": "defer",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-hf-dataset-nassimjp-pashto-ethics-based-reasoning",
@@ -4177,7 +4249,8 @@
         "revision": 5
       },
       "score": 97,
-      "decision": "defer"
+      "decision": "defer",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-hf-dataset-nassimjp-pashto-nepali-sft-4ways",
@@ -4205,7 +4278,8 @@
         "revision": 5
       },
       "score": 97,
-      "decision": "defer"
+      "decision": "defer",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-hf-model-nassimjp-pashto-phi-4-mini-reasoning",
@@ -4226,7 +4300,8 @@
         "revision": 0
       },
       "score": 45,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-hf-dataset-nassimjp-pashto-polish-pashto-sft",
@@ -4247,7 +4322,8 @@
         "revision": 5
       },
       "score": 87,
-      "decision": "enrich"
+      "decision": "enrich",
+      "next_check": "2027-01-02"
     },
     {
       "id": "candidate-hf-dataset-nassimjp-pashto-tebi-stf",
@@ -4268,7 +4344,8 @@
         "revision": 0
       },
       "score": 45,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-hf-dataset-nassimjp-pashto-thai-parallel-corpus",
@@ -4295,7 +4372,8 @@
         "revision": 5
       },
       "score": 97,
-      "decision": "defer"
+      "decision": "defer",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-hf-dataset-nassimjp-pashto-trove-of-words",
@@ -4316,7 +4394,8 @@
         "revision": 5
       },
       "score": 82,
-      "decision": "enrich"
+      "decision": "enrich",
+      "next_check": "2027-01-02"
     },
     {
       "id": "candidate-hf-dataset-nassimjp-pashtoaiqamus-q",
@@ -4370,7 +4449,8 @@
         "revision": 5
       },
       "score": 97,
-      "decision": "defer"
+      "decision": "defer",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-hf-dataset-nassimjp-turkish-pashto-parallel-corpus",
@@ -4397,7 +4477,8 @@
         "revision": 5
       },
       "score": 97,
-      "decision": "defer"
+      "decision": "defer",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-hf-dataset-nassimjp-zirak-pashto-thinking-sft",
@@ -4418,7 +4499,8 @@
         "revision": 0
       },
       "score": 45,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-02"
     },
     {
       "id": "candidate-openalex-negation-in-pashto",
@@ -4440,7 +4522,8 @@
         "revision": 0
       },
       "score": 35,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-hf-model-noor-khan-pashto-sentiment",
@@ -4461,7 +4544,8 @@
         "revision": 0
       },
       "score": 45,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-s2-paragraph-writing-skills-in-the-pashto-language-structure-types-functions-and-pr",
@@ -4482,7 +4566,8 @@
         "revision": 5
       },
       "score": 90,
-      "decision": "enrich"
+      "decision": "enrich",
+      "next_check": "2027-01-02"
     },
     {
       "id": "candidate-openalex-pashto",
@@ -4504,7 +4589,8 @@
         "revision": 0
       },
       "score": 25,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-openalex-pashto-pashto-english-english-pashto-dictionary-phrasebook",
@@ -4526,7 +4612,8 @@
         "revision": 0
       },
       "score": 35,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-openalex-pashto-article-pashto-language-sub-dialects-of-pashto-language",
@@ -4547,7 +4634,8 @@
         "revision": 0
       },
       "score": 25,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-kaggle-dataset-karimnaimy-pashto-common-voice-26-0-preprocessed",
@@ -4643,7 +4731,8 @@
         "revision": 0
       },
       "score": 35,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-02"
     },
     {
       "id": "candidate-s2-pashto-language-development-planning-and-policy",
@@ -4664,7 +4753,8 @@
         "revision": 5
       },
       "score": 90,
-      "decision": "enrich"
+      "decision": "enrich",
+      "next_check": "2027-01-02"
     },
     {
       "id": "candidate-s2-pashto-language-planning-in-pakistan-1947-2026-from-marginalisation-to-revitalis",
@@ -4685,7 +4775,8 @@
         "revision": 0
       },
       "score": 45,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-02"
     },
     {
       "id": "candidate-openalex-pashto-language-the-role-of-curriculum-in-the-promotion-of-pashto-language",
@@ -4706,7 +4797,8 @@
         "revision": 0
       },
       "score": 25,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-kaggle-dataset-khairullahsahil-pashto-sentiment-analysis-dataset",
@@ -4727,7 +4819,8 @@
         "revision": 5
       },
       "score": 70,
-      "decision": "enrich"
+      "decision": "enrich",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-datacite-code-pashto-stemmer-a-grammar-driven-rule-based-stemmer-for-pashto",
@@ -4750,7 +4843,8 @@
         "revision": 0
       },
       "score": 35,
-      "decision": "retry"
+      "decision": "retry",
+      "next_check": "2027-01-02"
     },
     {
       "id": "candidate-kaggle-dataset-khairullahsahil-pashto-topic-classification-dataset",
@@ -4771,7 +4865,8 @@
         "revision": 5
       },
       "score": 60,
-      "decision": "enrich"
+      "decision": "enrich",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-kaggle-dataset-itssabtain-pashto-asr-dataset",
@@ -4792,7 +4887,8 @@
         "revision": 5
       },
       "score": 80,
-      "decision": "enrich"
+      "decision": "enrich",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-openalex-pashto-english-glossary-for-the-cal-pashto-materials",
@@ -4834,7 +4930,8 @@
         "revision": 0
       },
       "score": 0,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-kaggle-dataset-ffatty-plaintext-wikipedia-pashto",
@@ -4855,7 +4952,8 @@
         "revision": 5
       },
       "score": 90,
-      "decision": "enrich"
+      "decision": "enrich",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-hf-dataset-plda-pashto-pashto-clean-sentences-v1",
@@ -4904,7 +5002,8 @@
         "revision": 0
       },
       "score": 45,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-kaggle-dataset-shoaib2580-pushto-dataset",
@@ -4925,7 +5024,8 @@
         "revision": 5
       },
       "score": 50,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-zenodo-dataset-pushto-dictionary-top-1-000-core-pashto-words-open-sample",
@@ -4969,7 +5069,8 @@
         "revision": 0
       },
       "score": 35,
-      "decision": "retry"
+      "decision": "retry",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-hf-model-qasamkhan-english-pashto-nllb",
@@ -4990,7 +5091,8 @@
         "revision": 0
       },
       "score": 45,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-kaggle-dataset-junaidaslam00-roman-pashto-transliteration-pairs",
@@ -5038,7 +5140,8 @@
         "revision": 0
       },
       "score": 8,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-hf-model-shahid4017-pashto-ocr-deepseek-lora",
@@ -5059,7 +5162,8 @@
         "revision": 0
       },
       "score": 55,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-gh-code-tameemkharbey-pashto-dari-stt-tts",
@@ -5080,7 +5184,8 @@
         "revision": 0
       },
       "score": 55,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-hf-dataset-tasal9-zamai-pashto-mega-dataset",
@@ -5107,7 +5212,8 @@
         "revision": 5
       },
       "score": 100,
-      "decision": "defer"
+      "decision": "defer",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-s2-the-challenges-of-pashto-dictation-at-schools-of-afghanistan",
@@ -5128,7 +5234,8 @@
         "revision": 5
       },
       "score": 90,
-      "decision": "enrich"
+      "decision": "enrich",
+      "next_check": "2027-01-02"
     },
     {
       "id": "candidate-s2-the-technique-of-interior-monologue-in-pashto-narrative",
@@ -5149,7 +5256,8 @@
         "revision": 5
       },
       "score": 90,
-      "decision": "enrich"
+      "decision": "enrich",
+      "next_check": "2027-01-02"
     },
     {
       "id": "candidate-s2-the-use-of-polysemous-words-in-the-pashto-language",
@@ -5170,7 +5278,8 @@
         "revision": 5
       },
       "score": 90,
-      "decision": "enrich"
+      "decision": "enrich",
+      "next_check": "2027-01-02"
     },
     {
       "id": "candidate-hf-dataset-thomcles-pangloss-pashto",
@@ -5191,7 +5300,8 @@
         "revision": 0
       },
       "score": 25,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-hf-model-tinyopsec-minicpm5-1b-pashto-gguf",
@@ -5212,7 +5322,8 @@
         "revision": 0
       },
       "score": 55,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-hf-model-tinyopsec-minicpm5-2b-pashto-gguf",
@@ -5233,7 +5344,8 @@
         "revision": 0
       },
       "score": 55,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-datacite-project-transcription-rules-for-arabic-dari-farsi-and-pashto",
@@ -5256,7 +5368,8 @@
         "revision": 0
       },
       "score": 25,
-      "decision": "retry"
+      "decision": "retry",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-openalex-transformation-in-pashto-language-an-analysis-of-pashto-phrases-and-sentences",
@@ -5277,7 +5390,8 @@
         "revision": 5
       },
       "score": 90,
-      "decision": "enrich"
+      "decision": "enrich",
+      "next_check": "2027-01-02"
     },
     {
       "id": "candidate-datacite-paper-translation-adaptation-or-taw-rud-an-intertextual-study-of-parallels-between-all",
@@ -5298,7 +5412,8 @@
         "revision": 0
       },
       "score": 55,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-s2-two-stage-handcrafted-feature-fusion-and-dimensionality-reduction-with-ensemble-",
@@ -5329,7 +5444,8 @@
         "revision": 5
       },
       "score": 100,
-      "decision": "defer"
+      "decision": "defer",
+      "next_check": "2026-12-27"
     },
     {
       "id": "candidate-kaggle-dataset-junaidaslam00-urdu-pashto-sindhi-topic-classification",
@@ -5350,7 +5466,8 @@
         "revision": 5
       },
       "score": 90,
-      "decision": "enrich"
+      "decision": "enrich",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-datacite-code-vidya-open-free-offline-learning-app-with-verified-lessons-in-16-languages",
@@ -5372,7 +5489,8 @@
         "revision": 0
       },
       "score": 8,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-zenodo-paper-resource-99c6777aa0308d21",
@@ -5393,7 +5511,8 @@
         "revision": 0
       },
       "score": 0,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-datacite-project-resource-99c6777aa0308d21",
@@ -5414,7 +5533,8 @@
         "revision": 0
       },
       "score": 0,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-s2-resource-6f4e94c4e168c3ee",
@@ -5435,8 +5555,931 @@
         "revision": 0
       },
       "score": 45,
-      "decision": "review"
+      "decision": "hold",
+      "next_check": "2027-01-02"
     }
   ],
-  "simulation": false
+  "simulation": false,
+  "rechecks": [
+    {
+      "id": "candidate-datacite-code-pashto-stemmer-a-grammar-driven-rule-based-stemmer-for-pashto",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25643188",
+      "category": "code",
+      "source": "datacite",
+      "title": "Pashto Stemmer: A Grammar-Driven Rule-Based Stemmer for Pashto",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-datacite-dataset-pushto-dictionary-top-1-000-core-pashto-words-open-sample",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.24692596",
+      "category": "dataset",
+      "source": "datacite",
+      "title": "Pushto Dictionary — Top 1,000 Core Pashto Words (Open Sample)",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-datacite-project-transcription-rules-for-arabic-dari-farsi-and-pashto",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25529716",
+      "category": "project",
+      "source": "datacite",
+      "title": "Transcription Rules for Arabic, Dari, Farsi, and Pashto",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-hf-dataset-ahmadsajid2026-pashto-engineering-dictionary",
+      "url": "https://huggingface.co/datasets/Ahmadsajid2026/pashto-engineering-dictionary",
+      "category": "dataset",
+      "source": "huggingface",
+      "title": "Ahmadsajid2026/pashto-engineering-dictionary",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-hf-dataset-junaid008-pak-pashto-roman",
+      "url": "https://huggingface.co/datasets/junaid008/pak_pashto_roman",
+      "category": "dataset",
+      "source": "huggingface",
+      "title": "junaid008/pak_pashto_roman",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-english-translation-showcase",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-english-translation-showcase",
+      "category": "dataset",
+      "source": "huggingface",
+      "title": "nassimjp/pashto-english-translation-showcase",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-legal-context-2k-raw-data",
+      "url": "https://huggingface.co/datasets/nassimjp/Pashto-Legal-Context-2K-Raw-Data",
+      "category": "dataset",
+      "source": "huggingface",
+      "title": "nassimjp/Pashto-Legal-Context-2K-Raw-Data",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-nepali-sft-4ways",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-nepali-sft-4ways",
+      "category": "dataset",
+      "source": "huggingface",
+      "title": "nassimjp/pashto-nepali-sft-4ways",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-thai-parallel-corpus",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-thai-parallel-corpus",
+      "category": "dataset",
+      "source": "huggingface",
+      "title": "nassimjp/pashto-thai-parallel-corpus",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-spanish-pashto-parallel-reverse-corpus",
+      "url": "https://huggingface.co/datasets/nassimjp/spanish-pashto-parallel-reverse-corpus",
+      "category": "dataset",
+      "source": "huggingface",
+      "title": "nassimjp/spanish-pashto-parallel-reverse-corpus",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-turkish-pashto-parallel-corpus",
+      "url": "https://huggingface.co/datasets/nassimjp/turkish-pashto-parallel-corpus",
+      "category": "dataset",
+      "source": "huggingface",
+      "title": "nassimjp/turkish-pashto-parallel-corpus",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-hf-dataset-tasal9-zamai-pashto-mega-dataset",
+      "url": "https://huggingface.co/datasets/tasal9/ZamAI-Pashto-Mega-Dataset",
+      "category": "dataset",
+      "source": "huggingface",
+      "title": "tasal9/ZamAI-Pashto-Mega-Dataset",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-hf-model-cptn-maazff37-whisper-small-pashto",
+      "url": "https://huggingface.co/Cptn-maazff37/whisper-small-Pashto__",
+      "category": "model",
+      "source": "huggingface",
+      "title": "Cptn-maazff37/whisper-small-Pashto__",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-hf-model-mibarhim-whisper-small-pashto",
+      "url": "https://huggingface.co/mibarhim/whisper-small-pashto",
+      "category": "model",
+      "source": "huggingface",
+      "title": "mibarhim/whisper-small-pashto",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-hf-model-muumair11-qehwa-pashto-llm-q4-k-m-gguf",
+      "url": "https://huggingface.co/muumair11/Qehwa-Pashto-LLM-Q4_K_M-GGUF",
+      "category": "model",
+      "source": "huggingface",
+      "title": "muumair11/Qehwa-Pashto-LLM-Q4_K_M-GGUF",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-openalex-consonants-in-pashto",
+      "url": "https://doi.org/10.34577/00005085",
+      "category": "paper",
+      "source": "openalex",
+      "title": "Consonants in Pashto",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-openalex-ergativity-in-pashto",
+      "url": "https://doi.org/10.5281/zenodo.5789884",
+      "category": "paper",
+      "source": "openalex",
+      "title": "Ergativity in Pashto",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-openalex-ilm-shaili-package-pashto-pashto",
+      "url": "https://doi.org/10.5281/zenodo.20704658",
+      "category": "paper",
+      "source": "openalex",
+      "title": "ILM Shaili Package — pashto (pashto)",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-s2-a-comparative-analysis-of-phonetic-representation-pashto-script-in-contrast-with",
+      "url": "https://doi.org/10.70436/nujah.v2i01.33",
+      "category": "paper",
+      "source": "other",
+      "title": "A Comparative Analysis of Phonetic Representation: Pashto Script in Contrast with Farsi, Urdu, and Arabic",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-s2-a-study-of-the-syntactic-relationship-between-subject-and-verb-in-pashto",
+      "url": "https://doi.org/10.70436/nujah.v2i02.25",
+      "category": "paper",
+      "source": "other",
+      "title": "A study of the syntactic relationship between subject and verb in Pashto",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-s2-an-analytical-study-of-emotions-and-feelings-in-the-poetry-of-several-contempora",
+      "url": "https://doi.org/10.64394/10.64394/njll.v3i1.82",
+      "category": "paper",
+      "source": "other",
+      "title": "An Analytical Study of Emotions and Feelings in the Poetry of Several Contemporary Pashto Poets",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-s2-between-afghanistan-and-the-caucasus-historical-linguistic-connections-and-cultu",
+      "url": "https://doi.org/10.69040/29794595.2026.01.01.03",
+      "category": "paper",
+      "source": "other",
+      "title": "Between Afghanistan and the Caucasus: Historical Linguistic Connections and Cultural Parallels between Pashto and Ossetic",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-s2-detection-of-hate-and-dehumanizing-speech-in-pashto-text-using-machine-learning-",
+      "url": "https://doi.org/10.62810/jns.v9i2.580",
+      "category": "paper",
+      "source": "other",
+      "title": "Detection of Hate and Dehumanizing Speech in Pashto Text Using Machine Learning Algorithms",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-s2-implementation-specific-performance-evaluation-and-security-strength-interpretat",
+      "url": "https://doi.org/10.67314/harij.v2i1.24",
+      "category": "paper",
+      "source": "other",
+      "title": "Implementation Specific Performance Evaluation and Security Strength Interpretation of Cryptographic Algorithms for a Selected Unicode-Encoded Pashto Text Sample",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-s2-multilevel-deep-feature-fusion-and-dimensionality-reduction-for-handwriting-base",
+      "url": "https://doi.org/10.17762/jidmis.v3.6528",
+      "category": "paper",
+      "source": "other",
+      "title": "Multilevel Deep Feature Fusion and Dimensionality Reduction for Handwriting Based Gender Prediction Using EfficientNet-B0 and ResNet50: Evidence from Pashto Handwriting",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-s2-two-stage-handcrafted-feature-fusion-and-dimensionality-reduction-with-ensemble-",
+      "url": "https://doi.org/10.17762/jidmis.v3.6068",
+      "category": "paper",
+      "source": "other",
+      "title": "Two-Stage Handcrafted Feature Fusion and Dimensionality Reduction with Ensemble Learning for Gender Prediction from Low-Resource Pashto Handwriting: A Multi-Resolution Benchmark",
+      "attempt": 1,
+      "next": "2026-12-27"
+    },
+    {
+      "id": "candidate-datacite-code-pashto-stemmer-a-grammar-driven-rule-based-stemmer-for-pashto",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25643189",
+      "category": "code",
+      "source": "datacite",
+      "title": "Pashto Stemmer: A Grammar-Driven Rule-Based Stemmer for Pashto",
+      "attempt": 1,
+      "next": "2027-01-02"
+    },
+    {
+      "id": "candidate-hf-dataset-hussainshafiq-pashto-sft-mixture",
+      "url": "https://huggingface.co/datasets/hussainshafiq/Pashto-SFT-Mixture",
+      "category": "dataset",
+      "source": "huggingface",
+      "title": "hussainshafiq/Pashto-SFT-Mixture",
+      "attempt": 1,
+      "next": "2027-01-02"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-polish-pashto-sft",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-polish-pashto-sft",
+      "category": "dataset",
+      "source": "huggingface",
+      "title": "nassimjp/pashto-polish-pashto-sft",
+      "attempt": 1,
+      "next": "2027-01-02"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-trove-of-words",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-trove-of-words",
+      "category": "dataset",
+      "source": "huggingface",
+      "title": "nassimjp/pashto-trove-of-words",
+      "attempt": 1,
+      "next": "2027-01-02"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-zirak-pashto-thinking-sft",
+      "url": "https://huggingface.co/datasets/nassimjp/Zirak-Pashto-Thinking-SFT",
+      "category": "dataset",
+      "source": "huggingface",
+      "title": "nassimjp/Zirak-Pashto-Thinking-SFT",
+      "attempt": 1,
+      "next": "2027-01-02"
+    },
+    {
+      "id": "candidate-openalex-transformation-in-pashto-language-an-analysis-of-pashto-phrases-and-sentences",
+      "url": "https://doi.org/10.58329/criss.v2i4.57",
+      "category": "paper",
+      "source": "openalex",
+      "title": "Transformation in Pashto Language An Analysis of Pashto Phrases and Sentences",
+      "attempt": 1,
+      "next": "2027-01-02"
+    },
+    {
+      "id": "candidate-s2-a-study-on-the-agreement-of-transitive-compounds-in-the-pashto-language",
+      "url": "https://doi.org/10.70436/nussj.v3i04.111",
+      "category": "paper",
+      "source": "other",
+      "title": "A Study on the Agreement of Transitive Compounds in the Pashto Language",
+      "attempt": 1,
+      "next": "2027-01-02"
+    },
+    {
+      "id": "candidate-s2-paragraph-writing-skills-in-the-pashto-language-structure-types-functions-and-pr",
+      "url": "https://doi.org/10.55544/ijrah.6.5.33",
+      "category": "paper",
+      "source": "other",
+      "title": "Paragraph Writing Skills in the Pashto Language: Structure, Types, Functions, and Principles",
+      "attempt": 1,
+      "next": "2027-01-02"
+    },
+    {
+      "id": "candidate-s2-pashto-fricatives-in-english-speech-and-x-production-among-yusafzai-undergraduat",
+      "url": "https://doi.org/10.68156/hqmssf94",
+      "category": "paper",
+      "source": "other",
+      "title": "PASHTO FRICATIVES IN ENGLISH SPEECH: /Ħ/ AND /X/ PRODUCTION AMONG YUSAFZAI UNDERGRADUATES IN KHYBER PAKHTUNKHWA, PAKISTAN",
+      "attempt": 1,
+      "next": "2027-01-02"
+    },
+    {
+      "id": "candidate-s2-pashto-language-development-planning-and-policy",
+      "url": "https://doi.org/10.47175/rielsj.v7i3.1320",
+      "category": "paper",
+      "source": "other",
+      "title": "Pashto Language Development Planning and Policy",
+      "attempt": 1,
+      "next": "2027-01-02"
+    },
+    {
+      "id": "candidate-s2-pashto-language-planning-in-pakistan-1947-2026-from-marginalisation-to-revitalis",
+      "url": "https://doi.org/10.1080/14664208.2026.2775410",
+      "category": "paper",
+      "source": "other",
+      "title": "Pashto Language Planning in Pakistan (1947–2026): From Marginalisation to Revitalisation",
+      "attempt": 1,
+      "next": "2027-01-02"
+    },
+    {
+      "id": "candidate-s2-resource-6f4e94c4e168c3ee",
+      "url": "https://doi.org/10.63468/alrr.165",
+      "category": "paper",
+      "source": "other",
+      "title": "په کاکړۍ غاړو او ټپو کښي د پښتو د ادب تيوري څرکونه",
+      "attempt": 1,
+      "next": "2027-01-02"
+    },
+    {
+      "id": "candidate-s2-the-challenges-of-pashto-dictation-at-schools-of-afghanistan",
+      "url": "https://doi.org/10.36099/ajahss8.9.4",
+      "category": "paper",
+      "source": "other",
+      "title": "The Challenges of Pashto Dictation at Schools of Afghanistan",
+      "attempt": 1,
+      "next": "2027-01-02"
+    },
+    {
+      "id": "candidate-s2-the-technique-of-interior-monologue-in-pashto-narrative",
+      "url": "https://doi.org/10.64394/10.64394/njll.v3i1.79",
+      "category": "paper",
+      "source": "other",
+      "title": "The Technique of Interior Monologue in Pashto Narrative",
+      "attempt": 1,
+      "next": "2027-01-02"
+    },
+    {
+      "id": "candidate-s2-the-use-of-polysemous-words-in-the-pashto-language",
+      "url": "https://doi.org/10.70436/nujah.v2i01.24",
+      "category": "paper",
+      "source": "other",
+      "title": "The Use of Polysemous Words in the Pashto Language",
+      "attempt": 1,
+      "next": "2027-01-02"
+    },
+    {
+      "id": "candidate-datacite-code-awesome-afghanistan-datasets-v3-0-normalized-multi-domain-open-database-sqlite-d",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25451829",
+      "category": "code",
+      "source": "datacite",
+      "title": "Awesome Afghanistan Datasets v3.0: Normalized Multi-Domain Open Database (SQLite & DuckDB)",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-datacite-code-khairullah-ibrahim-khail-pashto-toolkit-pashto-faker-v0-1-0",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25658401",
+      "category": "code",
+      "source": "datacite",
+      "title": "Khairullah-Ibrahim-Khail/pashto-toolkit: Pashto Faker v0.1.0",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-datacite-code-vidya-open-free-offline-learning-app-with-verified-lessons-in-16-languages",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25362563",
+      "category": "code",
+      "source": "datacite",
+      "title": "Vidya Open: free, offline learning app with verified lessons in 16 languages",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-datacite-paper-a-poplackian-analysis-of-english-pashto-code-switching-in-pashto-television-talk",
+      "url": "https://doi.org/10.5281/zenodo.25188150",
+      "category": "paper",
+      "source": "datacite",
+      "title": "A POPLACKIAN ANALYSIS OF ENGLISH-PASHTO CODE-SWITCHING IN PASHTO TELEVISION TALK SHOWS",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-datacite-paper-bridging-upstream-ai-flood-forecasting-and-multilingual-last-mile-dissemination-",
+      "url": "https://doi.org/10.5281/zenodo.25378617",
+      "category": "paper",
+      "source": "datacite",
+      "title": "Bridging Upstream AI Flood Forecasting and Multilingual Last-Mile Dissemination: A Hybrid Early Warning Architecture for Khyber Pakhtunkhwa, Pakistan",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-datacite-paper-translation-adaptation-or-taw-rud-an-intertextual-study-of-parallels-between-all",
+      "url": "https://doi.org/10.5281/zenodo.25481331",
+      "category": "paper",
+      "source": "datacite",
+      "title": "Translation, Adaptation or Tawārud? An Intertextual Study of Parallels Between Allama Muhammad Iqbal and the Pashto Poets Khushal Khan Khattak and Rahman Baba",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-datacite-project-resource-99c6777aa0308d21",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25339822",
+      "category": "project",
+      "source": "datacite",
+      "title": "د ویجاړۍ او نا امیدۍ شعرونه: د شخړې او جګړې له امله د غم او بېلتون زغمل",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-gh-code-dynamatic-net-jalali-php",
+      "url": "https://github.com/dynamatic-net/jalali-php",
+      "category": "code",
+      "source": "github",
+      "title": "dynamatic-net/jalali-php",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-gh-code-laal-community-dataset-solar-hijri-calendar",
+      "url": "https://github.com/Laal-Community/dataset-solar-hijri-calendar",
+      "category": "code",
+      "source": "github",
+      "title": "Laal-Community/dataset-solar-hijri-calendar",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-gh-code-pawnsmaster-codex-rtl-toolkit",
+      "url": "https://github.com/pawnsmaster/codex-rtl-toolkit",
+      "category": "code",
+      "source": "github",
+      "title": "pawnsmaster/codex-rtl-toolkit",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-gh-code-sadat113-awesome-afghanistan-datasets",
+      "url": "https://github.com/sadat113/awesome-afghanistan-datasets",
+      "category": "code",
+      "source": "github",
+      "title": "sadat113/awesome-afghanistan-datasets",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-gh-code-tameemkharbey-pashto-dari-stt-tts",
+      "url": "https://github.com/Tameemkharbey/pashto-dari-stt-tts",
+      "category": "code",
+      "source": "github",
+      "title": "Tameemkharbey/pashto-dari-stt-tts",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-gh-project-hamidafghan-lorem",
+      "url": "https://github.com/hamidafghan/lorem",
+      "category": "project",
+      "source": "github",
+      "title": "hamidafghan/lorem",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-gh-project-masoudalizai-poha",
+      "url": "https://github.com/masoudalizai/Poha",
+      "category": "project",
+      "source": "github",
+      "title": "masoudalizai/Poha",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-gitlab-project-golamrabbiii-persian-urdu-nastaliq-fonts-archive",
+      "url": "https://gitlab.com/golamrabbiii/Persian-Urdu-Nastaliq-Fonts-Archive",
+      "category": "project",
+      "source": "gitlab",
+      "title": "golamrabbiii/Persian-Urdu-Nastaliq-Fonts-Archive",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-tebi-stf",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-tebi-stf",
+      "category": "dataset",
+      "source": "huggingface",
+      "title": "nassimjp/pashto-tebi-stf",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-hf-dataset-thomcles-pangloss-pashto",
+      "url": "https://huggingface.co/datasets/Thomcles/Pangloss-Pashto",
+      "category": "dataset",
+      "source": "huggingface",
+      "title": "Thomcles/Pangloss-Pashto",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-hf-model-abdulrazaqkamarkhail-pashto-sentiment-xlmr",
+      "url": "https://huggingface.co/AbdulrazaqKamarkhail/pashto-sentiment-xlmr",
+      "category": "model",
+      "source": "huggingface",
+      "title": "AbdulrazaqKamarkhail/pashto-sentiment-xlmr",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-hf-model-hamzanaseem47-whisper-small-pashto-admissions",
+      "url": "https://huggingface.co/hamzanaseem47/whisper-small-pashto-admissions",
+      "category": "model",
+      "source": "huggingface",
+      "title": "hamzanaseem47/whisper-small-pashto-admissions",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-hf-model-hussainshafiq-pashto-frontier-blindspots",
+      "url": "https://huggingface.co/hussainshafiq/pashto-frontier-blindspots",
+      "category": "model",
+      "source": "huggingface",
+      "title": "hussainshafiq/pashto-frontier-blindspots",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-hf-model-islamicmaster95-whisper-small-pashto-v1",
+      "url": "https://huggingface.co/islamicmaster95/whisper-small-pashto-v1",
+      "category": "model",
+      "source": "huggingface",
+      "title": "islamicmaster95/whisper-small-pashto-v1",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-hf-model-maimoonakifayat-mms-1b-pashto-urdu-asr",
+      "url": "https://huggingface.co/maimoonakifayat/mms-1b-pashto-urdu-asr",
+      "category": "model",
+      "source": "huggingface",
+      "title": "maimoonakifayat/mms-1b-pashto-urdu-asr",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-hf-model-nassimjp-bassarki-x2-6-4b-mid-training-pashto-checkpoint",
+      "url": "https://huggingface.co/nassimjp/Bassarki-X2.6-4B-Mid-Training-Pashto-Checkpoint",
+      "category": "model",
+      "source": "huggingface",
+      "title": "nassimjp/Bassarki-X2.6-4B-Mid-Training-Pashto-Checkpoint",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-hf-model-nassimjp-bassarki-x2-6-4b-pashto",
+      "url": "https://huggingface.co/nassimjp/Bassarki-X2.6-4B-Pashto",
+      "category": "model",
+      "source": "huggingface",
+      "title": "nassimjp/Bassarki-X2.6-4B-Pashto",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-hf-model-nassimjp-bassarki-x2-6-4b-pashto-gguf",
+      "url": "https://huggingface.co/nassimjp/Bassarki-X2.6-4B-Pashto-GGUF",
+      "category": "model",
+      "source": "huggingface",
+      "title": "nassimjp/Bassarki-X2.6-4B-Pashto-GGUF",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-hf-model-nassimjp-pashto-phi-4-mini-reasoning",
+      "url": "https://huggingface.co/nassimjp/Pashto-Phi-4-mini-reasoning",
+      "category": "model",
+      "source": "huggingface",
+      "title": "nassimjp/Pashto-Phi-4-mini-reasoning",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-hf-model-noor-khan-pashto-sentiment",
+      "url": "https://huggingface.co/Noor-Khan/pashto-sentiment",
+      "category": "model",
+      "source": "huggingface",
+      "title": "Noor-Khan/pashto-sentiment",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-hf-model-plda-pashto-pashto-spell-corrector-byt5",
+      "url": "https://huggingface.co/PLDA-Pashto/pashto-spell-corrector-byt5",
+      "category": "model",
+      "source": "huggingface",
+      "title": "PLDA-Pashto/pashto-spell-corrector-byt5",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-hf-model-qasamkhan-english-pashto-nllb",
+      "url": "https://huggingface.co/Qasamkhan/english-pashto-nllb",
+      "category": "model",
+      "source": "huggingface",
+      "title": "Qasamkhan/english-pashto-nllb",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-hf-model-shahid4017-pashto-ocr-deepseek-lora",
+      "url": "https://huggingface.co/shahid4017/pashto-ocr-deepseek-lora",
+      "category": "model",
+      "source": "huggingface",
+      "title": "shahid4017/pashto-ocr-deepseek-lora",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-hf-model-tinyopsec-minicpm5-1b-pashto-gguf",
+      "url": "https://huggingface.co/tinyopsec/MiniCPM5-1B-Pashto-GGUF",
+      "category": "model",
+      "source": "huggingface",
+      "title": "tinyopsec/MiniCPM5-1B-Pashto-GGUF",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-hf-model-tinyopsec-minicpm5-2b-pashto-gguf",
+      "url": "https://huggingface.co/tinyopsec/MiniCPM5-2B-Pashto-GGUF",
+      "category": "model",
+      "source": "huggingface",
+      "title": "tinyopsec/MiniCPM5-2B-Pashto-GGUF",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-kaggle-dataset-ffatty-plaintext-wikipedia-pashto",
+      "url": "https://www.kaggle.com/datasets/ffatty/plaintext-wikipedia-full-pashto",
+      "category": "dataset",
+      "source": "kaggle",
+      "title": "Plaintext Wikipedia (Pashto)",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-kaggle-dataset-itssabtain-pashto-asr-dataset",
+      "url": "https://www.kaggle.com/datasets/itssabtain/pashto-asr-dataset",
+      "category": "dataset",
+      "source": "kaggle",
+      "title": "Pashto-ASR-Dataset",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-kaggle-dataset-junaidaslam00-urdu-pashto-sindhi-topic-classification",
+      "url": "https://www.kaggle.com/datasets/junaidaslam00/pakistan-languages-topic-classification",
+      "category": "dataset",
+      "source": "kaggle",
+      "title": "Urdu, Pashto, Sindhi Topic Classification",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-kaggle-dataset-khairullahsahil-pashto-sentiment-analysis-dataset",
+      "url": "https://www.kaggle.com/datasets/khairullahsahil/pashto-sentiment-dataset",
+      "category": "dataset",
+      "source": "kaggle",
+      "title": "Pashto Sentiment Analysis Dataset",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-kaggle-dataset-khairullahsahil-pashto-topic-classification-dataset",
+      "url": "https://www.kaggle.com/datasets/khairullahsahil/pashto-topic-classification-dataset",
+      "category": "dataset",
+      "source": "kaggle",
+      "title": "Pashto Topic Classification Dataset",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-kaggle-dataset-shoaib2580-pushto-dataset",
+      "url": "https://www.kaggle.com/datasets/shoaib2580/pushto-dataset",
+      "category": "dataset",
+      "source": "kaggle",
+      "title": "Pushto Dataset",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-openalex-anglicism-in-pashto-a-case-study-of-pashto-media",
+      "url": "https://pashto.org.pk/index.php/path/article/view/433",
+      "category": "paper",
+      "source": "openalex",
+      "title": "Anglicism in Pashto: A Case Study of Pashto Media",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-openalex-learning-pashto-intensive-elementary-and-secondary-pashto-for-students-and-profe",
+      "url": "https://kb.osu.edu/bitstream/1811/62188/1/MESC_Pashto_Course_Azami.pdf",
+      "category": "paper",
+      "source": "openalex",
+      "title": "Learning Pashto: Intensive Elementary and Secondary Pashto for Students and Professionals",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-openalex-negation-in-pashto",
+      "url": "https://doi.org/10.5281/zenodo.18233955",
+      "category": "paper",
+      "source": "openalex",
+      "title": "Negation in Pashto",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-openalex-pashto",
+      "url": "https://doi.org/10.4324/9780203214961-26",
+      "category": "paper",
+      "source": "openalex",
+      "title": "Pashto",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-openalex-pashto-article-pashto-language-sub-dialects-of-pashto-language",
+      "url": "https://pashto.org.pk/index.php/path/article/view/195",
+      "category": "paper",
+      "source": "openalex",
+      "title": "Pashto article Pashto Language: Sub dialects of Pashto language",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-openalex-pashto-language-the-role-of-curriculum-in-the-promotion-of-pashto-language",
+      "url": "https://pashto.org.pk/index.php/path/article/view/471",
+      "category": "paper",
+      "source": "openalex",
+      "title": "Pashto Language The role of Curriculum in the promotion of Pashto language",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-openalex-pashto-pashto-english-english-pashto-dictionary-phrasebook",
+      "url": "https://ci.nii.ac.jp/ncid/BB20780592",
+      "category": "paper",
+      "source": "openalex",
+      "title": "Pashto : Pashto-English, English-Pashto dictionary & phrasebook",
+      "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-zenodo-paper-resource-99c6777aa0308d21",
+      "url": "https://zenodo.org/records/25339823",
+      "category": "paper",
+      "source": "zenodo",
+      "title": "د ویجاړۍ او نا امیدۍ شعرونه: د شخړې او جګړې له امله د غم او بېلتون زغمل",
+      "attempt": 2,
+      "next": "2027-01-09"
+    }
+  ],
+  "followup": [
+    {
+      "id": "candidate-hf-model-ihanif-pashto-kenlm-5gram",
+      "source": "huggingface",
+      "url": "https://huggingface.co/ihanif/pashto-kenlm-5gram",
+      "title": "ihanif/pashto-kenlm-5gram",
+      "metadata": {
+        "license": "cc-by-4.0",
+        "tasks": [
+          "nlp"
+        ]
+      },
+      "reason": "checks_passed",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 100,
+      "decision": "publish"
+    },
+    {
+      "id": "candidate-hf-model-ihanif-pashto-tokenizer",
+      "source": "huggingface",
+      "url": "https://huggingface.co/ihanif/pashto-tokenizer",
+      "title": "ihanif/pashto-tokenizer",
+      "metadata": {
+        "license": "cc-by-4.0",
+        "tasks": [
+          "nlp"
+        ]
+      },
+      "reason": "checks_passed",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 100,
+      "decision": "publish"
+    },
+    {
+      "id": "candidate-kaggle-dataset-karimnaimy-pashto-common-voice-26-0-preprocessed",
+      "source": "kaggle",
+      "url": "https://www.kaggle.com/datasets/karimnaimy/pashto-common-voice-26-0-preprocessed",
+      "title": "Pashto Common Voice 26.0 Preprocessed",
+      "metadata": {
+        "license": "cc-by-sa-4.0",
+        "tasks": [
+          "speech"
+        ]
+      },
+      "reason": "checks_passed",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 100,
+      "decision": "publish"
+    },
+    {
+      "id": "candidate-kaggle-dataset-karimnaimy-pashto-common-voice-26-0-preprocessed-subset",
+      "source": "kaggle",
+      "url": "https://www.kaggle.com/datasets/karimnaimy/pashto-common-voice-26-0-preprocessed-subset",
+      "title": "Pashto Common Voice 26.0 Preprocessed Subset",
+      "metadata": {
+        "license": "cc-by-sa-4.0",
+        "tasks": [
+          "speech"
+        ]
+      },
+      "reason": "checks_passed",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 100,
+      "decision": "publish"
+    },
+    {
+      "id": "candidate-kaggle-dataset-junaidaslam00-roman-pashto-transliteration-pairs",
+      "source": "kaggle",
+      "url": "https://www.kaggle.com/datasets/junaidaslam00/pakistan-roman-pashto-transliteration",
+      "title": "Roman Pashto Transliteration Pairs",
+      "metadata": {
+        "license": "cc-by-4.0",
+        "tasks": [
+          "nlp"
+        ]
+      },
+      "reason": "checks_passed",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 100,
+      "decision": "publish"
+    }
+  ]
 }
