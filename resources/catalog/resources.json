@@ -1,6 +1,6 @@
 {
   "version": "1.1.1",
-  "updated_on": "2026-12-27",
+  "updated_on": "2026-12-26",
   "resources": [
     {
       "id": "dataset-google-fleurs",
@@ -8363,6 +8363,141 @@
       },
       "license": "mit",
       "license_url": "https://github.com/Sabtain-Dev/STT-Whisper-Pashto",
+      "access_type": "open"
+    },
+    {
+      "id": "candidate-hf-dataset-ffatty-plaintext-wikipedia-full-pashto",
+      "title": "ffatty/plaintext-wikipedia-full-pashto",
+      "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-pashto",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto llm",
+      "tasks": [
+        "llm"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "pashto_evidence": {
+        "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+        "evidence_url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-pashto",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "license": "cc-by-sa-4.0",
+      "license_url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-pashto",
+      "access_type": "open"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-aya-stf-pashto",
+      "title": "nassimjp/aya-stf-pashto",
+      "url": "https://huggingface.co/datasets/nassimjp/aya-stf-pashto",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto llm",
+      "tasks": [
+        "llm"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "pashto_evidence": {
+        "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+        "evidence_url": "https://huggingface.co/datasets/nassimjp/aya-stf-pashto",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/datasets/nassimjp/aya-stf-pashto",
+      "access_type": "open"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-classic-pashto-reasoning-jokes",
+      "title": "nassimjp/classic-pashto-reasoning-jokes",
+      "url": "https://huggingface.co/datasets/nassimjp/classic-pashto-reasoning-jokes",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto llm",
+      "tasks": [
+        "llm"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "pashto_evidence": {
+        "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+        "evidence_url": "https://huggingface.co/datasets/nassimjp/classic-pashto-reasoning-jokes",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://huggingface.co/datasets/nassimjp/classic-pashto-reasoning-jokes",
+      "access_type": "open"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-common-voice-27-pashto-text",
+      "title": "nassimjp/common-voice-27-pashto-text",
+      "url": "https://huggingface.co/datasets/nassimjp/common-voice-27-pashto-text",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto speech",
+      "tasks": [
+        "speech"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "pashto_evidence": {
+        "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+        "evidence_url": "https://huggingface.co/datasets/nassimjp/common-voice-27-pashto-text",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "license": "cc0-1.0",
+      "license_url": "https://huggingface.co/datasets/nassimjp/common-voice-27-pashto-text",
+      "access_type": "open"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-fible-pashto-reasoning",
+      "title": "nassimjp/fible-pashto-reasoning",
+      "url": "https://huggingface.co/datasets/nassimjp/fible-pashto-reasoning",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto llm",
+      "tasks": [
+        "llm"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "pashto_evidence": {
+        "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+        "evidence_url": "https://huggingface.co/datasets/nassimjp/fible-pashto-reasoning",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/datasets/nassimjp/fible-pashto-reasoning",
       "access_type": "open"
     }
   ]
