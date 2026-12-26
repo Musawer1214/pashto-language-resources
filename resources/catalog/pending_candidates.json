@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-11-14T11:05:42.491254+00:00",
+  "generated_on": "2026-12-26T10:47:33.756319+00:00",
   "sources": [
     "kaggle-datasets",
     "huggingface-datasets",
@@ -10,17 +10,15 @@
     "openalex",
     "crossref",
     "zenodo",
-    "dataverse",
     "datacite",
-    "arxiv",
-    "semantic-scholar"
+    "arxiv"
   ],
-  "candidate_count": 46,
+  "candidate_count": 52,
   "candidates": [
     {
-      "id": "candidate-datacite-paper-abstracts-and-authors-of-dari-and-pashto-articles-english",
-      "title": "Abstracts and Authors of Dari and Pashto Articles (English)",
-      "url": "https://opendata.uni-halle.de//handle/1981185920/128027",
+      "id": "candidate-datacite-paper-a-poplackian-analysis-of-english-pashto-code-switching-in-pashto-television-talk",
+      "title": "A POPLACKIAN ANALYSIS OF ENGLISH-PASHTO CODE-SWITCHING IN PASHTO TELEVISION TALK SHOWS",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25188150",
       "category": "paper",
       "source": "datacite",
       "status": "candidate",
@@ -29,31 +27,7 @@
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
-        "evidence_url": "https://opendata.uni-halle.de//handle/1981185920/128027",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "paper",
-        "datacite"
-      ]
-    },
-    {
-      "id": "candidate-datacite-paper-abstracts-and-authors-of-english-articles-pashto",
-      "title": "Abstracts and Authors of English Articles Pashto)",
-      "url": "https://opendata.uni-halle.de//handle/1981185920/128029",
-      "category": "paper",
-      "source": "datacite",
-      "status": "candidate",
-      "summary": "Candidate record returned from DataCite DOI search for Pashto.",
-      "primary_use": "Needs maintainer review before promotion to verified catalog.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
-        "evidence_url": "https://opendata.uni-halle.de//handle/1981185920/128029",
+        "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.25188150",
         "markers": [
           "pashto"
         ]
@@ -90,6 +64,54 @@
       ]
     },
     {
+      "id": "candidate-datacite-code-awesome-afghanistan-datasets-v3-0-normalized-multi-domain-open-database-sqlite-d",
+      "title": "Awesome Afghanistan Datasets v3.0: Normalized Multi-Domain Open Database (SQLite & DuckDB)",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25451830",
+      "category": "code",
+      "source": "datacite",
+      "status": "candidate",
+      "summary": "A production-ready, normalized 19-table relational database (SQLite and DuckDB) and open-data repository for Afghanistan (ISO3: AFG), unifying 28,824 typed observations across six domains (Geography & Infrastructure; Health, Education & Hum",
+      "primary_use": "Needs maintainer review before promotion to verified catalog.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
+        "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.25451830",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "candidate",
+        "code",
+        "datacite"
+      ]
+    },
+    {
+      "id": "candidate-datacite-paper-bridging-upstream-ai-flood-forecasting-and-multilingual-last-mile-dissemination-",
+      "title": "Bridging Upstream AI Flood Forecasting and Multilingual Last-Mile Dissemination: A Hybrid Early Warning Architecture for Khyber Pakhtunkhwa, Pakistan",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25378617",
+      "category": "paper",
+      "source": "datacite",
+      "status": "candidate",
+      "summary": "Catastrophic monsoon and flash floods across Khyber Pakhtunkhwa (KP), Pakistan—exemplified by the devastating 2022 floods along the Swat, Panjkora, and Kabul river basins—highlight two persistent operational bottlenecks in disaster risk red",
+      "primary_use": "Needs maintainer review before promotion to verified catalog.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
+        "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.25378617",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "candidate",
+        "paper",
+        "datacite"
+      ]
+    },
+    {
       "id": "candidate-openalex-consonants-in-pashto",
       "title": "Consonants in Pashto",
       "url": "https://doi.org/10.34577/00005085",
@@ -114,18 +136,18 @@
       ]
     },
     {
-      "id": "candidate-datacite-project-effects-of-radiation-on-living-organisms-afghanistan",
-      "title": "Effects of Radiation on Living Organisms (Afghanistan)",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.23911268",
-      "category": "project",
-      "source": "datacite",
+      "id": "candidate-hf-dataset-devvmuhammad-pashto-printed-ocr-lines",
+      "title": "devvMuhammad/pashto-printed-ocr-lines",
+      "url": "https://huggingface.co/datasets/devvMuhammad/pashto-printed-ocr-lines",
+      "category": "dataset",
+      "source": "huggingface",
       "status": "candidate",
-      "summary": "This record preserves a scanned copy of a Pashto-language bachelor’s monograph prepared by Shamsuddin Tand in the Department of General Physics, Faculty of Physics, Kabul University. The title page records the academic year as 1395 Solar Hi",
+      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
       "primary_use": "Needs maintainer review before promotion to verified catalog.",
       "tasks": [],
       "pashto_evidence": {
-        "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
-        "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.23911268",
+        "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
+        "evidence_url": "https://huggingface.co/datasets/devvMuhammad/pashto-printed-ocr-lines",
         "markers": [
           "pashto"
         ]
@@ -133,8 +155,7 @@
       "tags": [
         "pashto",
         "candidate",
-        "project",
-        "datacite"
+        "dataset"
       ]
     },
     {
@@ -162,6 +183,54 @@
       ]
     },
     {
+      "id": "candidate-zenodo-paper-essential-skills-for-a-lexicographer-based-on-pashto-lexicography",
+      "title": "Essential Skills for a Lexicographer: Based on Pashto Lexicography",
+      "url": "https://zenodo.org/records/24845999",
+      "category": "paper",
+      "source": "zenodo",
+      "status": "candidate",
+      "summary": "How Pashto dictionaries meet rules of modern lexicography? Lexicography is a division of linguistic working on recording and developing data of languages. Pashto is one of the languages which do not have many resources in lexicography. Most",
+      "primary_use": "Needs maintainer review before promotion to verified catalog.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
+        "evidence_url": "https://zenodo.org/records/24845999",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "candidate",
+        "paper",
+        "zenodo"
+      ]
+    },
+    {
+      "id": "candidate-zenodo-paper-from-macaulay-s-codifications-to-the-adaptation-of-laws-order-of-1947-and-the-pe",
+      "title": "From Macaulay's codifications to the Adaptation of Laws Order of 1947 and the persistence of English forms",
+      "url": "https://zenodo.org/records/25197070",
+      "category": "paper",
+      "source": "zenodo",
+      "status": "candidate",
+      "summary": "The law administered in Pakistan in 1998 is recognisably the law assembled for British India between the 1830s and the first decade of the twentieth century, retained after partition by a series of adaptation orders and rewritten only in fr",
+      "primary_use": "Needs maintainer review before promotion to verified catalog.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
+        "evidence_url": "https://zenodo.org/records/25197070",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "candidate",
+        "paper",
+        "zenodo"
+      ]
+    },
+    {
       "id": "candidate-gitlab-project-golamrabbiii-persian-urdu-nastaliq-fonts-archive",
       "title": "golamrabbiii/Persian-Urdu-Nastaliq-Fonts-Archive",
       "url": "https://gitlab.com/golamrabbiii/Persian-Urdu-Nastaliq-Fonts-Archive",
@@ -183,6 +252,30 @@
         "candidate",
         "project",
         "gitlab"
+      ]
+    },
+    {
+      "id": "candidate-datacite-paper-grammatical-gender-systems-of-english-urdu-and-pashto-a-comparative-study",
+      "title": "Grammatical Gender Systems Of English, Urdu And Pashto: A Comparative Study",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25018366",
+      "category": "paper",
+      "source": "datacite",
+      "status": "candidate",
+      "summary": "Candidate record returned from DataCite DOI search for Pashto.",
+      "primary_use": "Needs maintainer review before promotion to verified catalog.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
+        "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.25018366",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "candidate",
+        "paper",
+        "datacite"
       ]
     },
     {
@@ -213,57 +306,6 @@
       ]
     },
     {
-      "id": "candidate-gh-project-homayounmmdy-afn-currency-text",
-      "title": "homayounmmdy/afn-currency-text",
-      "url": "https://github.com/homayounmmdy/afn-currency-text",
-      "category": "project",
-      "source": "github",
-      "status": "candidate",
-      "summary": "Convert numbers to legal Afghan Afghani (AFN) wording in Dari and Pashto. Perfect for invoices, banking, and official documents.",
-      "primary_use": "Needs maintainer review before promotion to verified catalog.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "Repository metadata (name/description/topics) includes Pashto markers.",
-        "evidence_url": "https://github.com/homayounmmdy/afn-currency-text",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "project",
-        "github",
-        "afghan",
-        "afghanistan",
-        "banking"
-      ]
-    },
-    {
-      "id": "candidate-datacite-project-identity-formation-language-and-migration-dynamics",
-      "title": "Identity formation, language and migration dynamics",
-      "url": "https://refubium.fu-berlin.de/handle/fub188/53117",
-      "category": "project",
-      "source": "datacite",
-      "status": "candidate",
-      "summary": "The volume examines migration from the Middle East and North Africa (MENA) region to the German diaspora, offering a multifaceted perspective that combines historical and contemporary insights. It moves beyond viewing migration as a momenta",
-      "primary_use": "Needs maintainer review before promotion to verified catalog.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
-        "evidence_url": "https://refubium.fu-berlin.de/handle/fub188/53117",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "project",
-        "datacite"
-      ]
-    },
-    {
       "id": "candidate-openalex-ilm-shaili-package-pashto-pashto",
       "title": "ILM Shaili Package — pashto (pashto)",
       "url": "https://doi.org/10.5281/zenodo.20704658",
@@ -288,18 +330,18 @@
       ]
     },
     {
-      "id": "candidate-datacite-paper-indigenizing-macbeth-qalandar-momand-s-pukhto-translation-as-postcolonial-adapta",
-      "title": "INDIGENIZING MACBETH: QALANDAR MOMAND'S PUKHTO TRANSLATION AS POSTCOLONIAL ADAPTATION",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.23339581",
+      "id": "candidate-openalex-intermediate-pashto-interim-pashto-english-glossary",
+      "title": "Intermediate Pashto. Interim Pashto-English Glossary.",
+      "url": "https://eric.ed.gov/?id=ED338075",
       "category": "paper",
-      "source": "datacite",
+      "source": "openalex",
       "status": "candidate",
-      "summary": "Candidate record returned from DataCite DOI search for Pashto.",
+      "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
       "primary_use": "Needs maintainer review before promotion to verified catalog.",
       "tasks": [],
       "pashto_evidence": {
-        "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
-        "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.23339581",
+        "evidence_text": "Matched by explicit Pashto marker in title from OpenAlex works search.",
+        "evidence_url": "https://eric.ed.gov/?id=ED338075",
         "markers": [
           "pashto"
         ]
@@ -308,7 +350,7 @@
         "pashto",
         "candidate",
         "paper",
-        "datacite"
+        "openalex"
       ]
     },
     {
@@ -339,6 +381,60 @@
       ]
     },
     {
+      "id": "candidate-gh-code-laal-community-dataset-pashto-dictionary",
+      "title": "Laal-Community/dataset-pashto-dictionary",
+      "url": "https://github.com/Laal-Community/dataset-pashto-dictionary",
+      "category": "code",
+      "source": "github",
+      "status": "candidate",
+      "summary": "یک API عمومی و رایگان از واژه‌های پشتو با نویسه‌گردانی لاتین، نوع دستوری، جنس و معنی دری و انگلیسی، همراه با منبع هر مدخل.",
+      "primary_use": "Needs maintainer review before promotion to verified catalog.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Repository metadata (name/description/topics) includes Pashto markers.",
+        "evidence_url": "https://github.com/Laal-Community/dataset-pashto-dictionary",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "candidate",
+        "code",
+        "github",
+        "afghanistan",
+        "api",
+        "dari"
+      ]
+    },
+    {
+      "id": "candidate-gh-code-laal-community-dataset-solar-hijri-calendar",
+      "title": "Laal-Community/dataset-solar-hijri-calendar",
+      "url": "https://github.com/Laal-Community/dataset-solar-hijri-calendar",
+      "category": "code",
+      "source": "github",
+      "status": "candidate",
+      "summary": "یک API عمومی و رایگان برای نام ماه‌ها، روزهای هفته و فصل‌های تقویم هجری شمسی به دری، پشتو و انگلیسی، همراه با تعداد روزها و تطبیق تقریبی با تقویم میلادی.",
+      "primary_use": "Needs maintainer review before promotion to verified catalog.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Repository metadata (name/description/topics) includes Pashto markers.",
+        "evidence_url": "https://github.com/Laal-Community/dataset-solar-hijri-calendar",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "candidate",
+        "code",
+        "github",
+        "afghan-calendar",
+        "afghanistan",
+        "api"
+      ]
+    },
+    {
       "id": "candidate-openalex-learning-pashto-intensive-elementary-and-secondary-pashto-for-students-and-profe",
       "title": "Learning Pashto: Intensive Elementary and Secondary Pashto for Students and Professionals",
       "url": "https://kb.osu.edu/bitstream/1811/62188/1/MESC_Pashto_Course_Azami.pdf",
@@ -363,18 +459,18 @@
       ]
     },
     {
-      "id": "candidate-zenodo-paper-linguistic-challenges-faced-by-secondary-school-students-in-learning-english",
-      "title": "LINGUISTIC CHALLENGES FACED BY SECONDARY SCHOOL STUDENTS IN LEARNING ENGLISH",
-      "url": "https://zenodo.org/records/23940948",
-      "category": "paper",
-      "source": "zenodo",
+      "id": "candidate-gh-project-masoudalizai-poha",
+      "title": "masoudalizai/Poha",
+      "url": "https://github.com/masoudalizai/Poha",
+      "category": "project",
+      "source": "github",
       "status": "candidate",
-      "summary": "This study investigated the linguistic challenges faced by Grade 10 students in public high schools in District D.I. Khan, Khyber Pakhtunkhwa, Pakistan. It aimed to identify the major difficulties students encounter in learning English, exa",
+      "summary": "Offline iPhone tutor for grades 7–12 in Dari, Pashto and English. Ask questions, check citations from 67 Afghan textbooks and practice quizzes with on-device Gemma and EmbeddingGemma.",
       "primary_use": "Needs maintainer review before promotion to verified catalog.",
       "tasks": [],
       "pashto_evidence": {
-        "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
-        "evidence_url": "https://zenodo.org/records/23940948",
+        "evidence_text": "Repository metadata (name/description/topics) includes Pashto markers.",
+        "evidence_url": "https://github.com/masoudalizai/Poha",
         "markers": [
           "pashto"
         ]
@@ -382,56 +478,11 @@
       "tags": [
         "pashto",
         "candidate",
-        "paper",
-        "zenodo"
-      ]
-    },
-    {
-      "id": "candidate-datacite-paper-linguistic-challenges-faced-by-secondary-school-students-in-learning-english",
-      "title": "LINGUISTIC CHALLENGES FACED BY SECONDARY SCHOOL STUDENTS IN LEARNING ENGLISH",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.23940947",
-      "category": "paper",
-      "source": "datacite",
-      "status": "candidate",
-      "summary": "This study investigated the linguistic challenges faced by Grade 10 students in public high schools in District D.I. Khan, Khyber Pakhtunkhwa, Pakistan. It aimed to identify the major difficulties students encounter in learning English, exa",
-      "primary_use": "Needs maintainer review before promotion to verified catalog.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
-        "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.23940947",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "paper",
-        "datacite"
-      ]
-    },
-    {
-      "id": "candidate-datacite-dataset-material-pashto-english-language-pack",
-      "title": "MATERIAL Pashto-English Language Pack",
-      "url": "https://catalog.ldc.upenn.edu/LDC2026S15",
-      "category": "dataset",
-      "source": "datacite",
-      "status": "candidate",
-      "summary": "Introduction MATERIAL Pashto-English Language Pack,(LDC2026S15) was developed by Appen for the IARPA (Intelligence Advanced Research Projects Activity) MATERIAL (Machine Translation for English Retrieval of Information in Any Language) prog",
-      "primary_use": "Needs maintainer review before promotion to verified catalog.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
-        "evidence_url": "https://catalog.ldc.upenn.edu/LDC2026S15",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "dataset",
-        "datacite"
+        "project",
+        "github",
+        "afghanistan",
+        "dari",
+        "education"
       ]
     },
     {
@@ -459,18 +510,18 @@
       ]
     },
     {
-      "id": "candidate-datacite-project-openlogic-in-pashto-pakistan-propositional-logic-and-proof-systems-work-in-progr",
-      "title": "OpenLogic in Pashto — Pakistan: propositional logic and proof systems (work in progress)",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.22307197",
-      "category": "project",
-      "source": "datacite",
+      "id": "candidate-hf-dataset-noor-khan-noor-pashto-corpus-v1-0",
+      "title": "Noor-Khan/noor-pashto-corpus-v1.0",
+      "url": "https://huggingface.co/datasets/Noor-Khan/noor-pashto-corpus-v1.0",
+      "category": "dataset",
+      "source": "huggingface",
       "status": "candidate",
-      "summary": "A work-in-progress machine translation for Pakistani Pashto. This release adds one 108-page proof-systems reader containing 70 of 722 source units: the complete propositional syntax-and-semantics chapter, the proof-systems overview, and the",
+      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
       "primary_use": "Needs maintainer review before promotion to verified catalog.",
       "tasks": [],
       "pashto_evidence": {
-        "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
-        "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.22307197",
+        "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
+        "evidence_url": "https://huggingface.co/datasets/Noor-Khan/noor-pashto-corpus-v1.0",
         "markers": [
           "pashto"
         ]
@@ -478,8 +529,7 @@
       "tags": [
         "pashto",
         "candidate",
-        "project",
-        "datacite"
+        "dataset"
       ]
     },
     {
@@ -509,7 +559,7 @@
     {
       "id": "candidate-openalex-pashto-pashto-english-english-pashto-dictionary-phrasebook",
       "title": "Pashto : Pashto-English, English-Pashto dictionary & phrasebook",
-      "url": "http://ci.nii.ac.jp/ncid/BB20780592",
+      "url": "https://ci.nii.ac.jp/ncid/BB20780592",
       "category": "paper",
       "source": "openalex",
       "status": "candidate",
@@ -518,7 +568,7 @@
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in title from OpenAlex works search.",
-        "evidence_url": "http://ci.nii.ac.jp/ncid/BB20780592",
+        "evidence_url": "https://ci.nii.ac.jp/ncid/BB20780592",
         "markers": [
           "pashto"
         ]
@@ -603,42 +653,18 @@
       ]
     },
     {
-      "id": "candidate-kaggle-dataset-fawadshahidi-pashto-fake-news-detection-dataset",
-      "title": "Pashto Fake News Detection Dataset",
-      "url": "https://www.kaggle.com/datasets/fawadshahidi/pashto-fake-news-detection-dataset",
-      "category": "dataset",
-      "source": "kaggle",
-      "status": "candidate",
-      "summary": "Candidate Kaggle dataset returned from Pashto search.",
-      "primary_use": "Needs maintainer review before promotion to verified catalog.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "Kaggle dataset title/subtitle includes Pashto keyword.",
-        "evidence_url": "https://www.kaggle.com/datasets/fawadshahidi/pashto-fake-news-detection-dataset",
-        "markers": [
-          "Pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "dataset",
-        "kaggle"
-      ]
-    },
-    {
-      "id": "candidate-crossref-pashto-intonation-patterns",
-      "title": "Pashto Intonation Patterns",
-      "url": "https://doi.org/10.21437/interspeech.2017-1353",
+      "id": "candidate-openalex-pashto-conversation-manual-and-pashto-conversation-tapescript",
+      "title": "Pashto Conversation Manual and Pashto Conversation Tapescript.",
+      "url": "https://eric.ed.gov/?id=ED364084",
       "category": "paper",
-      "source": "crossref",
+      "source": "openalex",
       "status": "candidate",
-      "summary": "Candidate paper returned from Crossref search for Pashto.",
+      "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
       "primary_use": "Needs maintainer review before promotion to verified catalog.",
       "tasks": [],
       "pashto_evidence": {
-        "evidence_text": "Matched by explicit Pashto marker in title from Crossref search.",
-        "evidence_url": "https://doi.org/10.21437/interspeech.2017-1353",
+        "evidence_text": "Matched by explicit Pashto marker in title from OpenAlex works search.",
+        "evidence_url": "https://eric.ed.gov/?id=ED364084",
         "markers": [
           "pashto"
         ]
@@ -647,7 +673,7 @@
         "pashto",
         "candidate",
         "paper",
-        "crossref"
+        "openalex"
       ]
     },
     {
@@ -663,54 +689,6 @@
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in title from OpenAlex works search.",
         "evidence_url": "https://pashto.org.pk/index.php/path/article/view/471",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "paper",
-        "openalex"
-      ]
-    },
-    {
-      "id": "candidate-openalex-pashto-seind-analysis-of-first-ever-published-pashto-dictionary",
-      "title": "Pashto Seind: Analysis of First Ever Published Pashto Dictionary",
-      "url": "https://pashto.org.pk/index.php/path/article/view/20",
-      "category": "paper",
-      "source": "openalex",
-      "status": "candidate",
-      "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
-      "primary_use": "Needs maintainer review before promotion to verified catalog.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "Matched by explicit Pashto marker in title from OpenAlex works search.",
-        "evidence_url": "https://pashto.org.pk/index.php/path/article/view/20",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "paper",
-        "openalex"
-      ]
-    },
-    {
-      "id": "candidate-openalex-pashto-semantics",
-      "title": "Pashto Semantics",
-      "url": "https://pashto.org.pk/index.php/path/article/view/46",
-      "category": "paper",
-      "source": "openalex",
-      "status": "candidate",
-      "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
-      "primary_use": "Needs maintainer review before promotion to verified catalog.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "Matched by explicit Pashto marker in title from OpenAlex works search.",
-        "evidence_url": "https://pashto.org.pk/index.php/path/article/view/46",
         "markers": [
           "pashto"
         ]
@@ -744,6 +722,30 @@
         "candidate",
         "dataset",
         "kaggle"
+      ]
+    },
+    {
+      "id": "candidate-datacite-code-pashto-stemmer-a-grammar-driven-rule-based-stemmer-for-pashto",
+      "title": "Pashto Stemmer: A Grammar-Driven Rule-Based Stemmer for Pashto",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25643189",
+      "category": "code",
+      "source": "datacite",
+      "status": "candidate",
+      "summary": "A rule-based Pashto stemmer built from an affix inventory of 118 rules drawn from published grammars, released with two annotated evaluation sets and the scripts that reproduce every figure in the accompanying paper. No machine learning is",
+      "primary_use": "Needs maintainer review before promotion to verified catalog.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
+        "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.25643189",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "candidate",
+        "code",
+        "datacite"
       ]
     },
     {
@@ -795,6 +797,30 @@
       ]
     },
     {
+      "id": "candidate-openalex-pashto-english-glossary-for-the-cal-pashto-materials",
+      "title": "Pashto-English Glossary for the CAL Pashto Materials.",
+      "url": "https://eric.ed.gov/?id=ED364083",
+      "category": "paper",
+      "source": "openalex",
+      "status": "candidate",
+      "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
+      "primary_use": "Needs maintainer review before promotion to verified catalog.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Matched by explicit Pashto marker in title from OpenAlex works search.",
+        "evidence_url": "https://eric.ed.gov/?id=ED364083",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "candidate",
+        "paper",
+        "openalex"
+      ]
+    },
+    {
       "id": "candidate-gh-code-pawnsmaster-codex-rtl-toolkit",
       "title": "pawnsmaster/codex-rtl-toolkit",
       "url": "https://github.com/pawnsmaster/codex-rtl-toolkit",
@@ -828,7 +854,7 @@
       "category": "dataset",
       "source": "kaggle",
       "status": "candidate",
-      "summary": "Wikipedia articles · original plaintext + enriched Parquet",
+      "summary": "Pashto Wikipedia articles | plaintext, Parquet and lexical features",
       "primary_use": "Needs maintainer review before promotion to verified catalog.",
       "tasks": [],
       "pashto_evidence": {
@@ -843,54 +869,6 @@
         "candidate",
         "dataset",
         "kaggle"
-      ]
-    },
-    {
-      "id": "candidate-datacite-dataset-plaintext-wikipedia-ps-parquet-edition",
-      "title": "Plaintext Wikipedia (ps) — Parquet edition",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.24196315",
-      "category": "dataset",
-      "source": "datacite",
-      "status": "candidate",
-      "summary": "Article-level Parquet with a native fastText embedding, per-article TF-IDF (stemmed, L2-normalized against the language corpus), raw word counts, and grouped JSON statistics. Language-level IDF/vocabulary context is in corpus-profile.json.",
-      "primary_use": "Needs maintainer review before promotion to verified catalog.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
-        "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.24196315",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "dataset",
-        "datacite"
-      ]
-    },
-    {
-      "id": "candidate-openalex-pukhto-paradigm",
-      "title": "Pukhto paradigm",
-      "url": "https://doi.org/10.4324/9780203357439-14",
-      "category": "paper",
-      "source": "openalex",
-      "status": "candidate",
-      "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
-      "primary_use": "Needs maintainer review before promotion to verified catalog.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "Matched by explicit Pashto marker in title from OpenAlex works search.",
-        "evidence_url": "https://doi.org/10.4324/9780203357439-14",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "paper",
-        "openalex"
       ]
     },
     {
@@ -918,18 +896,18 @@
       ]
     },
     {
-      "id": "candidate-s2-pushto-language-history",
-      "title": "Pushto Language History",
-      "url": "https://www.semanticscholar.org/paper/06640b0a1b2db7301fa1f8f7e973a6a63377b5c9",
-      "category": "paper",
-      "source": "other",
+      "id": "candidate-zenodo-dataset-pushto-dictionary-top-1-000-core-pashto-words-open-sample",
+      "title": "Pushto Dictionary — Top 1,000 Core Pashto Words (Open Sample)",
+      "url": "https://zenodo.org/records/25469680",
+      "category": "dataset",
+      "source": "zenodo",
       "status": "candidate",
-      "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
+      "summary": "Pushto Dictionary (https://pushtodictionary.com) is a free online Pashto–English–Urdu dictionary launched on 15 November 2026. The full dictionary contains 126,232 entries (70,893 primary lemmas), 197,679 senses, 29,557 proverbs and 504,916",
       "primary_use": "Needs maintainer review before promotion to verified catalog.",
       "tasks": [],
       "pashto_evidence": {
-        "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
-        "evidence_url": "https://www.semanticscholar.org/paper/06640b0a1b2db7301fa1f8f7e973a6a63377b5c9",
+        "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
+        "evidence_url": "https://zenodo.org/records/25469680",
         "markers": [
           "pashto"
         ]
@@ -937,7 +915,56 @@
       "tags": [
         "pashto",
         "candidate",
-        "paper"
+        "dataset",
+        "zenodo"
+      ]
+    },
+    {
+      "id": "candidate-datacite-dataset-pushto-dictionary-top-1-000-core-pashto-words-open-sample",
+      "title": "Pushto Dictionary — Top 1,000 Core Pashto Words (Open Sample)",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.24692596",
+      "category": "dataset",
+      "source": "datacite",
+      "status": "candidate",
+      "summary": "Pushto Dictionary (https://pushtodictionary.com) is a free online Pashto–English–Urdu dictionary launched on 15 November 2026. The full dictionary contains 126,232 entries (70,893 primary lemmas), 197,679 senses, 29,557 proverbs and 504,916",
+      "primary_use": "Needs maintainer review before promotion to verified catalog.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
+        "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.24692596",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "candidate",
+        "dataset",
+        "datacite"
+      ]
+    },
+    {
+      "id": "candidate-kaggle-dataset-junaidaslam00-roman-pashto-transliteration-pairs",
+      "title": "Roman Pashto Transliteration Pairs",
+      "url": "https://www.kaggle.com/datasets/junaidaslam00/pakistan-roman-pashto-transliteration",
+      "category": "dataset",
+      "source": "kaggle",
+      "status": "candidate",
+      "summary": "2,685 Roman spellings for 2,174 Pashto-script words, with a rule baseline",
+      "primary_use": "Needs maintainer review before promotion to verified catalog.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Kaggle dataset title/subtitle includes Pashto keyword.",
+        "evidence_url": "https://www.kaggle.com/datasets/junaidaslam00/pakistan-roman-pashto-transliteration",
+        "markers": [
+          "Pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "candidate",
+        "dataset",
+        "kaggle"
       ]
     },
     {
@@ -968,6 +995,33 @@
       ]
     },
     {
+      "id": "candidate-gh-code-sadat113-awesome-afghanistan-datasets",
+      "title": "sadat113/awesome-afghanistan-datasets",
+      "url": "https://github.com/sadat113/awesome-afghanistan-datasets",
+      "category": "code",
+      "source": "github",
+      "status": "candidate",
+      "summary": "Production 37-table Afghanistan open database (SQLite + DuckDB), 34-province GIS map, free zero-auth REST API, Python SDK & WASM SQL Playground (64,839 obs, 10,393 earthquakes, UN WPP, IMF, Dari/Pashto NLP)",
+      "primary_use": "Needs maintainer review before promotion to verified catalog.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Repository metadata (name/description/topics) includes Pashto markers.",
+        "evidence_url": "https://github.com/sadat113/awesome-afghanistan-datasets",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "candidate",
+        "code",
+        "github",
+        "afghanistan",
+        "ai-datasets",
+        "awesome-list"
+      ]
+    },
+    {
       "id": "candidate-gh-code-tameemkharbey-pashto-dari-stt-tts",
       "title": "Tameemkharbey/pashto-dari-stt-tts",
       "url": "https://github.com/Tameemkharbey/pashto-dari-stt-tts",
@@ -995,18 +1049,18 @@
       ]
     },
     {
-      "id": "candidate-datacite-paper-the-contribution-of-nowshera-s-kheshgi-writers-to-pashto-translation-literature",
-      "title": "THE CONTRIBUTION OF NOWSHERA'S KHESHGI WRITERS TO PASHTO TRANSLATION LITERATURE",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.23610582",
-      "category": "paper",
-      "source": "datacite",
+      "id": "candidate-zenodo-dataset-the-language-and-style-of-qiyomiddin-khodim-s-essays",
+      "title": "The Language and Style of Qiyomiddin Khodim's Essays",
+      "url": "https://zenodo.org/records/24220075",
+      "category": "dataset",
+      "source": "zenodo",
       "status": "candidate",
-      "summary": "Candidate record returned from DataCite DOI search for Pashto.",
+      "summary": "This article examines the artistic language and style of the essays by Qiyomiddin Khodim, a prolific writer, poet, and public figure who made significant contributions to Pashto literature in the mid-twentieth century.",
       "primary_use": "Needs maintainer review before promotion to verified catalog.",
       "tasks": [],
       "pashto_evidence": {
-        "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
-        "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.23610582",
+        "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
+        "evidence_url": "https://zenodo.org/records/24220075",
         "markers": [
           "pashto"
         ]
@@ -1014,23 +1068,23 @@
       "tags": [
         "pashto",
         "candidate",
-        "paper",
-        "datacite"
+        "dataset",
+        "zenodo"
       ]
     },
     {
-      "id": "candidate-datacite-paper-the-value-of-mineral-resources-in-pashto-poetry",
-      "title": "The Value of Mineral Resources in Pashto Poetry",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.24078362",
-      "category": "paper",
+      "id": "candidate-datacite-project-transcription-rules-for-arabic-dari-farsi-and-pashto",
+      "title": "Transcription Rules for Arabic, Dari, Farsi, and Pashto",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25529716",
+      "category": "project",
       "source": "datacite",
       "status": "candidate",
-      "summary": "This article discusses the mention, utilization, nature, and value of precious minerals such as ruby, coral, emerald, gold, and other valuable materials in Pashto literature, particularly in poetry and verses. These materials are considered",
+      "summary": "A system for writing Arabic, Dari (Afghan Persian), Farsi (Iranian Persian), and Pashto in the Latin alphabet. It is based on the transliteration of the Deutsche Morgenländische Gesellschaft (DMG) but renders the sound of a word rather than",
       "primary_use": "Needs maintainer review before promotion to verified catalog.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
-        "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.24078362",
+        "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.25529716",
         "markers": [
           "pashto"
         ]
@@ -1038,7 +1092,7 @@
       "tags": [
         "pashto",
         "candidate",
-        "paper",
+        "project",
         "datacite"
       ]
     },
@@ -1067,36 +1121,9 @@
       ]
     },
     {
-      "id": "candidate-gh-project-umar-saadat-sehat-ai",
-      "title": "Umar-Saadat/Sehat-AI",
-      "url": "https://github.com/Umar-Saadat/Sehat-AI",
-      "category": "project",
-      "source": "github",
-      "status": "candidate",
-      "summary": "Candidate Pashto-related GitHub repository.",
-      "primary_use": "Needs maintainer review before promotion to verified catalog.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "Repository metadata (name/description/topics) includes Pashto markers.",
-        "evidence_url": "https://github.com/Umar-Saadat/Sehat-AI",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "project",
-        "github",
-        "ai-chatbot",
-        "digital-health",
-        "health-assistant"
-      ]
-    },
-    {
-      "id": "candidate-datacite-paper-who-deforms-the-poem-human-machine-and-social-media-mediation-of-ghani-khan-s-pa",
-      "title": "WHO DEFORMS THE POEM? HUMAN, MACHINE AND SOCIAL-MEDIA MEDIATION OF GHANI KHAN'S PASHTO VERSE IN ENGLISH",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.23492481",
+      "id": "candidate-datacite-paper-translation-adaptation-or-taw-rud-an-intertextual-study-of-parallels-between-all",
+      "title": "Translation, Adaptation or Tawārud? An Intertextual Study of Parallels Between Allama Muhammad Iqbal and the Pashto Poets Khushal Khan Khattak and Rahman Baba",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25481330",
       "category": "paper",
       "source": "datacite",
       "status": "candidate",
@@ -1105,7 +1132,7 @@
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
-        "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.23492481",
+        "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.25481330",
         "markers": [
           "pashto"
         ]
@@ -1118,18 +1145,137 @@
       ]
     },
     {
-      "id": "candidate-datacite-project-resource",
-      "title": "دافغان یوسپوږمکی دفزیک له نظره ارزونه",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.23899606",
-      "category": "project",
+      "id": "candidate-kaggle-dataset-junaidaslam00-urdu-pashto-sindhi-topic-classification",
+      "title": "Urdu, Pashto, Sindhi Topic Classification",
+      "url": "https://www.kaggle.com/datasets/junaidaslam00/pakistan-languages-topic-classification",
+      "category": "dataset",
+      "source": "kaggle",
+      "status": "candidate",
+      "summary": "Urdu, Pashto and Sindhi: 1,004 parallel sentences labelled with 7 topics",
+      "primary_use": "Needs maintainer review before promotion to verified catalog.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Kaggle dataset title/subtitle includes Pashto keyword.",
+        "evidence_url": "https://www.kaggle.com/datasets/junaidaslam00/pakistan-languages-topic-classification",
+        "markers": [
+          "Pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "candidate",
+        "dataset",
+        "kaggle"
+      ]
+    },
+    {
+      "id": "candidate-zenodo-code-vidya-open-free-offline-learning-app-with-verified-lessons-in-16-languages",
+      "title": "Vidya Open: free, offline learning app with verified lessons in 16 languages",
+      "url": "https://zenodo.org/records/25362564",
+      "category": "code",
+      "source": "zenodo",
+      "status": "candidate",
+      "summary": "A free, offline-first learning app and open-science research programme: 161 lessons in 16 languages (Gujarati, Amharic, Arabic, Bengali, Chinese (Mandarin), Dari, French, Hausa, Hindi, Indonesian, Pashto, Portuguese (Brazil), Russian, Spani",
+      "primary_use": "Needs maintainer review before promotion to verified catalog.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
+        "evidence_url": "https://zenodo.org/records/25362564",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "candidate",
+        "code",
+        "zenodo"
+      ]
+    },
+    {
+      "id": "candidate-datacite-code-vidya-open-free-offline-learning-app-with-verified-lessons-in-16-languages",
+      "title": "Vidya Open: free, offline learning app with verified lessons in 16 languages",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25362563",
+      "category": "code",
       "source": "datacite",
       "status": "candidate",
-      "summary": "This monograph is deposited by the author’s original academic supervisor for preservation and scholarly access. Safiullah Stanikzai is credited as the author. This Pashto-language bachelor’s monograph was prepared by Safiullah Stanikzai in",
+      "summary": "A free, offline-first learning app and open-science research programme: 161 lessons in 16 languages (Gujarati, Amharic, Arabic, Bengali, Chinese (Mandarin), Dari, French, Hausa, Hindi, Indonesian, Pashto, Portuguese (Brazil), Russian, Spani",
       "primary_use": "Needs maintainer review before promotion to verified catalog.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
-        "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.23899606",
+        "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.25362563",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "candidate",
+        "code",
+        "datacite"
+      ]
+    },
+    {
+      "id": "candidate-datacite-paper-where-pashto-asr-errors-come-from-read-versus-unscripted-speech-variety-orthogra",
+      "title": "Where Pashto ASR errors come from: read versus unscripted speech, variety, orthography and script",
+      "url": "https://arxiv.org/abs/2612.20675",
+      "category": "paper",
+      "source": "datacite",
+      "status": "candidate",
+      "summary": "Published Pashto speech recognition results come from read speech or broadcast news, and a single word error rate (WER) mixes several error sources. We evaluate eleven systems (four multilingual models, seven Pashto fine-tunes) on FLEURS re",
+      "primary_use": "Needs maintainer review before promotion to verified catalog.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
+        "evidence_url": "https://arxiv.org/abs/2612.20675",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "candidate",
+        "paper",
+        "datacite"
+      ]
+    },
+    {
+      "id": "candidate-arxiv-where-pashto-asr-errors-come-from-read-versus-unscripted-speech-variety-orthogra",
+      "title": "Where Pashto ASR errors come from: read versus unscripted speech, variety, orthography and script",
+      "url": "http://arxiv.org/abs/2612.20675v1",
+      "category": "paper",
+      "source": "arxiv",
+      "status": "candidate",
+      "summary": "Published Pashto speech recognition results come from read speech or broadcast news, and a single word error rate (WER) mixes several error sources. We evaluate eleven systems (four multilingual models, seven Pashto fine-tunes) on FLEURS re",
+      "primary_use": "Needs maintainer review before promotion to verified catalog.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Matched by Pashto marker in paper title from arXiv query results.",
+        "evidence_url": "http://arxiv.org/abs/2612.20675v1",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "candidate",
+        "paper"
+      ]
+    },
+    {
+      "id": "candidate-datacite-project-resource",
+      "title": "د ویجاړۍ او نا امیدۍ شعرونه: د شخړې او جګړې له امله د غم او بېلتون زغمل",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25339823",
+      "category": "project",
+      "source": "datacite",
+      "status": "candidate",
+      "summary": "Dry mountains loom over a stony field in the evening, the ground hard and pale. A father in his fifties is seen only from behind: broad, worn shoulders under a loose faded tunic and a coarse brown wool shawl, a plain cloth turban. He kneels",
+      "primary_use": "Needs maintainer review before promotion to verified catalog.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
+        "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.25339823",
         "markers": [
           "pashto"
         ]
@@ -1141,6 +1287,10 @@
         "datacite"
       ]
     }
+  ],
+  "errors": [
+    "dataverse: pashto: HTTP Error 403: Forbidden; pukhto: HTTP Error 403: Forbidden; pushto: HTTP Error 403: Forbidden; pakhto: HTTP Error 403: Forbidden",
+    "semantic-scholar: pashto: HTTP Error 429: ; pukhto: HTTP Error 429: ; pushto: HTTP Error 429: ; pakhto: HTTP Error 429: "
   ],
   "skipped_prior_removals": [
     {
@@ -1214,13 +1364,6 @@
       "previous_removed_on": "2026-02-21T20:47:45.952635+00:00"
     },
     {
-      "id": "candidate-kaggle-dataset-alimuhammadasad-pashto-poetry",
-      "title": "Pashto Poetry",
-      "url": "https://www.kaggle.com/datasets/alimuhammadasad/pashto-poetry",
-      "reason": "URL returned hard-missing HTTP status 404.",
-      "previous_removed_on": "2026-02-21T20:47:45.952635+00:00"
-    },
-    {
       "id": "candidate-kaggle-dataset-hassanamin-katib-s-pashto-text-imagebase-kpti",
       "title": "Katib's Pashto Text Imagebase (KPTI)",
       "url": "https://www.kaggle.com/datasets/hassanamin/katibs-pashto-text-imagebase-kpti",
@@ -1250,6 +1393,6 @@
     }
   ],
   "warnings": [
-    "Skipped 15 candidate(s) that matched prior blocking removal log entries."
+    "Skipped 14 candidate(s) that matched prior blocking removal log entries."
   ]
 }
