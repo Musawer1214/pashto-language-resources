@@ -92,7 +92,7 @@ summary{color:var(--blue)}
 #health ol{max-height:25rem;overflow:auto;padding-inline-start:30px}
 #health li{margin:10px 0;border-bottom:1px solid var(--line);padding-bottom:10px}
 #health small,.health-counts strong{display:block}
-.health-counts{grid-template-columns:repeat(6,1fr);margin:24px 0}
+.health-counts{grid-template-columns:repeat(auto-fit,minmax(112px,1fr));margin:24px 0}
 .health-counts button{text-align:start;background:none;border:none;border-inline-start:2px solid var(--line);border-radius:0}
 .health-counts button:hover,.health-counts button[aria-pressed=true]{border-color:var(--red);background:#f6efe8}
 .health-counts button[aria-pressed=true] strong{color:var(--red)}

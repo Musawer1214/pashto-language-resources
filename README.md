@@ -137,7 +137,7 @@ python -m pytest -q
 The catalog has both manual review and automation:
 
 - Daily GitHub Actions discover new candidates and automatically recheck held records.
-- Up to five qualifying additions publish per run without manual approval.
+- Every qualifying addition publishes automatically, with no daily publication cap.
 - Bad or empty resources are filtered out before promotion.
 - Valid, non-duplicate resources can be promoted into `resources/catalog/resources.json`.
 - Generated category pages and search payloads are rebuilt from the catalog.

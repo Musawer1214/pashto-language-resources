@@ -88,8 +88,12 @@ jobs:
           rows = new.pop("resources")
           old.pop("updated_on")
           new.pop("updated_on")
-          if old != new or prior != rows[:len(prior)] or not 0 <= len(rows)-len(prior) <= 5:
-              raise SystemExit("Only health reports and up to 5 appended records are eligible")
+          if old != new or prior != rows[:len(prior)]:
+              raise SystemExit("Existing records and catalog metadata must be preserved")
+          report = json.loads(Path("docs/health.json").read_text())
+          approved = [r["id"] for r in report["records"] if r["decision"] == "publish"]
+          if report["simulation"] or sorted(approved) != sorted(r["id"] for r in rows[len(prior):]):
+              raise SystemExit("Additions must match the live publication decisions")
           PY
           git add docs/health.json resources/catalog/resources.json resources/README.md \
             resources/{datasets,models,benchmarks,tools,papers,projects,codes}/README.md \

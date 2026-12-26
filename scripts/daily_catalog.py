@@ -1,4 +1,4 @@
-"""Rank candidates, apply non-negotiable publisher checks and append at most five."""
+"""Rank candidates, apply non-negotiable publisher checks and append all qualifying records."""
 import argparse
 import json
 import re
@@ -98,8 +98,6 @@ def update(catalog, feed, exclusions, get=fetch, decisions=None):
         match = index.match(row, facts)
         if match:
             entry.update(decision="hold", reason=match[0], related_id=match[1])
-        elif len(added) >= 5:
-            entry.update(decision="defer", reason="daily_limit")
         else:
             new, _ = promote_candidates(catalog, {"candidates": [candidate(row, facts)]}, excluded_urls=exclusions)
             if new:

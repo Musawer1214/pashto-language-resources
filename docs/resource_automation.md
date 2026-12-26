@@ -4,13 +4,13 @@ This project uses automation to keep Pashto, Pukhto, and Pushto AI resources cur
 
 ## Daily publishing
 
-At 04:00 UTC (09:00 Pakistan time) GitHub Actions runs discovery. It may start later. A daily PR can refresh the health report alone or append up to five checked entries. Scheduled runs never edit prior records or accept community PRs. They run repository tests and compare the exact base and head commits before merging.
+At 04:00 UTC (09:00 Pakistan time) GitHub Actions runs discovery. It may start later. A daily PR can refresh the health report alone or append every qualifying entry. Scheduled runs never edit prior records or accept community PRs. They run repository tests and compare the exact base and head commits before merging.
 
 ### Reading the report
 
 Select a count to filter decisions or select it again to reset. The [health dashboard](./#health) shows the latest checked feed and a snapshot of catalog metadata. Download [the JSON report](health.json) to see scores, per-candidate reasons, source coverage, alternate URLs and historical flags. Candidate links are unreviewed. A flag requests investigation and does not establish that an entry is invalid. The historical pass is offline and never removes a record.
 
-Scores measure available evidence, not scientific quality. Language support contributes 25 points (22 for multilingual coverage, 8 for related, 0 for incidental). Publisher identity adds 10, access 10, content 15, documentation 10, license or bibliographic citation 10, task 10, metadata 5 and a revision identifier 5. A score of 80 is necessary but cannot override a failed check. Eligible records are sorted by score then ID. Overflow waits for rediscovery.
+Scores measure available evidence, not scientific quality. Language support contributes 25 points (22 for multilingual coverage, 8 for related, 0 for incidental). Publisher identity adds 10, access 10, content 15, documentation 10, license or bibliographic citation 10, task 10, metadata 5 and a revision identifier 5. A score of 80 is necessary but cannot override a failed check. Eligible records are sorted by score then ID. There is no numerical publication limit.
 
 - **Publish** requires verified evidence, category checks, a task and a unique identity.
 - **Missing data / on hold** holds incomplete records, possible versions and unsupported sources. Scores below 40 stay visible for review when evidence is scarce. Hard exclusions cover duplicate identities, blocked URLs and invalid inputs.
@@ -18,7 +18,7 @@ Scores measure available evidence, not scientific quality. Language support cont
 
 ### Automatic rechecks
 
-No manual approval is required for daily additions. The workflow retries temporary publisher failures after 1, 2, 4 and then 7 days. It revisits missing evidence after 7, 14 and then 30 days. Eligible overflow returns the next day. Each run picks up to 20 additional due records alongside fresh discoveries, checks publisher evidence again, and publishes up to five entries overall. An entry remains unpublished while required evidence is missing. Rechecks never carry over an earlier score, license or approval.
+No manual approval is required for daily additions. The workflow retries temporary publisher failures after 1, 2, 4 and then 7 days. It revisits missing evidence after 7, 14 and then 30 days. Each run picks up to 20 additional due records alongside fresh discoveries, checks publisher evidence again, and publishes all entries that pass. An entry remains unpublished while required evidence is missing. Rechecks never carry over an earlier score, license or approval.
 
 ### Source requirements
 
