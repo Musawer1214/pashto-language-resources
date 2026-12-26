@@ -381,7 +381,11 @@ description: A curated hub for Pashto datasets, papers, tools, ASR, TTS, OCR, NL
     .hero-main form {display:flex;gap:8px;flex-wrap:wrap}
     .hero-main input {font:inherit;padding:14px;border-radius:8px;min-width:0;flex:1 1 185px;border:none}
     .hero-main button.primary {font:inherit;background:#ffd083;color:#103638;cursor:pointer}
-    .snapshot .stat {margin:8px 0}
+    .snapshot .stat {margin:6px 0;display:flex;align-items:center;gap:16px;padding:10px 14px}
+    .snapshot .stat strong {font-size:1.55rem;min-width:3ch}
+    .snapshot .stat span {margin:0;line-height:1.35}
+    .snapshot {border:1px solid var(--line);border-radius:var(--radius);align-content:center}
+    .hero-main {background-image:radial-gradient(ellipse at 100% 0%,#176b5b,transparent 65%)}
     .snapshot a {color:#12584c;font-weight:600}
     :focus-visible {outline:3px solid #d68c39;outline-offset:3px}
     @media (max-width: 640px) {
