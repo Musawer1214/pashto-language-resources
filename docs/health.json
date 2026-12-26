@@ -1,48 +1,54 @@
 {
   "feed_date": "2026-12-26",
-  "candidates": 50,
+  "candidates": 85,
   "decisions": {
-    "review": 33,
-    "retry": 7,
-    "exclude": 7,
-    "publish": 2,
-    "enrich": 1
+    "review": 52,
+    "defer": 15,
+    "retry": 5,
+    "exclude": 6,
+    "publish": 5,
+    "enrich": 2
   },
   "reasons": {
-    "weak_description": 1,
-    "source_review": 16,
-    "weak_language_evidence": 10,
-    "publisher_unavailable_or_invalid": 7,
-    "prior_exclusion": 6,
-    "checks_passed": 2,
-    "license_review": 2,
+    "weak_description": 2,
+    "missing_language_tag": 15,
+    "daily_limit": 15,
+    "source_review": 13,
+    "weak_language_evidence": 11,
+    "publisher_unavailable_or_invalid": 5,
+    "prior_exclusion": 3,
+    "checks_passed": 5,
+    "missing_weights": 3,
+    "unsafe_url": 3,
+    "missing_implementation": 2,
+    "unclassified_task": 2,
     "matching_title": 4,
-    "unclassified_task": 1,
-    "duplicate_url": 1
+    "license_review": 1,
+    "access_or_identity": 1
   },
   "sources": {
-    "datacite": 11,
+    "datacite": 10,
+    "huggingface": 40,
     "openalex": 14,
-    "github": 10,
-    "zenodo": 3,
-    "arxiv": 2,
+    "github": 7,
+    "zenodo": 4,
     "gitlab": 1,
     "kaggle": 9
   },
-  "prior_removals": 14,
+  "prior_removals": 13,
   "errors": [
     "dataverse",
     "semantic-scholar"
   ],
   "catalog": {
-    "count": 332,
+    "count": 337,
     "flags": {
       "metadata_only_pashto_signal": 1,
       "check_language": 56,
       "missing_license": 80,
       "matching_title": 22,
       "generic_summary": 97,
-      "automated_discovery": 242,
+      "automated_discovery": 247,
       "placeholder_primary_use": 185,
       "missing_tasks": 221
     },
@@ -2892,6 +2898,41 @@
         "flags": [
           "automated_discovery"
         ]
+      },
+      {
+        "id": "candidate-hf-dataset-ffatty-plaintext-wikipedia-full-pashto",
+        "relevance": "specific",
+        "flags": [
+          "automated_discovery"
+        ]
+      },
+      {
+        "id": "candidate-hf-dataset-nassimjp-aya-stf-pashto",
+        "relevance": "specific",
+        "flags": [
+          "automated_discovery"
+        ]
+      },
+      {
+        "id": "candidate-hf-dataset-nassimjp-classic-pashto-reasoning-jokes",
+        "relevance": "specific",
+        "flags": [
+          "automated_discovery"
+        ]
+      },
+      {
+        "id": "candidate-hf-dataset-nassimjp-common-voice-27-pashto-text",
+        "relevance": "specific",
+        "flags": [
+          "automated_discovery"
+        ]
+      },
+      {
+        "id": "candidate-hf-dataset-nassimjp-fible-pashto-reasoning",
+        "relevance": "specific",
+        "flags": [
+          "automated_discovery"
+        ]
       }
     ],
     "title_groups": [
@@ -2945,7 +2986,7 @@
     {
       "id": "candidate-datacite-paper-a-poplackian-analysis-of-english-pashto-code-switching-in-pashto-television-talk",
       "source": "datacite",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.25188150",
+      "url": "https://doi.org/10.5281/zenodo.25188150",
       "title": "A POPLACKIAN ANALYSIS OF ENGLISH-PASHTO CODE-SWITCHING IN PASHTO TELEVISION TALK SHOWS",
       "reason": "weak_description",
       "relevance": "specific",
@@ -2962,6 +3003,54 @@
       },
       "score": 45,
       "decision": "review"
+    },
+    {
+      "id": "candidate-hf-model-abdulrazaqkamarkhail-pashto-sentiment-xlmr",
+      "source": "huggingface",
+      "url": "https://huggingface.co/AbdulrazaqKamarkhail/pashto-sentiment-xlmr",
+      "title": "AbdulrazaqKamarkhail/pashto-sentiment-xlmr",
+      "reason": "missing_language_tag",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 45,
+      "decision": "review"
+    },
+    {
+      "id": "candidate-hf-dataset-ahmadsajid2026-pashto-engineering-dictionary",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/Ahmadsajid2026/pashto-engineering-dictionary",
+      "title": "Ahmadsajid2026/pashto-engineering-dictionary",
+      "metadata": {
+        "license": "mit",
+        "tasks": [
+          "dictionary"
+        ]
+      },
+      "reason": "daily_limit",
+      "relevance": "inclusive",
+      "points": {
+        "language": 22,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 97,
+      "decision": "defer"
     },
     {
       "id": "candidate-openalex-anglicism-in-pashto-a-case-study-of-pashto-media",
@@ -2987,7 +3076,7 @@
     {
       "id": "candidate-datacite-code-awesome-afghanistan-datasets-v3-0-normalized-multi-domain-open-database-sqlite-d",
       "source": "datacite",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.25451830",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25451829",
       "title": "Awesome Afghanistan Datasets v3.0: Normalized Multi-Domain Open Database (SQLite & DuckDB)",
       "reason": "weak_language_evidence",
       "relevance": "incidental",
@@ -3008,7 +3097,7 @@
     {
       "id": "candidate-datacite-paper-bridging-upstream-ai-flood-forecasting-and-multilingual-last-mile-dissemination-",
       "source": "datacite",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.25378617",
+      "url": "https://doi.org/10.5281/zenodo.25378617",
       "title": "Bridging Upstream AI Flood Forecasting and Multilingual Last-Mile Dissemination: A Hybrid Early Warning Architecture for Khyber Pakhtunkhwa, Pakistan",
       "reason": "weak_language_evidence",
       "relevance": "incidental",
@@ -3031,6 +3120,8 @@
       "source": "openalex",
       "url": "https://doi.org/10.34577/00005085",
       "title": "Consonants in Pashto",
+      "failure": "HTTPError",
+      "http_status": 404,
       "reason": "publisher_unavailable_or_invalid",
       "relevance": "specific",
       "points": {
@@ -3046,6 +3137,33 @@
       },
       "score": 25,
       "decision": "retry"
+    },
+    {
+      "id": "candidate-hf-model-cptn-maazff37-whisper-small-pashto",
+      "source": "huggingface",
+      "url": "https://huggingface.co/Cptn-maazff37/whisper-small-Pashto__",
+      "title": "Cptn-maazff37/whisper-small-Pashto__",
+      "metadata": {
+        "license": "apache-2.0",
+        "tasks": [
+          "asr"
+        ]
+      },
+      "reason": "daily_limit",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 100,
+      "decision": "defer"
     },
     {
       "id": "candidate-gh-code-dynamatic-net-jalali-php",
@@ -3073,6 +3191,8 @@
       "source": "openalex",
       "url": "https://doi.org/10.5281/zenodo.5789884",
       "title": "Ergativity in Pashto",
+      "failure": "HTTPError",
+      "http_status": 302,
       "reason": "publisher_unavailable_or_invalid",
       "relevance": "specific",
       "points": {
@@ -3111,6 +3231,33 @@
       "decision": "exclude"
     },
     {
+      "id": "candidate-hf-dataset-ffatty-plaintext-wikipedia-full-pashto",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-pashto",
+      "title": "ffatty/plaintext-wikipedia-full-pashto",
+      "metadata": {
+        "license": "cc-by-sa-4.0",
+        "tasks": [
+          "llm"
+        ]
+      },
+      "reason": "checks_passed",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 100,
+      "decision": "publish"
+    },
+    {
       "id": "candidate-zenodo-paper-from-macaulay-s-codifications-to-the-adaptation-of-laws-order-of-1947-and-the-pe",
       "source": "zenodo",
       "url": "https://zenodo.org/records/25197070",
@@ -3129,27 +3276,6 @@
         "revision": 0
       },
       "score": 0,
-      "decision": "exclude"
-    },
-    {
-      "id": "candidate-arxiv-from-scarcity-to-scale-a-release-level-analysis-of-the-pashto-common-voice-datas",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2602.14062v1",
-      "title": "From Scarcity to Scale: A Release-Level Analysis of the Pashto Common Voice Dataset",
-      "reason": "prior_exclusion",
-      "relevance": "specific",
-      "points": {
-        "language": 25,
-        "publisher": 0,
-        "access": 0,
-        "content": 0,
-        "documentation": 0,
-        "terms_or_citation": 0,
-        "task": 10,
-        "metadata": 0,
-        "revision": 0
-      },
-      "score": 35,
       "decision": "exclude"
     },
     {
@@ -3195,10 +3321,96 @@
       "decision": "review"
     },
     {
+      "id": "candidate-hf-model-hamzanaseem47-whisper-small-pashto-admissions",
+      "source": "huggingface",
+      "url": "https://huggingface.co/hamzanaseem47/whisper-small-pashto-admissions",
+      "title": "hamzanaseem47/whisper-small-pashto-admissions",
+      "reason": "missing_language_tag",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 10,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 55,
+      "decision": "review"
+    },
+    {
+      "id": "candidate-hf-model-hussainshafiq-pashto-frontier-blindspots",
+      "source": "huggingface",
+      "url": "https://huggingface.co/hussainshafiq/pashto-frontier-blindspots",
+      "title": "hussainshafiq/pashto-frontier-blindspots",
+      "reason": "missing_language_tag",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 45,
+      "decision": "review"
+    },
+    {
+      "id": "candidate-hf-model-ihanif-pashto-kenlm-5gram",
+      "source": "huggingface",
+      "url": "https://huggingface.co/ihanif/pashto-kenlm-5gram",
+      "title": "ihanif/pashto-kenlm-5gram",
+      "reason": "missing_weights",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 45,
+      "decision": "review"
+    },
+    {
+      "id": "candidate-hf-model-ihanif-pashto-tokenizer",
+      "source": "huggingface",
+      "url": "https://huggingface.co/ihanif/pashto-tokenizer",
+      "title": "ihanif/pashto-tokenizer",
+      "reason": "missing_weights",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 45,
+      "decision": "review"
+    },
+    {
       "id": "candidate-openalex-ilm-shaili-package-pashto-pashto",
       "source": "openalex",
       "url": "https://doi.org/10.5281/zenodo.20704658",
       "title": "ILM Shaili Package — pashto (pashto)",
+      "failure": "HTTPError",
+      "http_status": 302,
       "reason": "publisher_unavailable_or_invalid",
       "relevance": "specific",
       "points": {
@@ -3220,7 +3432,7 @@
       "source": "openalex",
       "url": "https://eric.ed.gov/?id=ED338075",
       "title": "Intermediate Pashto. Interim Pashto-English Glossary.",
-      "reason": "source_review",
+      "reason": "unsafe_url",
       "relevance": "specific",
       "points": {
         "language": 25,
@@ -3234,62 +3446,14 @@
         "revision": 0
       },
       "score": 25,
-      "decision": "review"
+      "decision": "exclude"
     },
     {
-      "id": "candidate-gh-code-jawadnoori1718-pashtobench",
-      "source": "github",
-      "url": "https://github.com/Jawadnoori1718/PashtoBench",
-      "title": "Jawadnoori1718/PashtoBench",
-      "metadata": {
-        "license": "mit",
-        "tasks": [
-          "benchmarking"
-        ]
-      },
-      "reason": "checks_passed",
-      "relevance": "specific",
-      "points": {
-        "language": 25,
-        "publisher": 10,
-        "access": 10,
-        "content": 15,
-        "documentation": 10,
-        "terms_or_citation": 10,
-        "task": 10,
-        "metadata": 5,
-        "revision": 5
-      },
-      "score": 100,
-      "decision": "publish"
-    },
-    {
-      "id": "candidate-datacite-code-khairullah-ibrahim-khail-pashto-toolkit-pashto-faker-v0-1-0",
-      "source": "datacite",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.25658400",
-      "title": "Khairullah-Ibrahim-Khail/pashto-toolkit: Pashto Faker v0.1.0",
-      "reason": "publisher_unavailable_or_invalid",
-      "relevance": "specific",
-      "points": {
-        "language": 25,
-        "publisher": 0,
-        "access": 0,
-        "content": 0,
-        "documentation": 0,
-        "terms_or_citation": 0,
-        "task": 0,
-        "metadata": 0,
-        "revision": 0
-      },
-      "score": 25,
-      "decision": "retry"
-    },
-    {
-      "id": "candidate-gh-code-laal-community-dataset-pashto-dictionary",
-      "source": "github",
-      "url": "https://github.com/Laal-Community/dataset-pashto-dictionary",
-      "title": "Laal-Community/dataset-pashto-dictionary",
-      "reason": "license_review",
+      "id": "candidate-hf-model-islamicmaster95-whisper-small-pashto-v1",
+      "source": "huggingface",
+      "url": "https://huggingface.co/islamicmaster95/whisper-small-pashto-v1",
+      "title": "islamicmaster95/whisper-small-pashto-v1",
+      "reason": "missing_language_tag",
       "relevance": "specific",
       "points": {
         "language": 25,
@@ -3303,6 +3467,54 @@
         "revision": 0
       },
       "score": 55,
+      "decision": "review"
+    },
+    {
+      "id": "candidate-hf-dataset-junaid008-pak-pashto-roman",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/junaid008/pak_pashto_roman",
+      "title": "junaid008/pak_pashto_roman",
+      "metadata": {
+        "license": "cc-by-4.0",
+        "tasks": [
+          "mt"
+        ]
+      },
+      "reason": "daily_limit",
+      "relevance": "inclusive",
+      "points": {
+        "language": 22,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 97,
+      "decision": "defer"
+    },
+    {
+      "id": "candidate-datacite-code-khairullah-ibrahim-khail-pashto-toolkit-pashto-faker-v0-1-0",
+      "source": "datacite",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25658401",
+      "title": "Khairullah-Ibrahim-Khail/pashto-toolkit: Pashto Faker v0.1.0",
+      "reason": "missing_implementation",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 45,
       "decision": "review"
     },
     {
@@ -3348,6 +3560,27 @@
       "decision": "review"
     },
     {
+      "id": "candidate-hf-model-maimoonakifayat-mms-1b-pashto-urdu-asr",
+      "source": "huggingface",
+      "url": "https://huggingface.co/maimoonakifayat/mms-1b-pashto-urdu-asr",
+      "title": "maimoonakifayat/mms-1b-pashto-urdu-asr",
+      "reason": "missing_language_tag",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 10,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 55,
+      "decision": "review"
+    },
+    {
       "id": "candidate-gh-project-masoudalizai-poha",
       "source": "github",
       "url": "https://github.com/masoudalizai/Poha",
@@ -3369,6 +3602,511 @@
       "decision": "review"
     },
     {
+      "id": "candidate-hf-model-mibarhim-whisper-small-pashto",
+      "source": "huggingface",
+      "url": "https://huggingface.co/mibarhim/whisper-small-pashto",
+      "title": "mibarhim/whisper-small-pashto",
+      "metadata": {
+        "license": "apache-2.0",
+        "tasks": [
+          "asr"
+        ]
+      },
+      "reason": "daily_limit",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 100,
+      "decision": "defer"
+    },
+    {
+      "id": "candidate-hf-model-muumair11-qehwa-pashto-llm-q4-k-m-gguf",
+      "source": "huggingface",
+      "url": "https://huggingface.co/muumair11/Qehwa-Pashto-LLM-Q4_K_M-GGUF",
+      "title": "muumair11/Qehwa-Pashto-LLM-Q4_K_M-GGUF",
+      "metadata": {
+        "license": "apache-2.0",
+        "tasks": [
+          "llm"
+        ]
+      },
+      "reason": "daily_limit",
+      "relevance": "inclusive",
+      "points": {
+        "language": 22,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 97,
+      "decision": "defer"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-aya-stf-pashto",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/nassimjp/aya-stf-pashto",
+      "title": "nassimjp/aya-stf-pashto",
+      "metadata": {
+        "license": "apache-2.0",
+        "tasks": [
+          "llm"
+        ]
+      },
+      "reason": "checks_passed",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 100,
+      "decision": "publish"
+    },
+    {
+      "id": "candidate-hf-model-nassimjp-bassarki-x2-6-4b-mid-training-pashto-checkpoint",
+      "source": "huggingface",
+      "url": "https://huggingface.co/nassimjp/Bassarki-X2.6-4B-Mid-Training-Pashto-Checkpoint",
+      "title": "nassimjp/Bassarki-X2.6-4B-Mid-Training-Pashto-Checkpoint",
+      "reason": "missing_language_tag",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 45,
+      "decision": "review"
+    },
+    {
+      "id": "candidate-hf-model-nassimjp-bassarki-x2-6-4b-pashto",
+      "source": "huggingface",
+      "url": "https://huggingface.co/nassimjp/Bassarki-X2.6-4B-Pashto",
+      "title": "nassimjp/Bassarki-X2.6-4B-Pashto",
+      "reason": "missing_language_tag",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 45,
+      "decision": "review"
+    },
+    {
+      "id": "candidate-hf-model-nassimjp-bassarki-x2-6-4b-pashto-gguf",
+      "source": "huggingface",
+      "url": "https://huggingface.co/nassimjp/Bassarki-X2.6-4B-Pashto-GGUF",
+      "title": "nassimjp/Bassarki-X2.6-4B-Pashto-GGUF",
+      "reason": "missing_language_tag",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 10,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 55,
+      "decision": "review"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-classic-pashto-reasoning-jokes",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/nassimjp/classic-pashto-reasoning-jokes",
+      "title": "nassimjp/classic-pashto-reasoning-jokes",
+      "metadata": {
+        "license": "cc-by-4.0",
+        "tasks": [
+          "llm"
+        ]
+      },
+      "reason": "checks_passed",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 100,
+      "decision": "publish"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-common-voice-27-pashto-text",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/nassimjp/common-voice-27-pashto-text",
+      "title": "nassimjp/common-voice-27-pashto-text",
+      "metadata": {
+        "license": "cc0-1.0",
+        "tasks": [
+          "speech"
+        ]
+      },
+      "reason": "checks_passed",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 100,
+      "decision": "publish"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-fible-pashto-reasoning",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/nassimjp/fible-pashto-reasoning",
+      "title": "nassimjp/fible-pashto-reasoning",
+      "metadata": {
+        "license": "apache-2.0",
+        "tasks": [
+          "llm"
+        ]
+      },
+      "reason": "checks_passed",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 100,
+      "decision": "publish"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-chat-9k",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-chat-9k",
+      "title": "nassimjp/pashto-chat-9k",
+      "metadata": {
+        "license": "apache-2.0",
+        "tasks": [
+          "llm"
+        ]
+      },
+      "reason": "daily_limit",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 100,
+      "decision": "defer"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-english-translation-showcase",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-english-translation-showcase",
+      "title": "nassimjp/pashto-english-translation-showcase",
+      "metadata": {
+        "license": "cc-by-4.0",
+        "tasks": [
+          "translation"
+        ]
+      },
+      "reason": "daily_limit",
+      "relevance": "inclusive",
+      "points": {
+        "language": 22,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 97,
+      "decision": "defer"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-legal-context-2k-raw-data",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/nassimjp/Pashto-Legal-Context-2K-Raw-Data",
+      "title": "nassimjp/Pashto-Legal-Context-2K-Raw-Data",
+      "metadata": {
+        "license": "cc-by-4.0",
+        "tasks": [
+          "llm"
+        ]
+      },
+      "reason": "daily_limit",
+      "relevance": "inclusive",
+      "points": {
+        "language": 22,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 97,
+      "decision": "defer"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-nepali-sft-4ways",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-nepali-sft-4ways",
+      "title": "nassimjp/pashto-nepali-sft-4ways",
+      "metadata": {
+        "license": "cc-by-4.0",
+        "tasks": [
+          "llm",
+          "mt"
+        ]
+      },
+      "reason": "daily_limit",
+      "relevance": "inclusive",
+      "points": {
+        "language": 22,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 97,
+      "decision": "defer"
+    },
+    {
+      "id": "candidate-hf-model-nassimjp-pashto-phi-4-mini-reasoning",
+      "source": "huggingface",
+      "url": "https://huggingface.co/nassimjp/Pashto-Phi-4-mini-reasoning",
+      "title": "nassimjp/Pashto-Phi-4-mini-reasoning",
+      "reason": "missing_language_tag",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 45,
+      "decision": "review"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-polish-pashto-sft",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-polish-pashto-sft",
+      "title": "nassimjp/pashto-polish-pashto-sft",
+      "reason": "unclassified_task",
+      "relevance": "inclusive",
+      "points": {
+        "language": 22,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 0,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 87,
+      "decision": "enrich"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-tebi-stf",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-tebi-stf",
+      "title": "nassimjp/pashto-tebi-stf",
+      "reason": "missing_language_tag",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 45,
+      "decision": "review"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-thai-parallel-corpus",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-thai-parallel-corpus",
+      "title": "nassimjp/pashto-thai-parallel-corpus",
+      "metadata": {
+        "license": "cc-by-4.0",
+        "tasks": [
+          "nlp"
+        ]
+      },
+      "reason": "daily_limit",
+      "relevance": "inclusive",
+      "points": {
+        "language": 22,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 97,
+      "decision": "defer"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashtoaiqamus-q",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/nassimjp/PashtoAiQamus-Q",
+      "title": "nassimjp/PashtoAiQamus-Q",
+      "metadata": {
+        "license": "cc-by-4.0",
+        "tasks": [
+          "llm"
+        ]
+      },
+      "reason": "daily_limit",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 100,
+      "decision": "defer"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-spanish-pashto-parallel-reverse-corpus",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/nassimjp/spanish-pashto-parallel-reverse-corpus",
+      "title": "nassimjp/spanish-pashto-parallel-reverse-corpus",
+      "metadata": {
+        "license": "cc-by-4.0",
+        "tasks": [
+          "nlp"
+        ]
+      },
+      "reason": "daily_limit",
+      "relevance": "inclusive",
+      "points": {
+        "language": 22,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 97,
+      "decision": "defer"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-turkish-pashto-parallel-corpus",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/nassimjp/turkish-pashto-parallel-corpus",
+      "title": "nassimjp/turkish-pashto-parallel-corpus",
+      "metadata": {
+        "license": "cc-by-4.0",
+        "tasks": [
+          "nlp"
+        ]
+      },
+      "reason": "daily_limit",
+      "relevance": "inclusive",
+      "points": {
+        "language": 22,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 97,
+      "decision": "defer"
+    },
+    {
       "id": "candidate-openalex-negation-in-pashto",
       "source": "openalex",
       "url": "https://doi.org/10.5281/zenodo.18233955",
@@ -3388,6 +4126,27 @@
         "revision": 0
       },
       "score": 35,
+      "decision": "review"
+    },
+    {
+      "id": "candidate-hf-model-noor-khan-pashto-sentiment",
+      "source": "huggingface",
+      "url": "https://huggingface.co/Noor-Khan/pashto-sentiment",
+      "title": "Noor-Khan/pashto-sentiment",
+      "reason": "missing_weights",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 45,
       "decision": "review"
     },
     {
@@ -3502,7 +4261,7 @@
       "source": "openalex",
       "url": "https://eric.ed.gov/?id=ED364084",
       "title": "Pashto Conversation Manual and Pashto Conversation Tapescript.",
-      "reason": "source_review",
+      "reason": "unsafe_url",
       "relevance": "specific",
       "points": {
         "language": 25,
@@ -3516,7 +4275,7 @@
         "revision": 0
       },
       "score": 25,
-      "decision": "review"
+      "decision": "exclude"
     },
     {
       "id": "candidate-openalex-pashto-language-the-role-of-curriculum-in-the-promotion-of-pashto-language",
@@ -3563,14 +4322,14 @@
     {
       "id": "candidate-datacite-code-pashto-stemmer-a-grammar-driven-rule-based-stemmer-for-pashto",
       "source": "datacite",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.25643188",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25643189",
       "title": "Pashto Stemmer: A Grammar-Driven Rule-Based Stemmer for Pashto",
-      "reason": "publisher_unavailable_or_invalid",
+      "reason": "missing_implementation",
       "relevance": "specific",
       "points": {
         "language": 25,
-        "publisher": 0,
-        "access": 0,
+        "publisher": 10,
+        "access": 10,
         "content": 0,
         "documentation": 0,
         "terms_or_citation": 0,
@@ -3578,8 +4337,8 @@
         "metadata": 0,
         "revision": 0
       },
-      "score": 35,
-      "decision": "retry"
+      "score": 55,
+      "decision": "review"
     },
     {
       "id": "candidate-kaggle-dataset-khairullahsahil-pashto-topic-classification-dataset",
@@ -3628,7 +4387,7 @@
       "source": "openalex",
       "url": "https://eric.ed.gov/?id=ED364083",
       "title": "Pashto-English Glossary for the CAL Pashto Materials.",
-      "reason": "source_review",
+      "reason": "unsafe_url",
       "relevance": "specific",
       "points": {
         "language": 25,
@@ -3642,7 +4401,7 @@
         "revision": 0
       },
       "score": 25,
-      "decision": "review"
+      "decision": "exclude"
     },
     {
       "id": "candidate-gh-code-pawnsmaster-codex-rtl-toolkit",
@@ -3687,25 +4446,53 @@
       "decision": "review"
     },
     {
-      "id": "candidate-arxiv-psocr-benchmarking-large-multimodal-models-for-optical-character-recognition-in-",
-      "source": "arxiv",
-      "url": "http://arxiv.org/abs/2505.10055v2",
-      "title": "PsOCR: Benchmarking Large Multimodal Models for Optical Character Recognition in Low-resource Pashto Language",
-      "reason": "prior_exclusion",
+      "id": "candidate-hf-dataset-plda-pashto-pashto-clean-sentences-v1",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/PLDA-Pashto/pashto-clean-sentences-v1",
+      "title": "PLDA-Pashto/pashto-clean-sentences-v1",
+      "metadata": {
+        "license": "cc-by-4.0",
+        "tasks": [
+          "llm",
+          "nlp"
+        ]
+      },
+      "reason": "daily_limit",
       "relevance": "specific",
       "points": {
         "language": 25,
-        "publisher": 0,
-        "access": 0,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 100,
+      "decision": "defer"
+    },
+    {
+      "id": "candidate-hf-model-plda-pashto-pashto-spell-corrector-byt5",
+      "source": "huggingface",
+      "url": "https://huggingface.co/PLDA-Pashto/pashto-spell-corrector-byt5",
+      "title": "PLDA-Pashto/pashto-spell-corrector-byt5",
+      "reason": "missing_language_tag",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
         "content": 0,
         "documentation": 0,
         "terms_or_citation": 0,
-        "task": 10,
+        "task": 0,
         "metadata": 0,
         "revision": 0
       },
-      "score": 35,
-      "decision": "exclude"
+      "score": 45,
+      "decision": "review"
     },
     {
       "id": "candidate-kaggle-dataset-shoaib2580-pushto-dataset",
@@ -3752,9 +4539,11 @@
     {
       "id": "candidate-datacite-dataset-pushto-dictionary-top-1-000-core-pashto-words-open-sample",
       "source": "datacite",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.25469680",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.24692596",
       "title": "Pushto Dictionary — Top 1,000 Core Pashto Words (Open Sample)",
-      "reason": "prior_exclusion",
+      "failure": "HTTPError",
+      "http_status": 302,
+      "reason": "publisher_unavailable_or_invalid",
       "relevance": "specific",
       "points": {
         "language": 25,
@@ -3768,7 +4557,28 @@
         "revision": 0
       },
       "score": 35,
-      "decision": "exclude"
+      "decision": "retry"
+    },
+    {
+      "id": "candidate-hf-model-qasamkhan-english-pashto-nllb",
+      "source": "huggingface",
+      "url": "https://huggingface.co/Qasamkhan/english-pashto-nllb",
+      "title": "Qasamkhan/english-pashto-nllb",
+      "reason": "missing_language_tag",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 45,
+      "decision": "review"
     },
     {
       "id": "candidate-kaggle-dataset-junaidaslam00-roman-pashto-transliteration-pairs",
@@ -3792,33 +4602,6 @@
       "decision": "review"
     },
     {
-      "id": "candidate-gh-project-sabtain-dev-stt-whisper-pashto",
-      "source": "github",
-      "url": "https://github.com/Sabtain-Dev/STT-Whisper-Pashto",
-      "title": "Sabtain-Dev/STT-Whisper-Pashto",
-      "metadata": {
-        "license": "mit",
-        "tasks": [
-          "asr"
-        ]
-      },
-      "reason": "checks_passed",
-      "relevance": "specific",
-      "points": {
-        "language": 25,
-        "publisher": 10,
-        "access": 10,
-        "content": 15,
-        "documentation": 10,
-        "terms_or_citation": 10,
-        "task": 10,
-        "metadata": 5,
-        "revision": 5
-      },
-      "score": 100,
-      "decision": "publish"
-    },
-    {
       "id": "candidate-gh-code-sadat113-awesome-afghanistan-datasets",
       "source": "github",
       "url": "https://github.com/sadat113/awesome-afghanistan-datasets",
@@ -3837,6 +4620,27 @@
         "revision": 0
       },
       "score": 8,
+      "decision": "review"
+    },
+    {
+      "id": "candidate-hf-model-shahid4017-pashto-ocr-deepseek-lora",
+      "source": "huggingface",
+      "url": "https://huggingface.co/shahid4017/pashto-ocr-deepseek-lora",
+      "title": "shahid4017/pashto-ocr-deepseek-lora",
+      "reason": "missing_language_tag",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 10,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 55,
       "decision": "review"
     },
     {
@@ -3861,10 +4665,102 @@
       "decision": "review"
     },
     {
+      "id": "candidate-hf-dataset-tasal9-zamai-pashto-mega-dataset",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/tasal9/ZamAI-Pashto-Mega-Dataset",
+      "title": "tasal9/ZamAI-Pashto-Mega-Dataset",
+      "metadata": {
+        "license": "apache-2.0",
+        "tasks": [
+          "llm"
+        ]
+      },
+      "reason": "daily_limit",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 100,
+      "decision": "defer"
+    },
+    {
+      "id": "candidate-hf-dataset-thomcles-pangloss-pashto",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/Thomcles/Pangloss-Pashto",
+      "title": "Thomcles/Pangloss-Pashto",
+      "reason": "access_or_identity",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 0,
+        "access": 0,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 25,
+      "decision": "review"
+    },
+    {
+      "id": "candidate-hf-model-tinyopsec-minicpm5-1b-pashto-gguf",
+      "source": "huggingface",
+      "url": "https://huggingface.co/tinyopsec/MiniCPM5-1B-Pashto-GGUF",
+      "title": "tinyopsec/MiniCPM5-1B-Pashto-GGUF",
+      "reason": "missing_language_tag",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 10,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 55,
+      "decision": "review"
+    },
+    {
+      "id": "candidate-hf-model-tinyopsec-minicpm5-2b-pashto-gguf",
+      "source": "huggingface",
+      "url": "https://huggingface.co/tinyopsec/MiniCPM5-2B-Pashto-GGUF",
+      "title": "tinyopsec/MiniCPM5-2B-Pashto-GGUF",
+      "reason": "missing_language_tag",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 10,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 55,
+      "decision": "review"
+    },
+    {
       "id": "candidate-datacite-project-transcription-rules-for-arabic-dari-farsi-and-pashto",
       "source": "datacite",
       "url": "https://zenodo.org/doi/10.5281/zenodo.25529716",
       "title": "Transcription Rules for Arabic, Dari, Farsi, and Pashto",
+      "failure": "HTTPError",
+      "http_status": 302,
       "reason": "publisher_unavailable_or_invalid",
       "relevance": "specific",
       "points": {
@@ -3905,14 +4801,14 @@
     {
       "id": "candidate-datacite-paper-translation-adaptation-or-taw-rud-an-intertextual-study-of-parallels-between-all",
       "source": "datacite",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.25481330",
+      "url": "https://doi.org/10.5281/zenodo.25481331",
       "title": "Translation, Adaptation or Tawārud? An Intertextual Study of Parallels Between Allama Muhammad Iqbal and the Pashto Poets Khushal Khan Khattak and Rahman Baba",
-      "reason": "publisher_unavailable_or_invalid",
+      "reason": "weak_description",
       "relevance": "specific",
       "points": {
         "language": 25,
-        "publisher": 0,
-        "access": 0,
+        "publisher": 10,
+        "access": 10,
         "content": 0,
         "documentation": 0,
         "terms_or_citation": 0,
@@ -3920,8 +4816,8 @@
         "metadata": 0,
         "revision": 0
       },
-      "score": 35,
-      "decision": "retry"
+      "score": 55,
+      "decision": "review"
     },
     {
       "id": "candidate-kaggle-dataset-junaidaslam00-urdu-pashto-sindhi-topic-classification",
@@ -3967,31 +4863,30 @@
       "decision": "review"
     },
     {
-      "id": "candidate-datacite-paper-where-pashto-asr-errors-come-from-read-versus-unscripted-speech-variety-orthogra",
-      "source": "datacite",
-      "url": "https://arxiv.org/abs/2612.20675",
-      "title": "Where Pashto ASR errors come from: read versus unscripted speech, variety, orthography and script",
-      "related_id": "candidate-arxiv-where-pashto-asr-errors-come-from-read-versus-unscripted-speech-variety-orthogra",
-      "reason": "duplicate_url",
-      "relevance": "specific",
+      "id": "candidate-zenodo-paper-resource-99c6777aa0308d21",
+      "source": "zenodo",
+      "url": "https://zenodo.org/records/25339823",
+      "title": "د ویجاړۍ او نا امیدۍ شعرونه: د شخړې او جګړې له امله د غم او بېلتون زغمل",
+      "reason": "weak_language_evidence",
+      "relevance": "incidental",
       "points": {
-        "language": 25,
+        "language": 0,
         "publisher": 0,
         "access": 0,
         "content": 0,
         "documentation": 0,
         "terms_or_citation": 0,
-        "task": 10,
+        "task": 0,
         "metadata": 0,
         "revision": 0
       },
-      "score": 35,
-      "decision": "exclude"
+      "score": 0,
+      "decision": "review"
     },
     {
-      "id": "candidate-datacite-project-resource",
+      "id": "candidate-datacite-project-resource-99c6777aa0308d21",
       "source": "datacite",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.25339823",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25339822",
       "title": "د ویجاړۍ او نا امیدۍ شعرونه: د شخړې او جګړې له امله د غم او بېلتون زغمل",
       "reason": "weak_language_evidence",
       "relevance": "incidental",
