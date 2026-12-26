@@ -1,7 +1,7 @@
 * {box-sizing:border-box}
 :root {--ink:#102f32;--teal:#00685c;--line:#cedfd9;--muted:#486662;--gold:#ffcf7c}
 body {margin:0;color:var(--ink);font:16px/1.6 system-ui,sans-serif;background:#f4f7f4}
-:lang(ps) body {font-family:"Segoe UI",Tahoma,sans-serif;font-size:18px;line-height:1.9}
+html[dir=rtl] body {font-family:"Segoe UI",Tahoma,sans-serif;font-size:18px;line-height:1.9}
 #app {max-width:1190px;padding:0 24px;margin:auto}
 a {color:var(--teal);text-underline-offset:4px;text-decoration-thickness:1px}
 a:hover {text-decoration:underline}
@@ -23,7 +23,7 @@ nav a {padding:7px 11px;border-radius:10px}
 [dir=rtl] .hero:after {transform:scaleX(-1)}
 h1,h2,p {margin:0 0 14px}
 h1 {font-size:clamp(2.1em,5.4vw,4.3em);line-height:1.14;letter-spacing:-.047em;font-weight:720;max-width:790px}
-:lang(ps) h1,:lang(ps) h2,:lang(ps) .logo {letter-spacing:normal;line-height:1.65}
+html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] .logo {letter-spacing:normal;line-height:1.65}
 .eyebrow {color:var(--gold);font-weight:650;margin-bottom:18px}
 .hero p {color:#dbefe7;font-size:1.12em}
 #find {max-width:710px;padding:6px;background:white;border-radius:14px;flex-wrap:nowrap;color:var(--ink);margin-top:24px;gap:4px}

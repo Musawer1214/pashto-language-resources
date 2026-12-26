@@ -32,6 +32,10 @@ An open catalog of Pashto datasets, models, papers and benchmarks. Find a source
 
 </div>
 
+### اردو
+
+[پشتو زبان کے وسائل](https://musawer1214.github.io/pashto-language-resources/?lang=ur) · [لغت](https://musawer1214.github.io/pashto-language-resources/search/?lang=ur&q=لغت) · [تحقیقی مقالات](https://musawer1214.github.io/pashto-language-resources/papers/?lang=ur)
+
 ## Start with a question
 
 | I want to… | Explore | Go deeper |

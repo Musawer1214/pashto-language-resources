@@ -5,6 +5,10 @@ on:
     - cron: "0 4 * * *"
   workflow_dispatch:
     inputs:
+      daily:
+        description: "Run the scheduled append-only auto-merge on main"
+        type: boolean
+        default: false
       limit:
         description: "Candidate fetch limit per source"
         required: false
@@ -32,7 +36,85 @@ env:
   ENFORCE_PASHTO_RELEVANCE: ${{ github.event.inputs.enforce_pashto_relevance || 'true' }}
 
 jobs:
+  daily:
+    if: github.event_name == 'schedule' || (inputs.daily && github.ref == 'refs/heads/main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: write
+      pull-requests: write
+      pages: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Discover without removing or rewriting existing entries
+        run: |
+          python -m pip install -e ".[dev]"
+          python scripts/sync_resources.py --limit 20 --output daily-feed.json
+          python -m scripts.daily_catalog
+      - uses: actions/upload-artifact@v4
+        with:
+          name: daily-review
+          path: daily-feed.json
+          retention-days: 14
+      - name: Run checks and stage only catalog outputs
+        id: validate
+        run: |
+          python scripts/validate_resource_catalog.py --require-jsonschema
+          python scripts/generate_resource_views.py
+          python scripts/validate_repo_contracts.py --require-jsonschema
+          python scripts/check_links.py
+          python scripts/validate_normalization.py data/processed/normalization_seed_v0.1.tsv
+          python -m pytest -q
+          node --check docs/hub.js
+          node --test tests/test_search.cjs
+          if git diff --quiet -- resources/catalog/resources.json; then
+            echo "No eligible additions." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          path = "resources/catalog/resources.json"
+          old = json.loads(subprocess.check_output(["git", "show", "HEAD:" + path]))
+          new = json.loads(Path(path).read_text())
+          prior = old.pop("resources")
+          rows = new.pop("resources")
+          old.pop("updated_on")
+          new.pop("updated_on")
+          if old != new or prior != rows[:len(prior)] or not 1 <= len(rows)-len(prior) <= 5:
+              raise SystemExit("Only 1 to 5 appended records are eligible")
+          PY
+          git add resources/catalog/resources.json resources/README.md \
+            resources/{datasets,models,benchmarks,tools,papers,projects,codes}/README.md \
+            docs/{search,papers}/resources.json
+          git diff --cached --check
+          git diff --exit-code
+          echo "ready=true" >> "$GITHUB_OUTPUT"
+      - name: Merge this run's validated additions
+        if: steps.validate.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh auth setup-git
+          branch="bot/daily-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          git switch -c "$branch"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Add validated Pashto catalog entries"
+          sha=$(git rev-parse HEAD)
+          git push origin "HEAD:refs/heads/$branch"
+          pr=$(gh pr create --base main --head "$branch" --title "Daily Pashto catalog additions" --body "Append-only catalog update. Checks and review feed: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID")
+          echo "$pr" >> "$GITHUB_STEP_SUMMARY"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
+          gh pr merge "$pr" --merge --match-head-commit "$sha"
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+
   sync:
+    if: github.event_name == 'workflow_dispatch' && !inputs.daily
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
