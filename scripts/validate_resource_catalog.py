@@ -40,7 +40,9 @@ ALLOWED_SOURCES = {
 }
 ALLOWED_STATUS = {"verified", "candidate"}
 ALLOWED_CATALOG_FIELDS = {"version", "updated_on", "resources"}
-OPTIONAL_RESOURCE_FIELDS = {"license", "tasks"}
+OPTIONAL_RESOURCE_FIELDS = {
+    "license", "tasks", "license_url", "dialect", "script", "domain", "access_type", "review"
+}
 ALLOWED_RESOURCE_FIELDS = {
     "id",
     "title",

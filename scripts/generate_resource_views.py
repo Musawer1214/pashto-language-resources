@@ -7,6 +7,7 @@ Usage:
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 from typing import Any
 
@@ -77,9 +78,9 @@ def _write_markdown_table(path: Path, title: str, resources: list[dict[str, Any]
     lines = [
         f"# 📚 {title}",
         "",
-        "## ✅ Verified Pashto Resources",
+        "## Pashto resource index",
         "",
-        "_Tip: all links below are clickable and reviewed through the resource pipeline._",
+        "_Tip: check the linked evidence and original terms before reuse. Inclusion can be automated._",
         "",
         "| Resource | Link | Pashto Evidence | Primary Use |",
         "|---|---|---|---|",
@@ -107,7 +108,7 @@ def _write_resources_home(path: Path, counts: dict[str, int], total_verified: in
     lines = [
         "# 📦 Resources",
         "",
-        "This folder is the verified Pashto resource library used by docs and GitHub Pages search.",
+        "This folder is the indexed Pashto resource library used by docs and GitHub Pages search.",
         "",
         "## 🧭 Browse by Section",
         f"- 📁 Datasets ({counts.get('dataset', 0)}): [datasets/README.md](datasets/README.md)",
@@ -129,10 +130,30 @@ def _write_resources_home(path: Path, counts: dict[str, int], total_verified: in
         "- Run `python scripts/validate_resource_catalog.py` before opening a PR.",
         "- Run `python scripts/generate_resource_views.py` after catalog changes.",
         "",
-        f"✅ Verified resource count: `{total_verified}`",
+        f"Indexed record count: `{total_verified}`",
         "",
     ]
     _write_text_file(path, "\n".join(lines))
+
+
+TASK_HINTS = {
+    "asr": r"\b(asr|speech recognition|whisper)\b",
+    "tts": r"\b(tts|text to speech|speech synthesis)\b",
+    "ocr": r"\b(ocr|optical character recognition)\b",
+    "mt": r"\bmachine translation\b",
+    "dictionary": r"\b(dictionary|lexicon)\b",
+    "pos-tagging": r"\b(part of speech tagging|pos tagging)\b",
+    "ner": r"\bnamed entity recognition\b",
+    "sentiment": r"\bsentiment analysis\b",
+}
+
+
+def suggested_tasks(resource: dict[str, Any]) -> list[str]:
+    """Title hints are for discovery only. Never promote them into confirmed tasks."""
+    if resource.get("tasks"):
+        return []
+    title = re.sub(r"[-_/]+", " ", resource["title"].casefold())
+    return [task for task, pattern in TASK_HINTS.items() if re.search(pattern, title)]
 
 
 def _search_record(resource: dict[str, Any]) -> dict[str, Any]:
@@ -145,6 +166,10 @@ def _search_record(resource: dict[str, Any]) -> dict[str, Any]:
         "source": resource["source"],
         "status": resource["status"],
         "review_state": resource_review_state(resource),
+        "suggested_tasks": suggested_tasks(resource),
+        **{k: resource[k] for k in (
+            "license", "license_url", "review", "dialect", "domain", "script", "access_type"
+        ) if k in resource},
         "summary": resource["summary"],
         "primary_use": resource["primary_use"],
         "tasks": resource.get("tasks", []),

@@ -1,8 +1,8 @@
 # 📚 Tools
 
-## ✅ Verified Pashto Resources
+## Pashto resource index
 
-_Tip: all links below are clickable and reviewed through the resource pipeline._
+_Tip: check the linked evidence and original terms before reuse. Inclusion can be automated._
 
 | Resource | Link | Pashto Evidence | Primary Use |
 |---|---|---|---|

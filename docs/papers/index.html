@@ -1061,6 +1061,11 @@ permalink: /papers/
         grid-template-columns: 1fr;
       }
     }
+    h1 span[lang] {display:block;font-size:.65em;line-height:1.8;color:#16715e;letter-spacing:normal}
+    .ps-links {margin-top:12px;text-align:left;font-size:1.12rem}
+    .ps-links a {color:inherit;text-decoration:underline;text-underline-offset:4px}
+    .metadata {font-size:.86rem;color:#374e49;overflow-wrap:anywhere;line-height:1.6}
+    :focus-visible {outline:3px solid #bc641d;outline-offset:3px}
   </style>
 </head>
 <body>
@@ -1086,8 +1091,9 @@ permalink: /papers/
       <div class="hero-main">
         <div>
           <p class="eyebrow">Pukhto / Pashto research</p>
-          <h1>Find Pashto papers, studies, and documentation.</h1>
-          <p class="subtitle">Search paper-focused resources with source filters, task shortcuts, saved reading lists, shareable URLs, and quick links back to the technical catalog.</p>
+          <h1>Research papers <span lang="ps" dir="rtl">څېړنیزې مقالې</span></h1>
+          <p class="subtitle">Search in English or Pashto. Standard and automated labels reflect catalog metadata. Only a linked review documents human assessment.</p>
+          <div class="ps-links" lang="ps" dir="rtl"><a href="../">کورپاڼه</a> · <a href="?q=ژباړه">ژباړه</a> · <a href="?q=د+غږ+پېژندنه">د غږ پېژندنه</a> · <a href="resources.json" download>معلومات (JSON)</a></div>
         </div>
         <div class="hero-actions">
           <a class="primary-action" href="#papers-panel">Start Reading</a>
@@ -1103,7 +1109,7 @@ permalink: /papers/
           </div>
           <div class="metric">
             <strong id="statVerified">-</strong>
-            <span>Curated</span>
+            <span>Standard</span>
           </div>
           <div class="metric">
             <strong id="statSaved">0</strong>
@@ -1129,7 +1135,7 @@ permalink: /papers/
               <circle cx="11" cy="11" r="7"></circle>
               <path d="m16.5 16.5 4 4"></path>
             </svg>
-            <input id="q" type="search" placeholder="Search title, method, task, or evidence" autocomplete="off">
+            <input id="q" dir="auto" type="search" placeholder="Try Whisper, ژباړه or قاموس" autocomplete="off">
           </div>
         </div>
 
@@ -1137,7 +1143,7 @@ permalink: /papers/
           <span class="section-label">Mode</span>
           <div class="mode-row" role="group" aria-label="Search mode">
             <button type="button" class="mode-btn active" data-mode="all" aria-pressed="true">All</button>
-            <button type="button" class="mode-btn" data-mode="verified" aria-pressed="false">Curated</button>
+            <button type="button" class="mode-btn" data-mode="verified" aria-pressed="false">Standard</button>
             <button type="button" class="mode-btn" data-mode="saved" aria-pressed="false">Saved</button>
           </div>
         </div>
@@ -1148,6 +1154,10 @@ permalink: /papers/
         </div>
 
         <div class="field">
+          <label for="license">License</label>
+          <select id="license"></select>
+        </div>
+        <div class="field">
           <label for="source">Source</label>
           <select id="source"></select>
         </div>
@@ -1155,7 +1165,7 @@ permalink: /papers/
         <div class="field">
           <label for="sort">Sort</label>
           <select id="sort">
-            <option value="relevance">Curated first</option>
+            <option value="relevance">Standard first</option>
             <option value="title_asc">Title A-Z</option>
             <option value="title_desc">Title Z-A</option>
             <option value="source_asc">Source A-Z</option>
@@ -1170,7 +1180,7 @@ permalink: /papers/
             <button type="button" class="quick-btn" data-intent="nlp">NLP</button>
             <button type="button" class="quick-btn" data-intent="mt">MT</button>
             <button type="button" class="quick-btn" data-intent="ocr">OCR</button>
-            <button type="button" class="quick-btn" data-intent="verified">Curated</button>
+            <button type="button" class="quick-btn" data-intent="verified">Standard</button>
           </div>
         </div>
 
@@ -1247,6 +1257,7 @@ permalink: /papers/
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <script src="../discovery.js"></script>
   <script>
     const STORAGE_KEY = "pashto-paper-search-saved";
     const PAGE_SIZE = 24;
@@ -1266,6 +1277,7 @@ permalink: /papers/
 
     const els = {
       q: document.getElementById("q"),
+      license: document.getElementById("license"),
       source: document.getElementById("source"),
       task: document.getElementById("task"),
       sort: document.getElementById("sort"),
@@ -1325,7 +1337,7 @@ permalink: /papers/
     };
 
     const STATUS_LABELS = {
-      "verified": "Curated",
+      "verified": "Standard",
       "automated_verified": "Automated",
       "candidate": "Candidate"
     };
@@ -1511,7 +1523,7 @@ permalink: /papers/
         ...(resource.markers || []),
         resource.evidence_text
       ].join(" ").toLowerCase();
-      return haystack.includes(query);
+      return catalogMatch(haystack, query);
     }
 
     function sortItems(items) {
@@ -1546,6 +1558,7 @@ permalink: /papers/
         if (state.mode === "verified" && reviewState(resource) !== "verified") return false;
         if (state.mode === "saved" && !state.saved.has(resourceKey(resource))) return false;
         if (task && !(resource.tasks || []).includes(task)) return false;
+        if (els.license.value && (resource.license || "Unknown") !== els.license.value) return false;
         if (source && resource.source !== source) return false;
         return matchesQuery(resource, query);
       }));
@@ -1579,9 +1592,10 @@ permalink: /papers/
 
     function activeFilterData() {
       const filters = [];
-      if (state.mode !== "all") filters.push({ key: "mode", label: state.mode === "saved" ? "Saved" : "Curated" });
+      if (state.mode !== "all") filters.push({ key: "mode", label: state.mode === "saved" ? "Saved" : "Standard" });
       if (els.q.value.trim()) filters.push({ key: "q", label: `Search: ${els.q.value.trim()}` });
       if (els.task.value) filters.push({ key: "task", label: formatTask(els.task.value) });
+      if (els.license.value) filters.push({ key: "license", label: els.license.value });
       if (els.source.value) filters.push({ key: "source", label: formatSource(els.source.value) });
       if (els.sort.value !== "relevance") filters.push({ key: "sort", label: els.sort.options[els.sort.selectedIndex].textContent });
       return filters;
@@ -1613,7 +1627,8 @@ permalink: /papers/
       const url = resource.url || "#";
       const evidenceUrl = resource.evidence_url || url;
       const summary = resource.summary || "No summary provided.";
-      const primaryUse = resource.primary_use || "No primary use recorded.";
+      const primaryUse = resource.quality_flags?.includes("placeholder_primary_use")
+        ? "Check the source to confirm suitability." : resource.primary_use || "No primary use recorded.";
       const review = reviewState(resource);
 
       return `
@@ -1629,12 +1644,19 @@ permalink: /papers/
           <h2 class="card-title"><a href="${esc(url)}" target="_blank" rel="noreferrer">${esc(resource.title || "Untitled paper")}</a></h2>
           <p class="summary-text">${esc(summary)}</p>
           <p class="primary-use"><strong>Use:</strong> ${esc(primaryUse)}</p>
+          <div class="metadata">
+            License · ${esc(resource.license || "Unknown")}
+            ${resource.suggested_tasks?.length ? " · Suggested tasks from title" : ""}
+            ${resource.review ? '<a href="' + esc(resource.review.evidence_url) + '">' + esc(resource.review.stage) + ' · ' + esc(resource.review.reviewer) + '</a>' : ""}
+          </div>
           <div class="task-list" aria-label="Tasks">${taskPills(resource)}</div>
           <div class="card-footer">
             <a class="card-link" href="${esc(url)}" target="_blank" rel="noreferrer">Open paper</a>
             <button type="button" class="details-toggle" data-expand="${esc(key)}">Details</button>
           </div>
           <div class="details-panel">
+            ${resource.license_url ? '<a href="' + esc(resource.license_url) + '">Publisher license information</a>' : ""}
+            ${esc([resource.dialect, resource.script, resource.domain, resource.access_type, resource.review?.date].filter(Boolean).join(" · "))}
             <div class="detail-row"><strong>Pashto evidence:</strong> <a href="${esc(evidenceUrl)}" target="_blank" rel="noreferrer">${esc(resource.evidence_text || "Evidence link")}</a></div>
             <div class="detail-row"><strong>Markers:</strong> ${esc((resource.markers || []).join(", ") || "Not recorded")}</div>
             <div class="detail-row"><strong>Tags:</strong> ${esc((resource.tags || []).join(", ") || "Not recorded")}</div>
@@ -1672,6 +1694,7 @@ permalink: /papers/
       const params = new URLSearchParams();
       if (els.q.value.trim()) params.set("q", els.q.value.trim());
       if (els.task.value) params.set("task", els.task.value);
+      if (els.license.value) params.set("license", els.license.value);
       if (els.source.value) params.set("source", els.source.value);
       if (state.mode !== "all") params.set("mode", state.mode);
       if (els.sort.value !== "relevance") params.set("sort", els.sort.value);
@@ -1685,6 +1708,7 @@ permalink: /papers/
       const params = new URLSearchParams(window.location.search);
       if (params.get("q")) els.q.value = params.get("q");
       if (params.get("task")) els.task.value = params.get("task");
+      if (params.get("license")) els.license.value = params.get("license");
       if (params.get("source")) els.source.value = params.get("source");
       if (params.get("sort")) els.sort.value = params.get("sort");
       if (params.get("view")) setView(params.get("view"), false);
@@ -1702,6 +1726,7 @@ permalink: /papers/
       if (key === "mode") state.mode = "all";
       if (key === "q") els.q.value = "";
       if (key === "task") els.task.value = "";
+      if (key === "license") els.license.value = "";
       if (key === "source") els.source.value = "";
       if (key === "sort") els.sort.value = "relevance";
       if (key === "mode") {
@@ -1717,6 +1742,7 @@ permalink: /papers/
     function clearFilters() {
       els.q.value = "";
       els.task.value = "";
+      els.license.value = "";
       els.source.value = "";
       els.sort.value = "relevance";
       state.mode = "all";
@@ -1819,9 +1845,13 @@ permalink: /papers/
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const payload = await res.json();
 
-        state.all = payload.resources || [];
+        state.all = (payload.resources || []).map(item => ({
+          ...item,
+          tasks: [...(item.tasks || []), ...(item.suggested_tasks || [])]
+        }));
 
         fillSelect(els.task, uniqSorted(state.all.flatMap((resource) => resource.tasks || [])), "All tasks", formatTask);
+        fillSelect(els.license, uniqSorted(state.all.map(r => r.license || "Unknown")), "All licenses", value => value);
         fillSelect(els.source, uniqSorted(state.all.map((resource) => resource.source)), "All sources", formatSource);
         fillMetricBars();
         fillShortcutStrips();
@@ -1841,7 +1871,7 @@ permalink: /papers/
       }
     }
 
-    [els.q, els.task, els.source, els.sort].forEach((element) => {
+    [els.q, els.task, els.source, els.license, els.sort].forEach((element) => {
       element.addEventListener("input", applyFilters);
       element.addEventListener("change", applyFilters);
     });

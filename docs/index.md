@@ -375,6 +375,21 @@ description: A curated hub for Pashto datasets, papers, tools, ASR, TTS, OCR, NL
         padding: 18px;
       }
     }
+    .hero-main {background:#093b3c;color:white;justify-content:center}
+    .hero-main h1 {font-size:clamp(2.3rem,5vw,4.6rem);color:white;letter-spacing:-.04em}
+    .hero-main .pashto {font-size:1.8rem;color:#b7efd8;text-align:left;margin:12px 0 24px}
+    .hero-main form {display:flex;gap:8px;flex-wrap:wrap}
+    .hero-main input {font:inherit;padding:14px;border-radius:8px;min-width:0;flex:1 1 185px;border:none}
+    .hero-main button.primary {font:inherit;background:#ffd083;color:#103638;cursor:pointer}
+    .snapshot .stat {margin:8px 0}
+    .snapshot a {color:#12584c;font-weight:600}
+    :focus-visible {outline:3px solid #d68c39;outline-offset:3px}
+    @media (max-width: 640px) {
+      .nav {display:grid;grid-template-columns:repeat(3,1fr);width:100%;gap:6px}
+      .nav a {padding:8px 2px;font-size:.86rem}
+      .hero-actions .button {width:auto;padding:8px;font-size:.86rem}
+      .hero-main {min-height:auto}
+    }
   </style>
 </head>
 <body>
@@ -397,24 +412,73 @@ description: A curated hub for Pashto datasets, papers, tools, ASR, TTS, OCR, NL
     <section class="hero">
       <div class="hero-main">
         <div>
-          <span class="eyebrow">Open Pashto language technology catalog</span>
-          <h1>Find useful Pashto resources without digging through noise.</h1>
-          <p class="lede">Browse curated datasets, papers, models, benchmarks, and tools for speech, text, OCR, NLP, and machine translation work.</p>
+          <span class="eyebrow">Open research catalog</span>
+          <h1>Pashto language resources</h1>
+          <p class="pashto" lang="ps" dir="rtl">د پښتو ژبې سرچینې</p>
+          <form action="search/" role="search">
+            <input name="q" aria-label="Search resources" dir="auto" placeholder="Whisper, OCR, ژباړه…">
+            <button class="button primary">Search · لټون</button>
+          </form>
           <div class="hero-actions">
-            <a class="button primary" href="search/">Open resource search</a>
-            <a class="button" href="papers/">Browse papers</a>
+            <a class="button" href="papers/">Papers · مقالې</a>
+            <a class="button" href="search/?category=dataset">Datasets</a>
+            <a class="button" href="search/?category=model">Models</a>
           </div>
         </div>
       </div>
-
       <aside class="snapshot" aria-label="Catalog snapshot">
-        <h2>Catalog Snapshot</h2>
-        <p>The site separates technical resources from research papers and highlights stronger, reviewed entries first.</p>
-        <div class="stat"><strong>302</strong><span>total catalog records</span></div>
-        <div class="stat"><strong>127</strong><span>technical resources</span></div>
-        <div class="stat"><strong>175</strong><span>research papers</span></div>
+        <h2>Inside the catalog</h2>
+        <p id="freshness">Counts come from the published search indexes.</p>
+        <div id="counts"></div>
+        <button class="button" id="queue" disabled>Download review queue · CSV</button>
+        <a href="search/?license=Unknown">Help document missing licenses →</a>
+        <a href="https://github.com/Musawer1214/pashto-language-resources/issues/new?template=resource_addition.md">Suggest a resource →</a>
       </aside>
     </section>
+    <script>
+      Promise.all(["search", "papers"].map(async section => {
+        const response = await fetch(section + "/resources.json");
+        if (!response.ok) throw new Error(section);
+        return response.json();
+      })).then(([tech, papers]) => {
+        const all = tech.resources.concat(papers.resources);
+        const queue = document.getElementById("queue");
+        queue.disabled = false;
+        queue.onclick = () => {
+          const titles = new Map();
+          const key = r => r.title.trim().toLowerCase().normalize("NFC");
+          for (const r of all) titles.set(key(r), (titles.get(key(r)) || 0) + 1);
+          const rows = [["ID", "Title", "URL", "Category", "License", "Tasks", "Task suggestions", "Compare same title", "Flags"]];
+          for (const r of all) {
+            if (r.license && r.tasks.length && titles.get(key(r)) === 1 && !r.quality_flags.length) continue;
+            rows.push([r.id, r.title, r.url, r.category, r.license || "Unknown", r.tasks.join("|"),
+              (r.suggested_tasks || []).join("|"), titles.get(key(r)) > 1 ? "yes" : "", r.quality_flags.join("|")]);
+          }
+          const quote = value => '"' + (/^[\s]*[=+@-]/.test(value) ? "'" : "") + value.replaceAll('"', '""') + '"';
+          const csv = rows.map(row => row.map(quote).join(",")).join("\r\n");
+          const link = document.createElement("a");
+          link.download = "pashto-review.csv";
+          link.href = URL.createObjectURL(new Blob(["\ufeff", csv], {type:"text/csv;charset=utf-8"}));
+          link.click();
+          setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+        };
+        const counts = document.getElementById("counts");
+        for (const [value, label] of [
+          [all.length, "catalog records"], [tech.resources.length, "technical resources"],
+          [papers.resources.length, "paper records"], [all.filter(r => r.tasks.length).length, "with assigned tasks"],
+          [tech.resources.filter(r => r.license).length, "technical records with licenses"]
+        ]) {
+          const row = document.createElement("div");
+          row.className = "stat";
+          row.innerHTML = "<strong>" + value + "</strong><span>" + label + "</span>";
+          counts.append(row);
+        }
+        if (tech.generated_on === papers.generated_on)
+          document.getElementById("freshness").textContent = "Catalog date · " + tech.generated_on.slice(0,10);
+      }).catch(() => {
+        document.getElementById("freshness").textContent = "Counts unavailable. Browse the catalogs below.";
+      });
+    </script>
 
     <section class="section" aria-labelledby="paths-title">
       <div class="section-head">
@@ -526,8 +590,8 @@ description: A curated hub for Pashto datasets, papers, tools, ASR, TTS, OCR, NL
         </article>
         <article class="card">
           <div>
-            <h3>Prefer Reviewed Items</h3>
-            <p>Curated and checked entries are highlighted, while the automation filters out empty, deleted, and placeholder resources.</p>
+            <h3>Check the Evidence</h3>
+            <p>Records can be published automatically. Check the linked evidence for Pashto support and the original license before reuse.</p>
           </div>
         </article>
       </div>

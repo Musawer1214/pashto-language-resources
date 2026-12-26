@@ -1,6 +1,6 @@
 # 📦 Resources
 
-This folder is the verified Pashto resource library used by docs and GitHub Pages search.
+This folder is the indexed Pashto resource library used by docs and GitHub Pages search.
 
 ## 🧭 Browse by Section
 - 📁 Datasets (61): [datasets/README.md](datasets/README.md)
@@ -22,4 +22,4 @@ This folder is the verified Pashto resource library used by docs and GitHub Page
 - Run `python scripts/validate_resource_catalog.py` before opening a PR.
 - Run `python scripts/generate_resource_views.py` after catalog changes.
 
-✅ Verified resource count: `333`
+Indexed record count: `333`

@@ -1,6 +1,6 @@
 {
   "version": "1.1.1",
-  "updated_on": "2026-11-14",
+  "updated_on": "2026-12-26",
   "resources": [
     {
       "id": "dataset-google-fleurs",
@@ -26,7 +26,9 @@
         "pashto",
         "speech",
         "benchmark"
-      ]
+      ],
+      "license_url": "https://huggingface.co/datasets/google/fleurs",
+      "license": "cc-by-4.0"
     },
     {
       "id": "dataset-oscar-ps",
@@ -85,7 +87,7 @@
       "category": "dataset",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Reading comprehension dataset with Pashto script subset.",
+      "summary": "Reading comprehension dataset with Pashto script subset. The license shown covers the benchmark, not the separate training mix.",
       "primary_use": "Comprehension and multilingual NLP benchmark",
       "tasks": [
         "nlp",
@@ -102,7 +104,9 @@
         "pashto",
         "nlp",
         "benchmark"
-      ]
+      ],
+      "license_url": "https://huggingface.co/datasets/facebook/belebele",
+      "license": "cc-by-sa-4.0"
     },
     {
       "id": "dataset-opus100-en-ps",
@@ -179,7 +183,9 @@
         "pashto",
         "benchmark",
         "asr"
-      ]
+      ],
+      "license_url": "https://huggingface.co/datasets/google/fleurs",
+      "license": "cc-by-4.0"
     },
     {
       "id": "benchmark-belebele-pbt-arab",
@@ -188,7 +194,7 @@
       "category": "benchmark",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Comprehension benchmark for multilingual NLP with Pashto variant.",
+      "summary": "Comprehension benchmark for multilingual NLP with Pashto variant. The license shown covers the benchmark, not the separate training mix.",
       "primary_use": "NLP benchmark reporting",
       "tasks": [
         "nlp",
@@ -205,7 +211,9 @@
         "pashto",
         "benchmark",
         "nlp"
-      ]
+      ],
+      "license_url": "https://huggingface.co/datasets/facebook/belebele",
+      "license": "cc-by-sa-4.0"
     },
     {
       "id": "benchmark-flores-200-pbt-arab",

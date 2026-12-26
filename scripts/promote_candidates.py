@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 from datetime import date
 from pathlib import Path
 from typing import Any
@@ -31,6 +32,12 @@ except ModuleNotFoundError:
 
 AUTO_PROMOTED_PRIMARY_USE = "Cataloged Pashto resource discovered through the automated intake pipeline."
 def _canonical_url(value: str) -> str:
+    paper = re.fullmatch(
+        r"https?://(?:www\.)?arxiv\.org/(?:abs|pdf)/(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?/?(?:[?#].*)?",
+        value, re.I,
+    )
+    if paper:
+        return "https://arxiv.org/abs/" + paper[1]
     return value.rstrip("/")
 
 
@@ -42,6 +49,7 @@ def _normalized_tasks(value: Any) -> list[str]:
 
 def _prepare_candidate(candidate: dict[str, Any]) -> dict[str, Any]:
     promoted = dict(candidate)
+    promoted.pop("review", None)
     promoted["status"] = "verified"
     promoted["tasks"] = _normalized_tasks(promoted.get("tasks"))
     if isinstance(promoted.get("tags"), list):

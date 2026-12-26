@@ -12,6 +12,16 @@ This page explains how Pashto resources are stored, validated, and published.
 - Resources where Pashto is only a side mention are rejected.
 - Multilingual resources are accepted only when `pashto_evidence` is clear and strong.
 
+## Document a review
+
+The legacy status `verified` means indexed. Search uses candidate markers to distinguish automated entries from standard entries. Neither label proves human review.
+
+1. Download the review CSV from the [homepage](./). Pick one ID. Check matching titles against authors, DOIs, language subsets and versions before requesting a merge. A dataset and benchmark may share a URL legitimately.
+2. Check the original publication. Add `license` and `license_url` together when available. Cite any split-specific exceptions in the summary. Leave unknown terms absent. Record `dialect`, `script`, `domain` and `access_type` only when documented.
+3. Confirm a task suggestion against the source before adding it to `tasks`. Search suggests tasks from title phrases only when the assigned list is empty.
+4. For a human assessment, add an optional `review` object with `reviewer` (public handle), `date` (YYYY-MM-DD), `evidence_url` (public review or run card) and `stage`. Use `reviewed` for relevance checks, `evaluated` for a documented experiment and `reproduced` for independent confirmation. Do not infer review from the resource ID.
+5. Regenerate the views, run the schema checks and submit a pull request. For a correction without code, open a [resource issue](https://github.com/Musawer1214/pashto-language-resources/issues/new?template=resource_addition.md) with the existing ID.
+
 ## 🧱 Structured Data Files
 
 - Canonical JSON: [resources/catalog/resources.json on GitHub](https://github.com/Musawer1214/pashto-language-resources/blob/main/resources/catalog/resources.json)
