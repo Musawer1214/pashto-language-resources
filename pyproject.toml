@@ -35,7 +35,7 @@ testpaths = ["tests"]
 python_files = ["test_*.py"]
 
 [tool.setuptools]
-packages = []
+packages = ["pashto_resources"]
 
 
 

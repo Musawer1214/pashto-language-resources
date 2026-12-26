@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title">
+<title id="title">Pashto Language Resources · د پښتو ژبې سرچینې</title>
+<defs>
+ <linearGradient id="sky"><stop stop-color="#082e32"/><stop offset="1" stop-color="#11675e"/></linearGradient>
+ <pattern id="tile" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M40 0L52 28L80 40L52 52L40 80L28 52L0 40L28 28Z M12 12H68V68H12Z" stroke="#a7f2d5" fill="none"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="18" fill="url(#sky)"/>
+<rect x="720" width="480" height="300" fill="url(#tile)" opacity=".22"/>
+<circle cx="988" cy="141" r="76" fill="#ffd083"/>
+<path d="M610 300L823 115L925 208L1080 80L1200 170V300" fill="#4f9889"/>
+<path d="M760 170L823 115L877 164L824 141L808 157L810 141ZM1018 132L1080 80L1145 129L1080 106L1060 126L1062 110Z" fill="#e1f4e7"/>
+<path d="M568 300L791 206L891 251L1001 162L1112 232L1200 184V300" fill="#105149"/>
+<path d="M700 300L950 232L1004 256L1120 204L1200 226V300" fill="#092f33"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="55" y="74" fill="#ffd083" font-weight="600" font-size="19" letter-spacing="4">OPEN LANGUAGE TECHNOLOGY</text>
+<text x="52" y="154" fill="white" font-size="53" font-weight="700">Pashto Language Resources</text>
+<text x="56" y="234" fill="#b3ebd5" font-size="42" direction="rtl" text-anchor="end" xml:lang="ps">د پښتو ژبې سرچینې</text>
+</g></svg>

@@ -143,9 +143,68 @@
           "items": {
             "type": "string"
           }
+        },
+        "review": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "reviewer",
+            "date",
+            "evidence_url",
+            "stage"
+          ],
+          "properties": {
+            "stage": {
+              "enum": [
+                "reviewed",
+                "evaluated",
+                "reproduced"
+              ]
+            },
+            "reviewer": {
+              "type": "string",
+              "minLength": 1
+            },
+            "date": {
+              "type": "string",
+              "minLength": 1,
+              "format": "date"
+            },
+            "evidence_url": {
+              "type": "string",
+              "minLength": 1,
+              "format": "uri",
+              "pattern": "^https?://"
+            }
+          }
+        },
+        "license_url": {
+          "type": "string",
+          "minLength": 1,
+          "format": "uri",
+          "pattern": "^https?://"
+        },
+        "dialect": {
+          "type": "string",
+          "minLength": 1
+        },
+        "domain": {
+          "type": "string",
+          "minLength": 1
+        },
+        "script": {
+          "type": "string",
+          "minLength": 1
+        },
+        "access_type": {
+          "enum": [
+            "open",
+            "gated",
+            "restricted",
+            "unknown"
+          ]
         }
       }
     }
   }
 }
-

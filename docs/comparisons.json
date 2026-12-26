@@ -1,0 +1,115 @@
+{
+  "asr": {
+    "url": "https://arxiv.org/pdf/2612.20675v1#page=11",
+    "table": 4,
+    "units": "percent",
+    "dataset": "FLEURS ps_af (flagged clips removed, basic normalization)",
+    "provenance": "literature",
+    "results": [
+      {
+        "model": "w2v-b2-aug",
+        "wer": 34.6,
+        "cer": 13.2
+      },
+      {
+        "model": "pashto-asr-v3",
+        "wer": 34.9,
+        "cer": 13.2
+      },
+      {
+        "model": "BuzzASR-large-v3",
+        "wer": 37.2,
+        "cer": 14.8
+      },
+      {
+        "model": "Adnan-small-s2",
+        "wer": 39.7,
+        "cer": 17.6
+      },
+      {
+        "model": "MMS-1B",
+        "wer": 43.4,
+        "cer": 16
+      },
+      {
+        "model": "SeamlessM4T-v2",
+        "wer": 43.6,
+        "cer": 21.1
+      },
+      {
+        "model": "OmniASR-CTC",
+        "wer": 47.8,
+        "cer": 17.9
+      },
+      {
+        "model": "xls-r-300m-ps",
+        "wer": 50.5,
+        "cer": 19.4
+      },
+      {
+        "model": "pashto-asr-base",
+        "wer": 60.9,
+        "cer": 28.3
+      },
+      {
+        "model": "ps_base_l1",
+        "wer": 64,
+        "cer": 32.6
+      },
+      {
+        "model": "Whisper large-v3",
+        "wer": 89.5,
+        "cer": 34.9
+      }
+    ]
+  },
+  "ocr": {
+    "url": "https://arxiv.org/html/2505.10055v2",
+    "table": 4,
+    "units": "percent",
+    "dataset": "PsOCR 10K synthetic, zero-shot",
+    "provenance": "literature",
+    "results": [
+      {
+        "model": "Gemini",
+        "wer": 31,
+        "cer": 10
+      },
+      {
+        "model": "GPT-4o",
+        "wer": 60,
+        "cer": 30
+      },
+      {
+        "model": "Claude",
+        "wer": 67,
+        "cer": 36
+      },
+      {
+        "model": "Qwen-7B",
+        "wer": 73,
+        "cer": 34
+      },
+      {
+        "model": "Qwen-3B",
+        "wer": 89,
+        "cer": 50
+      },
+      {
+        "model": "Florence",
+        "wer": 104,
+        "cer": 88
+      },
+      {
+        "model": "Llama",
+        "wer": 199,
+        "cer": 131
+      },
+      {
+        "model": "Grok",
+        "wer": 230,
+        "cer": 216
+      }
+    ]
+  }
+}

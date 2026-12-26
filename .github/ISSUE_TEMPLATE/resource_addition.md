@@ -12,6 +12,7 @@ assignees: []
 - [ ] Benchmark
 - [ ] Tool
 - [ ] Paper
+- [ ] Project or code
 
 ## Resource URL
 <!-- Add one canonical URL -->
@@ -27,6 +28,12 @@ assignees: []
 
 ## License and usage notes
 <!-- Include known license terms and restrictions -->
+
+## Optional metadata
+- Task and language variety (as documented by the publisher)
+- License URL and access restrictions
+- Related paper, dataset, model or existing catalog ID
+- Suggested Pashto title or search term
 
 ## Checklist
 - [ ] Link is clickable markdown format

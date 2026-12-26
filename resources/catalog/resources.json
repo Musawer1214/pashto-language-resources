@@ -1,6 +1,6 @@
 {
   "version": "1.1.1",
-  "updated_on": "2026-11-14",
+  "updated_on": "2026-12-26",
   "resources": [
     {
       "id": "dataset-google-fleurs",
@@ -26,7 +26,10 @@
         "pashto",
         "speech",
         "benchmark"
-      ]
+      ],
+      "license_url": "https://huggingface.co/datasets/google/fleurs",
+      "license": "cc-by-4.0",
+      "access_type": "open"
     },
     {
       "id": "dataset-oscar-ps",
@@ -51,7 +54,10 @@
         "pashto",
         "text",
         "nlp"
-      ]
+      ],
+      "license": "cc0-1.0",
+      "license_url": "https://huggingface.co/datasets/oscar-corpus/oscar/blob/65dd1dc9b23d5f2aa283e055e5edff5abbed995a/README.md",
+      "access_type": "gated"
     },
     {
       "id": "dataset-wikipedia-ps",
@@ -76,7 +82,10 @@
         "pashto",
         "text",
         "nlp"
-      ]
+      ],
+      "license": "cc-by-sa-3.0 / gfdl",
+      "license_url": "https://huggingface.co/datasets/wikimedia/wikipedia/blob/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/README.md",
+      "access_type": "open"
     },
     {
       "id": "dataset-belebele-pbt-arab",
@@ -85,7 +94,7 @@
       "category": "dataset",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Reading comprehension dataset with Pashto script subset.",
+      "summary": "Reading comprehension dataset with Pashto script subset. The license shown covers the benchmark, not the separate training mix.",
       "primary_use": "Comprehension and multilingual NLP benchmark",
       "tasks": [
         "nlp",
@@ -102,7 +111,10 @@
         "pashto",
         "nlp",
         "benchmark"
-      ]
+      ],
+      "license_url": "https://huggingface.co/datasets/facebook/belebele",
+      "license": "cc-by-sa-4.0",
+      "access_type": "open"
     },
     {
       "id": "dataset-opus100-en-ps",
@@ -128,7 +140,8 @@
         "pashto",
         "mt",
         "parallel-corpus"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "model-pashto-bert",
@@ -179,7 +192,9 @@
         "pashto",
         "benchmark",
         "asr"
-      ]
+      ],
+      "license_url": "https://huggingface.co/datasets/google/fleurs",
+      "license": "cc-by-4.0"
     },
     {
       "id": "benchmark-belebele-pbt-arab",
@@ -188,7 +203,7 @@
       "category": "benchmark",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Comprehension benchmark for multilingual NLP with Pashto variant.",
+      "summary": "Comprehension benchmark for multilingual NLP with Pashto variant. The license shown covers the benchmark, not the separate training mix.",
       "primary_use": "NLP benchmark reporting",
       "tasks": [
         "nlp",
@@ -205,7 +220,9 @@
         "pashto",
         "benchmark",
         "nlp"
-      ]
+      ],
+      "license_url": "https://huggingface.co/datasets/facebook/belebele",
+      "license": "cc-by-sa-4.0"
     },
     {
       "id": "benchmark-flores-200-pbt-arab",
@@ -287,7 +304,8 @@
         "ocr",
         "nlp",
         "vision"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "dataset-ihanif-pashto-wikipedia-corpus",
@@ -315,7 +333,8 @@
         "text",
         "nlp",
         "wikipedia"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "model-ihanif-wav2vec2-xls-r-300m-pashto",
@@ -344,7 +363,8 @@
         "asr",
         "wav2vec2",
         "fleurs"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "model-ihanif-whisper-medium-pashto",
@@ -373,7 +393,8 @@
         "asr",
         "whisper",
         "fleurs"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "project-hf-space-ihanif-pashto-asr-v3",
@@ -510,7 +531,8 @@
         "huggingface",
         "bert",
         "nlp"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "project-hf-space-ihanif-pashto-asr",
@@ -594,7 +616,8 @@
         "dataset",
         "huggingface",
         "translation"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "dataset-hf-saillab-alpaca-pashto-cleaned",
@@ -622,7 +645,8 @@
         "dataset",
         "huggingface",
         "instruction"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "model-hf-ihanif-whisper-base-pashto",
@@ -650,7 +674,8 @@
         "model",
         "huggingface",
         "asr"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "project-hf-space-zamai-mistral-7b-pashto",
@@ -704,7 +729,8 @@
         "dataset",
         "huggingface",
         "mt"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "dataset-hf-ihanif-pashto-asr-wer",
@@ -730,7 +756,8 @@
         "dataset",
         "huggingface",
         "asr"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "dataset-hf-ihanif-pashto-speech-ds",
@@ -808,7 +835,8 @@
         "dataset",
         "huggingface",
         "llm"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "dataset-hf-sherwindesouza-pashto-common-voice-20",
@@ -834,7 +862,8 @@
         "dataset",
         "huggingface",
         "nlp"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "dataset-hf-tasal9-zamai-pashto-dataset",
@@ -860,7 +889,10 @@
         "dataset",
         "huggingface",
         "nlp"
-      ]
+      ],
+      "license": "cc-by-nd-4.0",
+      "license_url": "https://huggingface.co/datasets/tasal9/ZamAI_Pashto_Dataset/blob/e36ef3f812f07d3a3ac1b811aa3eba83e594c58b/README.md",
+      "access_type": "gated"
     },
     {
       "id": "model-hf-ihanif-pashto-asr-base",
@@ -886,7 +918,10 @@
         "model",
         "huggingface",
         "asr"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/ihanif/pashto-asr-base/blob/7746a352e9baf7eb093fe1bb42b49758192213bf/README.md",
+      "access_type": "open"
     },
     {
       "id": "model-hf-ihanif-wav2vec2-xls-r-300m-pashto-lm",
@@ -912,7 +947,10 @@
         "model",
         "huggingface",
         "asr"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/ihanif/wav2vec2-xls-r-300m-pashto-lm/blob/7f80ad83e8b530d1737510877052be247e4719f9/README.md",
+      "access_type": "open"
     },
     {
       "id": "model-hf-ihanif-whisper-large-pashto",
@@ -938,7 +976,10 @@
         "model",
         "huggingface",
         "asr"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/ihanif/whisper-large-pashto/blob/f4830b015ede724ea05f1830877de0f2f4c7e420/README.md",
+      "access_type": "open"
     },
     {
       "id": "model-hf-ihanif-whisper-medium-pashto-3e-7",
@@ -964,7 +1005,10 @@
         "model",
         "huggingface",
         "asr"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/ihanif/whisper-medium-pashto-3e-7/blob/5873f1ba1a30a965544dff20a761389722cb90ef/README.md",
+      "access_type": "open"
     },
     {
       "id": "model-hf-ihanif-whisper-small-pashto",
@@ -990,7 +1034,10 @@
         "model",
         "huggingface",
         "asr"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/ihanif/whisper-small-pashto/blob/7816e82f51fd61e1c540618e5664eeb093b224e1/README.md",
+      "access_type": "open"
     },
     {
       "id": "model-hf-ihanif-xls-r-1b-pashto",
@@ -1016,7 +1063,10 @@
         "model",
         "huggingface",
         "asr"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/ihanif/xls-r-1b-pashto/blob/e2840840507c73ffe27a0b0b0baa265005b9a7ac/README.md",
+      "access_type": "open"
     },
     {
       "id": "model-hf-ijazulhaq-bert-base-pashto-v1",
@@ -1042,7 +1092,10 @@
         "model",
         "huggingface",
         "nlp"
-      ]
+      ],
+      "license": "mit",
+      "license_url": "https://huggingface.co/ijazulhaq/bert-base-pashto-v1/blob/136f3362dc6c48b626ef250345ba11e30d5297c6/README.md",
+      "access_type": "open"
     },
     {
       "id": "project-hf-space-ihanif-wav2vec2-bert-pashto-asr",
@@ -1100,7 +1153,9 @@
         "huggingface",
         "asr",
         "demo"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/spaces/nasirkhansayyad/pashto-whisper-demo/blob/67e284868fed46d553db802467bf560eb771f3f4/README.md"
     },
     {
       "id": "project-hf-space-tasal9-zamai-phi3-mini-pashto-demo",
@@ -1394,7 +1449,8 @@
         "huggingface",
         "asr",
         "tts"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "dataset-hf-ihanif-pashto-speech-20k",
@@ -1472,7 +1528,10 @@
         "dataset",
         "huggingface",
         "nlp"
-      ]
+      ],
+      "license": "mit",
+      "license_url": "https://huggingface.co/datasets/tasal9/Pashto_Dataset/blob/4440de0c2340b09d5b18f6bf83fd2fc80ebfacdd/README.md",
+      "access_type": "open"
     },
     {
       "id": "model-hf-ijazulhaq-bert-base-pashto",
@@ -1498,7 +1557,10 @@
         "model",
         "huggingface",
         "nlp"
-      ]
+      ],
+      "license": "mit",
+      "license_url": "https://huggingface.co/ijazulhaq/bert-base-pashto/blob/f9c0dfd6c700b6d4ff08c9777ee53c8686bb057b/README.md",
+      "access_type": "open"
     },
     {
       "id": "model-hf-ihanif-whisper-small-pashto-dropout",
@@ -1524,7 +1586,10 @@
         "model",
         "huggingface",
         "asr"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/ihanif/whisper-small-pashto-dropout/blob/7fc490444244738a93c9eca0e77d304e7696cec9/README.md",
+      "access_type": "open"
     },
     {
       "id": "model-hf-koochikoo25-pashto-whisper-large",
@@ -1550,7 +1615,10 @@
         "model",
         "huggingface",
         "asr"
-      ]
+      ],
+      "license": "cc-by-nc-4.0",
+      "license_url": "https://huggingface.co/koochikoo25/pashto-whisper-large/blob/fc958d453a6cc58c05802a12a8b0da63690e0052/README.md",
+      "access_type": "open"
     },
     {
       "id": "project-hf-space-ihanif-wav2vec-pashto-asr",
@@ -1606,7 +1674,9 @@
         "huggingface",
         "asr",
         "demo"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/spaces/afaqalinagra/PASHTO-ASR-MODEL/blob/6da03f55b9ffbd1b9e832921817ed1d0cb9ee800/README.md"
     },
     {
       "id": "project-hf-space-ilyas02828-pashto-sign-language",
@@ -1715,7 +1785,10 @@
         "huggingface",
         "speech",
         "asr"
-      ]
+      ],
+      "license": "gpl",
+      "license_url": "https://huggingface.co/datasets/aamirhs/pashto-audio-wav2vec/blob/cda48bad5aa1e01205ae87363498c8141713deed/README.md",
+      "access_type": "open"
     },
     {
       "id": "dataset-hf-alimuhammad73-pashto-poetry",
@@ -1743,7 +1816,10 @@
         "text",
         "poetry",
         "nlp"
-      ]
+      ],
+      "license": "cc-by-4.0",
+      "license_url": "https://huggingface.co/datasets/AliMuhammad73/Pashto-Poetry/blob/4856cc3aa6f2ebda14b8c06d96d4894a0bee98a1/README.md",
+      "access_type": "open"
     },
     {
       "id": "model-hf-aamirhs-wav2vec2-large-xls-r-300m-pashto-colab",
@@ -1769,7 +1845,10 @@
         "model",
         "huggingface",
         "asr"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/aamirhs/wav2vec2-large-xls-r-300m-pashto-colab/blob/0f10697677bf57c8f145da4057338f253e785f74/README.md",
+      "access_type": "open"
     },
     {
       "id": "project-hf-space-aizazayyubi-pashto-asr",
@@ -1797,34 +1876,6 @@
         "huggingface",
         "asr",
         "demo"
-      ]
-    },
-    {
-      "id": "paper-arxiv-from-scarcity-to-scale-pashto-common-voice",
-      "title": "From Scarcity to Scale: A Release-Level Analysis of the Pashto Common Voice Dataset",
-      "url": "http://arxiv.org/abs/2602.14062v1",
-      "category": "paper",
-      "source": "arxiv",
-      "status": "verified",
-      "summary": "Research paper analyzing Pashto Common Voice releases and dataset scaling characteristics.",
-      "primary_use": "ASR data quality and release trend reference",
-      "tasks": [
-        "asr",
-        "benchmarking"
-      ],
-      "pashto_evidence": {
-        "evidence_text": "Matched by Pashto marker in paper title from arXiv query results.",
-        "evidence_url": "http://arxiv.org/abs/2602.14062v1",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "paper",
-        "arxiv",
-        "asr",
-        "common-voice"
       ]
     },
     {
@@ -2330,7 +2381,8 @@
         "dataset",
         "asr",
         "huggingface"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "model-hf-koochikoo25-whisper-medium-pashto",
@@ -2360,7 +2412,8 @@
         "model",
         "whisper",
         "huggingface"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "project-hf-space-afaaaak-urdu-pashto-translator",
@@ -2445,7 +2498,8 @@
         "pashto",
         "candidate",
         "dataset"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-dataset-arsalagrey-pashto-books",
@@ -2468,7 +2522,8 @@
         "pashto",
         "candidate",
         "dataset"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-dataset-arsalagrey-pashto-books-json",
@@ -2491,7 +2546,8 @@
         "pashto",
         "candidate",
         "dataset"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-model-jawaria-wav2vec2-large-xls-r-300m-pashto-colab-final-1",
@@ -2514,7 +2570,8 @@
         "pashto",
         "candidate",
         "model"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "candidate-zenodo-dataset-oped-open-pashto-english-dictionary-preliminary-version-30-october-2025",
@@ -4149,30 +4206,6 @@
       ]
     },
     {
-      "id": "candidate-zenodo-dataset-smajram-a-large-scale-synthetic-ocr-dataset-for-punjabi-shahmukhi-perso-arabic-s",
-      "title": "SMAjram: A Large-Scale Synthetic OCR Dataset for Punjabi Shahmukhi (Perso-Arabic) Script",
-      "url": "https://zenodo.org/records/15868719",
-      "category": "dataset",
-      "source": "zenodo",
-      "status": "verified",
-      "summary": "This dataset is designed for the development, training, and evaluation of Optical Character Recognition (OCR) systems for the Shahmukhi (Perso-Arabic) script, with emphasis on character-level recognition, dataset scalability, and comparativ",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
-        "evidence_url": "https://zenodo.org/records/15868719",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "dataset",
-        "zenodo"
-      ]
-    },
-    {
       "id": "candidate-zenodo-paper-some-remarks-on-the-origin-of-the-afgh-n-people-and-dialect-and-on-the-connexion",
       "title": "Some Remarks on the Origin of the Afghán People and Dialect and on the Connexion of the Pushto Language with the Zend and Pehlavi and the Hebrew",
       "url": "https://zenodo.org/records/16191315",
@@ -4409,102 +4442,6 @@
         "candidate",
         "dataset",
         "zenodo"
-      ]
-    },
-    {
-      "id": "candidate-dataverse-dataset-trad-arabic-french-parallel-text-newsgroup",
-      "title": "TRAD Arabic-French Parallel Text -- Newsgroup",
-      "url": "https://hdl.handle.net/11272.1/AB2/0DET8M",
-      "category": "dataset",
-      "source": "dataverse",
-      "status": "verified",
-      "summary": "Introduction TRAD Arabic-French Parallel Text – Newsgroup was developed by ELDA as part of the PEA-TRAD project. It contains French translations of a subset of approximately 10,000 Arabic words from GALE Phase 1 Arabic Newsgroup Parallel Te",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "Dataverse metadata includes Pashto markers in dataset title or description.",
-        "evidence_url": "https://hdl.handle.net/11272.1/AB2/0DET8M",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "dataset",
-        "dataverse"
-      ]
-    },
-    {
-      "id": "candidate-dataverse-dataset-trad-arabic-french-parallel-text-newswire",
-      "title": "TRAD Arabic-French Parallel Text -- Newswire",
-      "url": "https://doi.org/10.35111/Z1WG-9X78",
-      "category": "dataset",
-      "source": "dataverse",
-      "status": "verified",
-      "summary": "Abstract Introduction TRAD Arabic-French Parallel Text -- Newswire was developed by ELDA as part of the PEA-TRAD project. It contains French translations of a subset of approximately 20,000 Arabic words from NIST 2008 Open Machine Translati",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "Dataverse metadata includes Pashto markers in dataset title or description.",
-        "evidence_url": "https://doi.org/10.35111/Z1WG-9X78",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "dataset",
-        "dataverse"
-      ]
-    },
-    {
-      "id": "candidate-dataverse-dataset-trad-chinese-french-parallel-text-blog",
-      "title": "TRAD Chinese-French Parallel Text -- Blog",
-      "url": "https://hdl.handle.net/11272.1/AB2/ATYE6I",
-      "category": "dataset",
-      "source": "dataverse",
-      "status": "verified",
-      "summary": "Introduction TRAD Chinese-French Parallel Text – Blog was developed by ELDA as part of the PEA-TRAD project. It contains French translations of a subset of approximately 10,000 Chinese words from GALE Phase 1 Chinese Blog Parallel Text (LDC",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "Dataverse metadata includes Pashto markers in dataset title or description.",
-        "evidence_url": "https://hdl.handle.net/11272.1/AB2/ATYE6I",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "dataset",
-        "dataverse"
-      ]
-    },
-    {
-      "id": "candidate-dataverse-dataset-trad-chinese-french-parallel-text-broadcast-news",
-      "title": "TRAD Chinese-French Parallel Text -- Broadcast News",
-      "url": "https://doi.org/10.35111/7FW4-EV85",
-      "category": "dataset",
-      "source": "dataverse",
-      "status": "verified",
-      "summary": "Abstract Introduction TRAD Chinese-French Parallel Text -- Broadcast News was developed by ELDA as part of the PEA-TRAD project. It contains French translations of a subset of approximately 30,000 Chinese characters from GALE Phase 1 Chines",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "Dataverse metadata includes Pashto markers in dataset title or description.",
-        "evidence_url": "https://doi.org/10.35111/7FW4-EV85",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "dataset",
-        "dataverse"
       ]
     },
     {
@@ -4747,12 +4684,15 @@
       "category": "paper",
       "source": "other",
       "status": "verified",
-      "summary": "How Pashto dictionaries meet rules of modern lexicography? Lexicography is a division of linguistic working on recording and developing data of languages. Pashto is one of the languages which do not have many resources in lexicography. Most",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
-      "tasks": [],
+      "summary": "Study of Pashto dictionaries and the skills involved in compiling them.",
+      "primary_use": "Compare lexicographic methods.",
+      "tasks": [
+        "lexicography",
+        "dictionary"
+      ],
       "pashto_evidence": {
-        "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
-        "evidence_url": "https://www.semanticscholar.org/paper/8fc45aa567cb78713e2fef41d5e748e8ee1d8470",
+        "evidence_text": "The abstract explicitly discusses Pashto dictionaries.",
+        "evidence_url": "https://zenodo.org/records/24845999",
         "markers": [
           "pashto"
         ]
@@ -4854,7 +4794,9 @@
         "candidate",
         "project",
         "space"
-      ]
+      ],
+      "license": "mit",
+      "license_url": "https://huggingface.co/spaces/Haseeb-007/Pashto-sekho/blob/d0e3cac4b3cfb034ac1f7ec0396a23420794dd2e/README.md"
     },
     {
       "id": "candidate-hf-model-ijazulhaq-bert-base-pashto-c",
@@ -4865,7 +4807,9 @@
       "status": "verified",
       "summary": "Candidate model returned from Hugging Face search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
-      "tasks": [],
+      "tasks": [
+        "nlp"
+      ],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
         "evidence_url": "https://huggingface.co/ijazulhaq/bert-base-pashto-c",
@@ -4877,7 +4821,10 @@
         "pashto",
         "candidate",
         "model"
-      ]
+      ],
+      "license": "mit",
+      "license_url": "https://huggingface.co/ijazulhaq/bert-base-pashto-c/blob/01a93d2533cacf04670c7299cf82e17288e0d27f/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-s2-introduction-to-pashto-word-s-characteristics",
@@ -5002,30 +4949,6 @@
       ]
     },
     {
-      "id": "candidate-datacite-project-negation-in-pashto",
-      "title": "Negation in Pashto",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.18233956",
-      "category": "project",
-      "source": "datacite",
-      "status": "verified",
-      "summary": "In this paper, we explore negation in Pashto – an Eastern Iranian language spoken mainly in Pakistan and Afghanistan. Based on the Yousafzai dialect of Pashto,with the questionnaire provided by the editors as our main instrument, we investi",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
-        "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.18233956",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "project",
-        "datacite"
-      ]
-    },
-    {
       "id": "candidate-openalex-pashto-free-relatives-and-triply-filled-comp-evidence-for-a-headed-analysis",
       "title": "Pashto free relatives and triply-filled Comp: Evidence for a headed analysis",
       "url": "https://doi.org/10.1016/s0024-3841(96)00032-0",
@@ -5102,9 +5025,12 @@
       "category": "paper",
       "source": "datacite",
       "status": "verified",
-      "summary": "This paper evaluates the performance of Large Multimodal Models (LMMs) on Optical Character Recognition (OCR) in the low-resource Pashto language. Natural Language Processing (NLP) in Pashto faces several challenges due to the cursive natur",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
-      "tasks": [],
+      "summary": "A synthetic Pashto OCR dataset and an evaluation of vision-language models on 10,000 images.",
+      "primary_use": "Compare printed Pashto OCR systems.",
+      "tasks": [
+        "ocr",
+        "benchmarking"
+      ],
       "pashto_evidence": {
         "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
         "evidence_url": "https://arxiv.org/abs/2505.10055",
@@ -5117,29 +5043,6 @@
         "candidate",
         "paper",
         "datacite"
-      ]
-    },
-    {
-      "id": "candidate-arxiv-psocr-benchmarking-large-multimodal-models-for-optical-character-recognition-in-",
-      "title": "PsOCR: Benchmarking Large Multimodal Models for Optical Character Recognition in Low-resource Pashto Language",
-      "url": "http://arxiv.org/abs/2505.10055v2",
-      "category": "paper",
-      "source": "arxiv",
-      "status": "verified",
-      "summary": "This paper evaluates the performance of Large Multimodal Models (LMMs) on Optical Character Recognition (OCR) in the low-resource Pashto language. Natural Language Processing (NLP) in Pashto faces several challenges due to the cursive natur",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "Matched by Pashto marker in paper title from arXiv query results.",
-        "evidence_url": "http://arxiv.org/abs/2505.10055v2",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "paper"
       ]
     },
     {
@@ -5775,30 +5678,6 @@
       ]
     },
     {
-      "id": "candidate-datacite-project-hindko-language-historical-origin-linguistic-structure-sociolinguistic-role-and-",
-      "title": "Hindko Language: Historical Origin, Linguistic Structure, Sociolinguistic Role, and Preservation Challenges",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.18765319",
-      "category": "project",
-      "source": "datacite",
-      "status": "verified",
-      "summary": "Abstract Hindko is a northwestern Indo-Aryan language spoken primarily in Pakistan, especially in Khyber Pakhtunkhwa, northern Punjab, and Azad Jammu and Kashmir. It belongs to the Lahnda subgroup and shares linguistic similarities with Pun",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
-        "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.18765319",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "project",
-        "datacite"
-      ]
-    },
-    {
       "id": "candidate-s2-language-of-resistance-in-pashto-poetry-during-the-war-on-terror",
       "title": "Language of Resistance in Pashto Poetry during the War on Terror",
       "url": "https://www.semanticscholar.org/paper/23dbf301cdadbb3e1e309ed232baf5cfb2b6414b",
@@ -6190,30 +6069,6 @@
         "candidate",
         "paper",
         "zenodo"
-      ]
-    },
-    {
-      "id": "candidate-datacite-paper-linguistics-imperialism-and-the-hegemonic-influence-english-on-modern-pashto-lan",
-      "title": "Linguistics Imperialism and The Hegemonic Influence English On Modern Pashto Language",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.18809719",
-      "category": "paper",
-      "source": "datacite",
-      "status": "verified",
-      "summary": "Candidate record returned from DataCite DOI search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
-        "evidence_url": "https://zenodo.org/doi/10.5281/zenodo.18809719",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "paper",
-        "datacite"
       ]
     },
     {
@@ -6810,7 +6665,9 @@
       "status": "verified",
       "summary": "Candidate model returned from Hugging Face search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
-      "tasks": [],
+      "tasks": [
+        "llm"
+      ],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
         "evidence_url": "https://huggingface.co/junaid008/qehwa-pashto-llm",
@@ -6822,7 +6679,10 @@
         "pashto",
         "candidate",
         "model"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/junaid008/qehwa-pashto-llm/blob/2b01ac62e1bc02cd52ba5db35d0657a6c5f12a08/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-datacite-paper-voices-of-displaced-a-vader-based-sentiment-analysis-of-afghan-repatriates-long-",
@@ -6917,7 +6777,8 @@
         "pashto",
         "candidate",
         "dataset"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "candidate-datacite-paper-oasissimp-an-open-source-asian-english-sentence-simplification-dataset",
@@ -7093,7 +6954,9 @@
       "status": "verified",
       "summary": "Candidate model returned from Hugging Face search for Pashto.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "tasks": [
+        "llm"
+      ],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
         "evidence_url": "https://huggingface.co/hasnainayaz/qehwa-pashto-llm-gguf",
@@ -7104,7 +6967,10 @@
       "tags": [
         "pashto",
         "model"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/hasnainayaz/qehwa-pashto-llm-gguf/blob/bfe96cefc3a01f6f39bfed5fc3428fa31c048adb/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-zenodo-paper-identity-formation-language-and-migration-dynamics",
@@ -7217,7 +7083,10 @@
       "tags": [
         "pashto",
         "dataset"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/datasets/tasal9/ZamAI-Pashto-Dataset-Cleaned/blob/172be3ccafca84abfcdd30db18559a7676b00668/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-arxiv-benchmarking-multilingual-speech-models-on-pashto-zero-shot-asr-script-failure-a",
@@ -7272,7 +7141,9 @@
       "status": "verified",
       "summary": "Candidate model returned from Hugging Face search for Pashto.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "tasks": [
+        "tts"
+      ],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
         "evidence_url": "https://huggingface.co/TBOGamer22/PakhtoVoice-Orpheus-60H",
@@ -7283,7 +7154,10 @@
       "tags": [
         "pashto",
         "model"
-      ]
+      ],
+      "license": "fair-noncommercial-research-license",
+      "license_url": "https://huggingface.co/TBOGamer22/PakhtoVoice-Orpheus-60H/blob/5956ed31f66bc2bbd45bcd038a53644dacbab91f/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-model-mradermacher-pakhtovoice-orpheus-60h-gguf",
@@ -7305,7 +7179,10 @@
       "tags": [
         "pashto",
         "model"
-      ]
+      ],
+      "license": "fair-noncommercial-research-license",
+      "license_url": "https://huggingface.co/mradermacher/PakhtoVoice-Orpheus-60H-GGUF/blob/dd8939cc8db13c49c2bdfa3cb580fab3128e0cb1/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-dataset-junaid008-pashto-largest-corpus",
@@ -7327,7 +7204,10 @@
       "tags": [
         "pashto",
         "dataset"
-      ]
+      ],
+      "license": "mit",
+      "license_url": "https://huggingface.co/datasets/junaid008/pashto-largest-corpus/blob/f2ce32258746ce67ea9e43b9d0bc2a164f4d3948/README.md",
+      "access_type": "gated"
     },
     {
       "id": "candidate-hf-model-habibkhan1-zama-pushto-final-model",
@@ -7349,7 +7229,8 @@
       "tags": [
         "pashto",
         "model"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-model-habibkhan1-zama-pushto-model1",
@@ -7371,7 +7252,8 @@
       "tags": [
         "pashto",
         "model"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-dataset-junaid008-pashto-100k-pairs",
@@ -7393,7 +7275,10 @@
       "tags": [
         "pashto",
         "dataset"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/datasets/junaid008/Pashto-100k-Pairs/blob/1fa5ea98da2faadb64784a6087c171ef055f85b7/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-project-junaid008-qehwa-pashto-llm",
@@ -7416,7 +7301,9 @@
         "pashto",
         "project",
         "space"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/spaces/junaid008/qehwa-pashto-llm/blob/93c7df99c879f8f61b26460af14469406f0d4872/README.md"
     },
     {
       "id": "candidate-hf-dataset-nassimjp-pashto-reasoning-rescuebench",
@@ -7438,7 +7325,8 @@
       "tags": [
         "pashto",
         "dataset"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-dataset-tensor-labs-pashto-largest-corpus",
@@ -7460,7 +7348,10 @@
       "tags": [
         "pashto",
         "dataset"
-      ]
+      ],
+      "license": "mit",
+      "license_url": "https://huggingface.co/datasets/Tensor-Labs/pashto-largest-corpus/blob/f2ce32258746ce67ea9e43b9d0bc2a164f4d3948/README.md",
+      "access_type": "gated"
     },
     {
       "id": "candidate-arxiv-pashtotts-bench-automated-screening-for-low-resource-non-latin-script-text-to-sp",
@@ -7504,7 +7395,10 @@
       "tags": [
         "pashto",
         "dataset"
-      ]
+      ],
+      "license": "mit",
+      "license_url": "https://huggingface.co/datasets/Sabtain-Dev/Pashto-ASR-Dataset/blob/d26d463b855fbb3130f8277dfbb034dd5225c511/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-model-sabtain-dev-whisper-pashto-lora",
@@ -7515,7 +7409,9 @@
       "status": "verified",
       "summary": "Candidate model returned from Hugging Face search for Pashto.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "tasks": [
+        "asr"
+      ],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
         "evidence_url": "https://huggingface.co/Sabtain-Dev/Whisper-Pashto-LORA",
@@ -7526,7 +7422,10 @@
       "tags": [
         "pashto",
         "model"
-      ]
+      ],
+      "license": "mit",
+      "license_url": "https://huggingface.co/Sabtain-Dev/Whisper-Pashto-LORA/blob/f638e0d7ac5fc8d6fe579988bee6bf17ef76c18f/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-model-uzairkhn-almas-pashto-ai",
@@ -7616,7 +7515,10 @@
       "tags": [
         "pashto",
         "dataset"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/datasets/tasal9/ZamAi-Pashto-Datasets-V2/blob/0a6398601118980bdbda56c9fcc6e52a47373507/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-dataset-tasal9-zamai-pashto-voice2voice",
@@ -7638,7 +7540,10 @@
       "tags": [
         "pashto",
         "dataset"
-      ]
+      ],
+      "license": "cc-by-4.0",
+      "license_url": "https://huggingface.co/datasets/tasal9/zamai-pashto-voice2voice/blob/19e1bf48dde14bf361f4d39f0bdba5093da67743/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-project-khuramullah-pakhtonresturent",
@@ -7683,7 +7588,10 @@
       "tags": [
         "pashto",
         "dataset"
-      ]
+      ],
+      "license": "cc-by-sa-4.0",
+      "license_url": "https://huggingface.co/datasets/nassimjp/pashto-wikipedia-sft/blob/a126339341ba88d9b85679f569494069cb8dbfb3/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-zenodo-paper-tuning-traditional-language-processing-approaches-for-pashto-text-classification",
@@ -7751,7 +7659,10 @@
       "tags": [
         "pashto",
         "dataset"
-      ]
+      ],
+      "license": "mit",
+      "license_url": "https://huggingface.co/datasets/tasal9/ZamAI-Pashto-High-Qualituly-Dataset/blob/ecd0b2dcc32e16bb987509ec02d00e64f37cece0/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-model-buzzasr-pashto",
@@ -7762,7 +7673,9 @@
       "status": "verified",
       "summary": "Candidate model returned from Hugging Face search for Pashto.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "tasks": [
+        "asr"
+      ],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
         "evidence_url": "https://huggingface.co/BuzzASR/pashto",
@@ -7773,7 +7686,10 @@
       "tags": [
         "pashto",
         "model"
-      ]
+      ],
+      "license": "mit",
+      "license_url": "https://huggingface.co/BuzzASR/pashto/blob/0f96a4421b88eb0ce9dca74c7d6c434665169982/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-model-tinyopsec-minicpm5-2b-sft-pashto-gguf",
@@ -7784,7 +7700,9 @@
       "status": "verified",
       "summary": "Candidate model returned from Hugging Face search for Pashto.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "tasks": [
+        "llm"
+      ],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
         "evidence_url": "https://huggingface.co/tinyopsec/MiniCPM5-2B-SFT-Pashto-GGUF",
@@ -7795,7 +7713,10 @@
       "tags": [
         "pashto",
         "model"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/tinyopsec/MiniCPM5-2B-SFT-Pashto-GGUF/blob/bc57fc67b1c0e1de3ea4f4f040bbe2b82acfd69a/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-model-nassimjp-minicpm5-1b-pashto",
@@ -7806,7 +7727,9 @@
       "status": "verified",
       "summary": "Candidate model returned from Hugging Face search for Pashto.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "tasks": [
+        "llm"
+      ],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
         "evidence_url": "https://huggingface.co/nassimjp/MiniCPM5-1B-Pashto",
@@ -7817,7 +7740,10 @@
       "tags": [
         "pashto",
         "model"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/nassimjp/MiniCPM5-1B-Pashto/blob/88c7da05ac5231f32fd942aa63f69bee5a99399e/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-model-mradermacher-lfm2-5-2-6b-pashto-zi-b-gguf",
@@ -7839,7 +7765,10 @@
       "tags": [
         "pashto",
         "model"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/mradermacher/LFM2.5-2.6B-Pashto-Zi-b-GGUF/blob/b2695efd75efb6a95f499c74cf7183746e997a15/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-model-nassimjp-lfm2-5-2-6b-pashto-zi",
@@ -7850,7 +7779,9 @@
       "status": "verified",
       "summary": "Candidate model returned from Hugging Face search for Pashto.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "tasks": [
+        "llm"
+      ],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
         "evidence_url": "https://huggingface.co/nassimjp/LFM2.5-2.6B-Pashto-Zi",
@@ -7861,7 +7792,10 @@
       "tags": [
         "pashto",
         "model"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/nassimjp/LFM2.5-2.6B-Pashto-Zi/blob/b21bf5e1f23406e286042a2dcbf221163338d8d8/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-model-abdulmoizshah01-whisper-pashto",
@@ -7872,7 +7806,9 @@
       "status": "verified",
       "summary": "Candidate model returned from Hugging Face search for Pashto.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "tasks": [
+        "asr"
+      ],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
         "evidence_url": "https://huggingface.co/AbdulMoizShah01/Whisper-Pashto",
@@ -7883,7 +7819,8 @@
       "tags": [
         "pashto",
         "model"
-      ]
+      ],
+      "access_type": "open"
     },
     {
       "id": "candidate-zenodo-paper-indigenizing-macbeth-qalandar-momand-s-pukhto-translation-as-postcolonial-adapta",
@@ -7917,7 +7854,9 @@
       "status": "verified",
       "summary": "Candidate model returned from Hugging Face search for Pashto.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "tasks": [
+        "llm"
+      ],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
         "evidence_url": "https://huggingface.co/nassimjp/Da-The-Pashto-Empowerment-GGUF",
@@ -7928,7 +7867,10 @@
       "tags": [
         "pashto",
         "model"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/nassimjp/Da-The-Pashto-Empowerment-GGUF/blob/fc09febe61a41a0f92cf1f543aea2908b88b714a/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-model-nassimjp-minicpm5-pashto-native-gguf",
@@ -7939,7 +7881,9 @@
       "status": "verified",
       "summary": "Candidate model returned from Hugging Face search for Pashto.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "tasks": [
+        "llm"
+      ],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
         "evidence_url": "https://huggingface.co/nassimjp/MiniCPM5-Pashto-Native-GGUF",
@@ -7950,7 +7894,10 @@
       "tags": [
         "pashto",
         "model"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/nassimjp/MiniCPM5-Pashto-Native-GGUF/blob/0935e5b0876be9d4c1e744a6b21557b9c1a6e0ce/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-dataset-nassimjp-persian-pashto-cache",
@@ -7972,7 +7919,10 @@
       "tags": [
         "pashto",
         "dataset"
-      ]
+      ],
+      "license": "mit",
+      "license_url": "https://huggingface.co/datasets/nassimjp/Persian-Pashto-Cache/blob/55ac36097cf809233aba4cd61199eb23c6aa4c99/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-model-mradermacher-minicpm-v-4-7-1b-pashto-base-gguf",
@@ -7994,7 +7944,10 @@
       "tags": [
         "pashto",
         "model"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/mradermacher/MiniCPM-V-4.7-1B-Pashto-Base-GGUF/blob/2706e2f9473f6ab681c13f5f4526d9dce3ad983f/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-zenodo-paper-pashto-poetry-in-the-twenty-first-century-voices-of-identity-resistance-and-revi",
@@ -8039,7 +7992,10 @@
       "tags": [
         "pashto",
         "model"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/shafiq112145/pashto-frontier-blindspots/blob/2b375392fa00bf2919f3c9ea191f35054c0d11f0/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-zenodo-paper-who-deforms-the-poem-human-machine-and-social-media-mediation-of-ghani-khan-s-pa",
@@ -8084,7 +8040,8 @@
       "tags": [
         "pashto",
         "dataset"
-      ]
+      ],
+      "access_type": "gated"
     },
     {
       "id": "candidate-hf-dataset-nassimjp-pashto-psychology-questions",
@@ -8106,7 +8063,10 @@
       "tags": [
         "pashto",
         "dataset"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/datasets/nassimjp/pashto-psychology-questions/blob/dca920d907cec1a113f5f38ce0c4056f28b5609f/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-hf-dataset-nassimjp-pashto-psychology-reasoning-responses",
@@ -8128,7 +8088,10 @@
       "tags": [
         "pashto",
         "dataset"
-      ]
+      ],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/datasets/nassimjp/Pashto-Psychology-Reasoning-Responses/blob/fe97159c60adea420390bf04e003f0ee1922f712/README.md",
+      "access_type": "open"
     },
     {
       "id": "candidate-zenodo-paper-linguistic-challenges-faced-by-secondary-school-students-in-learning-english",
@@ -8152,6 +8115,201 @@
         "paper",
         "zenodo"
       ]
+    },
+    {
+      "id": "candidate-hf-dataset-devvmuhammad-pashto-printed-ocr-lines",
+      "title": "devvMuhammad/pashto-printed-ocr-lines",
+      "url": "https://huggingface.co/datasets/devvMuhammad/pashto-printed-ocr-lines",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "summary": "Printed Pashto line images for optical character recognition.",
+      "primary_use": "Investigate line-level transcription.",
+      "tasks": [
+        "ocr"
+      ],
+      "pashto_evidence": {
+        "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
+        "evidence_url": "https://huggingface.co/datasets/devvMuhammad/pashto-printed-ocr-lines",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "dataset"
+      ]
+    },
+    {
+      "id": "candidate-hf-dataset-noor-khan-noor-pashto-corpus-v1-0",
+      "title": "Noor-Khan/noor-pashto-corpus-v1.0",
+      "url": "https://huggingface.co/datasets/Noor-Khan/noor-pashto-corpus-v1.0",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "summary": "Noor Khan’s Pashto text corpus, version 1.0.",
+      "primary_use": "Explore Pashto text data.",
+      "tasks": [
+        "nlp"
+      ],
+      "pashto_evidence": {
+        "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
+        "evidence_url": "https://huggingface.co/datasets/Noor-Khan/noor-pashto-corpus-v1.0",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "license": "cc-by-sa-4.0",
+      "license_url": "https://huggingface.co/datasets/Noor-Khan/noor-pashto-corpus-v1.0"
+    },
+    {
+      "id": "candidate-zenodo-dataset-the-language-and-style-of-qiyomiddin-khodim-s-essays",
+      "title": "The Language and Style of Qiyomiddin Khodim's Essays",
+      "url": "https://zenodo.org/records/24220075",
+      "category": "paper",
+      "source": "zenodo",
+      "status": "verified",
+      "summary": "An analysis of style in Qiyomiddin Khodim’s Pashto essays.",
+      "primary_use": "Study Pashto literary prose.",
+      "tasks": [
+        "literature"
+      ],
+      "pashto_evidence": {
+        "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
+        "evidence_url": "https://zenodo.org/records/24220075",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "dataset",
+        "zenodo"
+      ],
+      "license": "cc-by-4.0",
+      "license_url": "https://zenodo.org/records/24220075"
+    },
+    {
+      "id": "candidate-zenodo-code-vidya-open-free-offline-learning-app-with-verified-lessons-in-16-languages",
+      "title": "Vidya Open: free, offline learning app with verified lessons in 16 languages",
+      "url": "https://zenodo.org/records/25362564",
+      "category": "code",
+      "source": "zenodo",
+      "status": "verified",
+      "summary": "Offline lessons in multiple languages including Pashto.",
+      "primary_use": "Explore multilingual educational materials.",
+      "tasks": [
+        "education"
+      ],
+      "pashto_evidence": {
+        "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
+        "evidence_url": "https://zenodo.org/records/25362564",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "code",
+        "zenodo"
+      ]
+    },
+    {
+      "id": "candidate-arxiv-where-pashto-asr-errors-come-from-read-versus-unscripted-speech-variety-orthogra",
+      "title": "Where Pashto ASR errors come from: read versus unscripted speech, variety, orthography and script",
+      "url": "http://arxiv.org/abs/2612.20675v1",
+      "category": "paper",
+      "source": "arxiv",
+      "status": "verified",
+      "summary": "Compares recognition errors on read and unscripted Pashto speech across varieties.",
+      "primary_use": "Compare FLEURS results with spontaneous speech.",
+      "tasks": [
+        "asr",
+        "benchmarking"
+      ],
+      "pashto_evidence": {
+        "evidence_text": "Matched by Pashto marker in paper title from arXiv query results.",
+        "evidence_url": "http://arxiv.org/abs/2612.20675v1",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "paper"
+      ]
+    },
+    {
+      "id": "pushto-dictionary-1000-words",
+      "title": "Pushto Dictionary — 1,000-word Pashto lexicon sample",
+      "url": "https://huggingface.co/datasets/Aziz0346/pushto-dictionary-1000-words",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "summary": "A 1,000-word sample with romanization, English and Urdu glosses and parts of speech. Attribution required.",
+      "primary_use": "Study vocabulary or test dictionary tools.",
+      "license": "cc-by-4.0",
+      "tasks": [
+        "dictionary",
+        "lexicography",
+        "nlp"
+      ],
+      "pashto_evidence": {
+        "evidence_text": "Dataset card explicitly describes a Pashto lexicon sample with Pashto headwords, romanization, and English/Urdu glosses.",
+        "evidence_url": "https://huggingface.co/datasets/Aziz0346/pushto-dictionary-1000-words",
+        "markers": [
+          "Pashto",
+          "پښتو"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "lexicon",
+        "dictionary",
+        "dataset",
+        "urdu",
+        "english"
+      ],
+      "license_url": "https://zenodo.org/records/25469680",
+      "access_type": "open"
+    },
+    {
+      "id": "pushto-dictionary",
+      "title": "Pushto Dictionary",
+      "url": "https://pushtodictionary.com/",
+      "category": "project",
+      "source": "other",
+      "status": "verified",
+      "summary": "Pashto headwords with English and Urdu glosses, inflections and pronunciation. Free to search. Bulk use requires permission.",
+      "primary_use": "Look up words and compare pronunciations.",
+      "license": "proprietary",
+      "tasks": [
+        "dictionary",
+        "lexicography"
+      ],
+      "pashto_evidence": {
+        "evidence_text": "Site is a Pashto dictionary with Pashto headwords, dual-dialect IPA fields, inflections, and a proverb corpus.",
+        "evidence_url": "https://pushtodictionary.com/",
+        "markers": [
+          "Pashto",
+          "Pushto",
+          "پښتو"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "dictionary",
+        "lexicon",
+        "ipa",
+        "proverbs"
+      ],
+      "license_url": "https://pushtodictionary.com/",
+      "access_type": "restricted",
+      "dialect": "Kandahari / Peshawari"
     }
   ]
 }

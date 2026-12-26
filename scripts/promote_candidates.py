@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 from datetime import date
 from pathlib import Path
 from typing import Any
@@ -31,6 +32,12 @@ except ModuleNotFoundError:
 
 AUTO_PROMOTED_PRIMARY_USE = "Cataloged Pashto resource discovered through the automated intake pipeline."
 def _canonical_url(value: str) -> str:
+    paper = re.fullmatch(
+        r"https?://(?:www\.)?arxiv\.org/(?:abs|pdf)/(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?/?(?:[?#].*)?",
+        value, re.I,
+    )
+    if paper:
+        return "https://arxiv.org/abs/" + paper[1]
     return value.rstrip("/")
 
 
@@ -42,6 +49,7 @@ def _normalized_tasks(value: Any) -> list[str]:
 
 def _prepare_candidate(candidate: dict[str, Any]) -> dict[str, Any]:
     promoted = dict(candidate)
+    promoted.pop("review", None)
     promoted["status"] = "verified"
     promoted["tasks"] = _normalized_tasks(promoted.get("tasks"))
     if isinstance(promoted.get("tags"), list):
@@ -68,6 +76,7 @@ def promote_candidates(
     pending_payload: dict[str, Any],
     *,
     max_promotions: int | None = None,
+    excluded_urls: tuple[str, ...] = (),
     allow_review_confidence: bool = False,
     verify_urls: bool = False,
     url_timeout: float = 10.0,
@@ -91,6 +100,7 @@ def promote_candidates(
         if isinstance(resource, dict) and isinstance(resource.get("url"), str)
     }
 
+    seen_urls.update(_canonical_url(url) for url in excluded_urls)
     promoted: list[dict[str, Any]] = []
     stats = {
         "total": len(candidates),
@@ -177,10 +187,13 @@ def main() -> int:
         print(f"Invalid JSON input: {exc}")
         return 1
 
+    exclusions = catalog_path.with_name("exclusions.json")
+    blocked = json.loads(exclusions.read_text(encoding="utf-8")) if exclusions.exists() else []
     promoted, stats = promote_candidates(
         catalog,
         pending_payload,
         max_promotions=args.max_promotions,
+        excluded_urls=tuple(entry["url"] for entry in blocked),
         allow_review_confidence=args.allow_review_confidence,
         verify_urls=not args.skip_url_check,
         url_timeout=args.url_timeout,

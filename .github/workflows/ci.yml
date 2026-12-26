@@ -46,5 +46,8 @@ jobs:
       - name: Validate normalization seed
         run: python scripts/validate_normalization.py data/processed/normalization_seed_v0.1.tsv
 
+      - name: Check catalog interface
+        run: node --check docs/hub.js && node --test tests/test_search.cjs
+
       - name: Run tests
         run: python -m pytest -q

@@ -16,47 +16,71 @@ tags:
 - speech-recognition
 ---
 
-# Pashto Language Resources Hub
+# Pashto Language Resources
 
-`pashto-language-resources` is an open catalog for Pashto language technology.
-It helps people find and maintain Pashto datasets, models, papers, benchmarks,
-code, and tools for ASR, TTS, NLP, and machine translation.
+![Pashto Language Resources — د پښتو ژبې سرچینې](docs/pashto.svg)
 
-This repository is not a single model or app. It is a verified resource index,
-search site, and maintenance workflow for keeping Pashto AI resources easier to
-discover and review.
+[**Explore the hub**](https://musawer1214.github.io/pashto-language-resources/) · [**Search resources**](https://musawer1214.github.io/pashto-language-resources/search/) · [**Find papers**](https://musawer1214.github.io/pashto-language-resources/papers/) · [**Suggest a resource**](https://github.com/Musawer1214/pashto-language-resources/issues/new?template=resource_addition.md)
 
-## Start Here
+An open catalog of Pashto datasets, models, papers and benchmarks. Find a source, check the evidence for Pashto support and follow the original publisher’s terms.
 
-- Search technical resources: [Pashto Resource Search](https://musawer1214.github.io/pashto-language-resources/search/)
-- Search papers and documentation: [Pashto Papers Search](https://musawer1214.github.io/pashto-language-resources/papers/)
-- Browse the project site: [Pashto Language Resources Hub](https://musawer1214.github.io/pashto-language-resources/)
-- Read contributor docs: [docs/README.md](docs/README.md)
+<div dir="rtl" lang="ps">
 
-## What You Can Find
+د پښتو ژبې لپاره د معلوماتو ټولګې، ماډلونه او څېړنیزې مقالې ومومئ.
 
-- Datasets for speech, text, OCR, translation, and NLP work.
-- Models and demos hosted on public platforms.
-- Benchmarks and evaluation references.
-- Papers and documentation related to Pashto language technology.
-- Code projects and tools that are relevant to Pashto processing.
+[د سرچینو لټون](https://musawer1214.github.io/pashto-language-resources/search/) · [څېړنیزې مقالې](https://musawer1214.github.io/pashto-language-resources/papers/) · [ژباړه](https://musawer1214.github.io/pashto-language-resources/search/?q=ژباړه)
 
-For the generated catalog by category, see [resources/README.md](resources/README.md).
-For catalog rules and review guidance, see [docs/resource_catalog.md](docs/resource_catalog.md).
+</div>
 
-## Common Use Cases
+## Start with a question
 
-Use the search pages if you want to quickly find an existing Pashto resource.
-Use the `resources/` catalog if you want machine-readable data or category
-README files. Use the scripts only if you are maintaining the catalog or opening
-a contribution.
+| I want to… | Explore | Go deeper |
+| --- | --- | --- |
+| 🎙️ Transcribe speech | [Speech recognition](https://musawer1214.github.io/pashto-language-resources/search/?task=asr) | [ASR guide](docs/pashto_asr.md) |
+| 🔊 Generate speech | [Text to speech](https://musawer1214.github.io/pashto-language-resources/search/?task=tts) | [TTS guide](docs/pashto_tts.md) |
+| 📖 Read scanned text | [OCR research](https://musawer1214.github.io/pashto-language-resources/papers/?task=ocr) | [Datasets](docs/pashto_datasets.md) |
+| 🌐 Translate text | [Translation](https://musawer1214.github.io/pashto-language-resources/search/?q=translation) | [Research papers](https://musawer1214.github.io/pashto-language-resources/papers/?q=translation) |
+| 📊 Compare systems | [Benchmarks](benchmarks/README.md) | [Score ASR predictions](asr/scoring.md) |
 
-Popular entry points:
+## How to read a result
 
-- [Pashto datasets](docs/pashto_datasets.md)
-- [Pashto ASR resources](docs/pashto_asr.md)
-- [Pashto TTS resources](docs/pashto_tts.md)
-- [Resource automation guide](docs/resource_automation.md)
+**Discovery → validation → publication → documented review**
+
+An automated check can publish a record. The legacy \`verified\` status means it passed catalog checks. A documented human review includes a reviewer, date and evidence. Suggested tasks come from titles. Check the original source for licensing and dataset coverage.
+
+[Browse by category](resources/README.md) · [Catalog rules](docs/resource_catalog.md) · [Review queue](https://musawer1214.github.io/pashto-language-resources/search/?license=Unknown)
+
+## Compare published models
+
+[Explore the interactive results](https://musawer1214.github.io/pashto-language-resources/#compare) · [Download scores](docs/comparisons.json)
+
+The speech table covers read Pashto on FLEURS and follows [Rahman, Table 4](https://arxiv.org/pdf/2612.20675v1#page=11). The OCR table covers 10,000 synthetic images from [PsOCR, Table 4](https://arxiv.org/html/2505.10055v2). Both display WER and CER as percentages. The authors ran these experiments. Training data, test sets and normalization vary, so compare systems only within each table.
+
+## Use the data
+
+After installing from this repository, use the Python client or browse the [static API manifest](docs/api/v1.json). Resolve the paths against its `base` field. The client returns a list of dictionaries. Omit `docs` to read the hosted indexes.
+
+```python
+from pashto_resources import search
+
+for record in search(docs="docs", category="dataset", task="asr"):
+    print(record["title"], record["url"])
+```
+
+
+[Full catalog](resources/catalog/resources.json) · [Technical JSON](https://musawer1214.github.io/pashto-language-resources/search/resources.json) · [Papers JSON](https://musawer1214.github.io/pashto-language-resources/papers/resources.json)
+
+From a local checkout, list speech recognition resources with assigned tasks using Python.
+
+\`\`\`python
+import json
+from pathlib import Path
+
+catalog = json.loads(Path("resources/catalog/resources.json").read_text(encoding="utf-8"))
+for item in catalog["resources"]:
+    if "asr" in item.get("tasks", []):
+        print(item["title"], item.get("license", "unknown"), item["url"])
+\`\`\`
 
 ## Repository Map
 
@@ -68,7 +92,9 @@ Popular entry points:
 - `benchmarks/`: result schemas and evaluation templates.
 - `scripts/`: validation, sync, promotion, and generation tools.
 
-## Local Setup
+<details>
+<summary><strong>Local setup and validation commands</strong></summary>
+
 
 Install the project from the repository root:
 
@@ -98,6 +124,8 @@ python scripts/check_links.py
 python -m pytest -q
 ```
 
+</details>
+
 ## How Updates Work
 
 The catalog has both manual review and automation:
@@ -110,6 +138,10 @@ The catalog has both manual review and automation:
 More detail is in [docs/resource_cycle_runbook.md](docs/resource_cycle_runbook.md).
 
 ## Contributing
+
+Thanks to [Aziz0346](https://github.com/Musawer1214/pashto-language-resources/pull/71) for contributing the [1,000-word sample](https://zenodo.org/records/25469680) and [Pushto Dictionary](https://pushtodictionary.com/). CC BY 4.0 applies to the sample only. The full lexicon is proprietary.
+
+Start with one record. Check a missing license, add a Pashto search term or link a paper to its dataset. Include the original source in your issue or pull request. You can suggest a resource from your browser without installing Python.
 
 - Contribution guide: [CONTRIBUTING.md](CONTRIBUTING.md)
 - Community communication: [community/COMMUNICATION.md](community/COMMUNICATION.md)
@@ -126,4 +158,4 @@ More detail is in [docs/resource_cycle_runbook.md](docs/resource_cycle_runbook.m
 
 ## License
 
-This project is released under the Apache 2.0 license. See [LICENSE](LICENSE).
+This project is released under the Apache 2.0 license. See [LICENSE](LICENSE). External resources retain their own terms.
