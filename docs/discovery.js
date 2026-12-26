@@ -6,6 +6,10 @@ function searchText(value) {
 
 function catalogMatch(text, query) {
   const aliases = new Map([
+    ["لغت", ["dictionary", "lexicon"]], ["ترجمہ", ["translation", "mt"]],
+    ["مشینی ترجمہ", ["machine translation", "mt"]], ["آواز کی شناخت", ["speech recognition", "asr"]],
+    ["متن سے آواز", ["speech synthesis", "tts"]], ["متن کی شناخت", ["ocr"]],
+    ["ڈیٹا سیٹ", ["dataset"]], ["ماڈل", ["model"]], ["مقالہ", ["paper"]],
     ["ژباړه", ["translation", "mt"]], ["قاموس", ["dictionary", "lexicon"]],
     ["د غږ پېژندنه", ["speech recognition", "asr"]],
     ["د وینا پېژندنه", ["speech recognition", "asr"]],

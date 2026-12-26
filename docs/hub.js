@@ -12,9 +12,11 @@ function write(key, value) { try { localStorage.setItem(key,value); } catch { /*
 const storage = papers ? "pashto-paper-search-saved" : "pashto-resource-search-saved";
 let saved = new Set();
 try { saved = new Set(JSON.parse(read(storage) || "[]")); } catch { /* malformed legacy storage */ }
-let ps = (params.get("lang") || read("hub-lang")) === "ps";
-const t = (en, pa) => ps ? pa : en;
-if (params.has("lang")) write("hub-lang",t("en","ps"));
+const languages = {en:"English", ps:"پښتو", ur:"اردو"};
+const requested = params.get("lang") || read("hub-lang");
+let lang = Object.hasOwn(languages, requested) ? requested : "en";
+const t = (en, pa) => lang === "ps" ? pa : lang === "ur" ? urdu[en] ?? en : en;
+if (params.has("lang")) write("hub-lang",lang);
 const labels = {
   linguistics:["Linguistics","ژبپوهنه"],speech:["Speech","وینا"],typography:["Typography","لیکبڼې"],
   recognition:["Handwriting","لاسلیکلي متنونه"],
@@ -37,8 +39,8 @@ const link = (url, title) => `<a href="${esc(url)}">${esc(title)} ↗</a>`;
 const change = (key,value) => value ? params.set(key,value) : params.delete(key);
 function sync() { history.replaceState(null,"",location.pathname+(params.size ? "?"+params : "")+location.hash); }
 function header() {
-  document.documentElement.lang=t("en","ps");
-  document.documentElement.dir=t("ltr","rtl");
+  document.documentElement.lang=lang;
+  document.documentElement.dir=lang === "en" ? "ltr" : "rtl";
   document.title=t("Pashto Resources","د پښتو سرچینې")+" · "+(home?t("Home","کورپاڼه"):papers?t("Papers","مقالې"):t("Search","لټون"));
   return `<a class="skip" href="#main">${t("Skip to content","منځپانګې ته لاړ شئ")}</a>
   <header><a class="logo" href="${base}"><b>پ</b>${t("Pashto Resources","د پښتو سرچینې")}</a>
@@ -46,7 +48,9 @@ function header() {
   <a href="${base}papers/" class="${papers?"active":""}">${t("Papers","مقالې")}</a>
   <a href="${base}#compare">${t("Benchmarks","ارزونې")}</a>
   <a href="${base}#join">${t("Contribute","ګډون")}</a></nav>
-  <button id="language" lang="${t("ps","en")}">${t("پښتو","English")} ⇄</button></header>`;
+  <select id="language" aria-label="Language · ژبه · زبان">
+    ${Object.entries(languages).map(([code,name])=>`<option lang="${code}" value="${code}" ${code===lang?"selected":""}>${name}</option>`).join("")}
+  </select></header>`;
 }
 function searchBox() {
   return `<form id="find" action="${base}search/" role="search">
@@ -118,8 +122,8 @@ function catalog() {
 }
 let limit=24;
 function summary(r) {
-  if (ps || r.quality_flags.includes("generic_summary") || /^Candidate /i.test(r.summary))
-    return t("See the publisher’s description.", label(r.category)+" · "+label(r.access_type || "Unknown")+" لاسرسی");
+  if (lang !== "en" || r.quality_flags.includes("generic_summary") || /^Candidate /i.test(r.summary))
+    return t("See the publisher’s description.", label(r.category)+" · "+label(r.access_type || "Unknown")+(lang==="ur"?" رسائی":" لاسرسی"));
   return esc(r.summary);
 }
 function results() {
@@ -155,7 +159,7 @@ function detail(id) {
   if (!r) d.innerHTML+=`<h2 id="detail-title">${t("Record unavailable","توکی نشته")}</h2>`;
   else {
     const fields=[
-      [t("ID","پېژند"),r.id],[t("Original description","اصلي تشریح"),ps?r.summary:null],[t("Category","ډول"),label(r.category)],
+      [t("ID","پېژند"),r.id],[t("Original description","اصلي تشریح"),lang!=="en"?r.summary:null],[t("Category","ډول"),label(r.category)],
       [t("Assigned tasks","ټاکلې دندې"),r.tasks.map(label).join(", ")],
       [t("Suggested","وړاندیز"),r.suggested_tasks?.map(label).join(", ")],
       [t("License","جواز"),label(r.license || "Unknown")],
@@ -186,10 +190,10 @@ function refresh() {
 function bind() {
   $("find").onsubmit=e=>{ e.preventDefault(); refresh(); };
   $("q").oninput=refresh;
-  document.querySelectorAll("select").forEach(el=>el.onchange=refresh);
+  document.querySelectorAll(".filters select").forEach(el=>el.onchange=refresh);
   $("copy").onclick=copy;
   $("view").onclick=()=>{ change("view",params.get("view")==="list"?"":"list"); sync(); results(); };
-  $("clear").onclick=()=>{ document.querySelectorAll("input,select").forEach(el=>el.value="");refresh(); };
+  $("clear").onclick=()=>{ document.querySelectorAll("#q,.filters select").forEach(el=>el.value="");refresh(); };
   $("more").onclick=()=>{const n=limit;limit+=24;results();$("results").children[n]?.querySelector("button").focus();};
   $("results").onclick=e=>{
     const {save,id}=e.target.dataset;
@@ -207,12 +211,30 @@ function bind() {
 function render() {
   $("app").innerHTML=header()+`<main id="main">${home?landing():catalog()}</main>
     <footer>${link(repo,"GitHub")} · ${link(repo+"/blob/main/CONTRIBUTING.md",t("Contribution guide","د ګډون لارښود"))} · ${link(repo+"/blob/main/CITATION.cff",t("Cite","حواله"))}</footer>`;
+  if(lang!=="en"){
+    document.querySelectorAll('a[href]').forEach(anchor=>{
+      const url=new URL(anchor.href);
+      if(url.origin===location.origin && url.pathname.endsWith("/")){
+        url.searchParams.set("lang",lang);
+        anchor.href=url.href;
+      }
+    });
+  }
   if(home) {
     const hidden=document.createElement("input");
-    hidden.type="hidden"; hidden.name="lang"; hidden.value=t("en","ps");
+    hidden.type="hidden"; hidden.name="lang"; hidden.value=lang;
     $("find").append(hidden);
   }
-  $("language").onclick=()=>{ ps=!ps;write("hub-lang",t("en","ps"));change("lang",t("en","ps"));sync();render();$("language").focus(); };
+  $("language").onchange=()=>{
+    const study=$("study")?.value, metric=$("metric")?.value;
+    lang=$("language").value;
+    write("hub-lang",lang);
+    change("lang",lang);
+    sync();
+    render();
+    if(home){$("study").value=study; $("metric").value=metric; scores();}
+    $("language").focus();
+  };
   if(home){
     $("study").onchange=$("metric").onchange=scores;
     scores();
@@ -251,5 +273,5 @@ async function start() {
 }
 start().catch(error=>{
   console.error(error);
-  $("app").innerHTML='<p>Catalog unavailable · لړلیک نشته</p><button onclick="location.reload()">Retry · بیا هڅه وکړئ</button> '+link(repo,"GitHub");
+  $("app").innerHTML='<p>Catalog unavailable · لړلیک نشته · فہرست دستیاب نہیں</p><button onclick="location.reload()">Retry · بیا هڅه وکړئ · دوبارہ کوشش کریں</button> '+link(repo,"GitHub");
 });

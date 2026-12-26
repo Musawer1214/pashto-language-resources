@@ -15,6 +15,15 @@ test("Pashto names refer to the whole catalog", () => {
   }
 });
 
+test("Urdu queries and interface translations", () => {
+  assert.ok(catalogMatch("asr", "آواز کی شناخت"));
+  assert.ok(catalogMatch("dictionary", "پشتو لغت"));
+  assert.ok(catalogMatch("dataset", "ڈیٹا سیٹ"));
+  const urdu = vm.runInNewContext(fs.readFileSync("docs/urdu.js", "utf8") + "\n urdu");
+  const script = fs.readFileSync("docs/hub.js", "utf8");
+  for (const [,key] of script.matchAll(/(?:\bt\(|:\[)"([^"]+)"/g)) assert.ok(urdu[key], key);
+});
+
 test("technical aliases preserve distinct letters and match whole abbreviations", () => {
   assert.ok(catalogMatch("asr", "د غږ پېژندنه"));
   assert.ok(catalogMatch("machine translation", "ژباړه"));

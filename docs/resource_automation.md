@@ -2,6 +2,16 @@
 
 This project uses automation to keep Pashto, Pukhto, and Pushto AI resources current without lowering quality.
 
+## Daily publishing
+
+At 04:00 UTC (09:00 Pakistan time) GitHub Actions checks for new resources. The start may be delayed. The daily job can merge up to five additions from its own run on main. It cannot approve community PRs or delete existing records. No qualifying records means no PR.
+
+- arXiv papers must mention Pashto and a recognized topic in the title. The published title is checked again.
+- Hugging Face models and datasets need a Pashto repository name, a public ungated card tagged ps, a recognized license, a task signal and a data or weight file.
+- The job checks normalized titles, IDs, URLs and exclusions. It runs tests and validates the generated indexes before merging the exact commit. A changed main branch or blocked merge stops publication.
+- Download the daily-review artifact from the workflow run within 14 days to inspect other candidates. The repository pending feed belongs to the separate manual review path.
+- For a manual review PR leave the daily checkbox off. Select it on main to run the scheduled policy immediately. Disable Resource Sync in Actions to pause scheduling. Revert the merge PR to undo an update and add rejected URLs to the exclusion file.
+
 ## 🎯 What This Automation Does
 
 - Finds new Pashto-relevant resources from trusted public endpoints.
@@ -31,7 +41,7 @@ This project uses automation to keep Pashto, Pukhto, and Pushto AI resources cur
 - Audit non-destructive quality signals: `python scripts/audit_resource_pipeline.py`
 - Full cycle wrapper: `python scripts/run_resource_cycle.py --limit 25`
 
-## ⚙️ GitHub Actions (Automatic Use)
+## Manual review mode
 
 - CI workflow: `.github/workflows/ci.yml`
   - validates catalog
@@ -39,7 +49,7 @@ This project uses automation to keep Pashto, Pukhto, and Pushto AI resources cur
   - checks generated files
   - checks markdown links
   - runs tests
-- Daily resource workflow: `.github/workflows/resource_sync.yml`
+- Manually dispatched resource workflow with the daily option off
   - audits existing entries
   - discovers candidates
   - auto-promotes valid entries
