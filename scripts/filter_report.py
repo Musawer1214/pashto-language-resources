@@ -85,5 +85,6 @@ def report(feed, decisions, resources):
                 reasons=dict(Counter(d["reason"] for d in decisions)),
                 sources=dict(Counter(d["source"] for d in decisions)),
                 prior_removals=len(feed.get("skipped_prior_removals", [])),
+                fallbacks=[note for note in feed.get("warnings", []) if " → " in note],
                 errors=[e.split(":")[0] for e in feed.get("errors", [])],
                 catalog=historical(resources), records=decisions)

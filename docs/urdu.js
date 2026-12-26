@@ -1,4 +1,5 @@
 const urdu = {
+  "How records are checked": "اندراجات کی جانچ کیسے ہوتی ہے؟",
   "Catalog health": "فہرست کی حالت",
   "Linguistics": "لسانیات",
   "Speech": "گفتار",
