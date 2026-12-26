@@ -795,6 +795,52 @@ def fetch_zenodo_records(limit: int) -> list[dict[str, Any]]:
     return out
 
 
+def dataverse_index(limit):
+    """Public DOI index for Harvard Dataverse. It may lag the live repository."""
+    query = urllib.parse.urlencode({"query": "(pashto OR pukhto OR pushto OR pakhto OR پښتو OR پشتو)",
+                                    "prefix": "10.7910", "page[size]": min(limit, 100)})
+    payload = _fetch_json("https://api.datacite.org/dois?" + query, source_name="datacite-harvard")
+    rows = []
+    for record in payload["data"]:
+        attr = record["attributes"]
+        doi = record["id"]
+        if not re.fullmatch(r"10\.7910/DVN/[A-Z0-9]+", doi, re.I):
+            continue
+        if attr.get("types", {}).get("resourceTypeGeneral") != "Dataset":
+            continue
+        title = attr["titles"][0]["title"].strip()
+        description = _strip_html(" ".join(d["description"] for d in attr.get("descriptions", [])))
+        if not _is_pashto_centric(title, description):
+            continue
+        url = "https://doi.org/" + doi
+        rows.append(_candidate(rid="candidate-dataverse-dataset-" + _slug(title), title=title,
+                    url=url, category="dataset", source="dataverse",
+                    summary=description[:240] or "Harvard Dataverse dataset indexed by DataCite.",
+                    evidence_text="Pashto match in the DataCite record for Harvard Dataverse.",
+                    evidence_url=url, markers=["pashto"], tags=["pashto","candidate","dataset","dataverse"]))
+    return rows
+
+
+def discover(source, step, limit, warnings):
+    try:
+        return step()
+    except (OSError, ValueError, KeyError, RuntimeError) as error:
+        if source == "dataverse":
+            alternate, fetch = "DataCite (Harvard DOI prefix)", dataverse_index
+        elif source == "semantic-scholar":
+            alternate, fetch = "Crossref (alternative paper coverage)", fetch_crossref_papers
+        else:
+            raise
+        try:
+            rows = fetch(limit)
+        except Exception as fallback_error:
+            raise RuntimeError(f"{error}; {alternate}: {fallback_error}") from fallback_error
+        status = re.search(r"HTTP Error (\d+)", str(error))
+        reason = status[1] if status else type(error).__name__
+        warnings.append(f"{source} ({reason}) → {alternate}: {len(rows)}")
+        return rows
+
+
 def fetch_dataverse_datasets(limit: int) -> list[dict[str, Any]]:
     combined: dict[str, dict[str, Any]] = {}
     errors: list[str] = []
@@ -1020,33 +1066,15 @@ def fetch_arxiv(limit: int) -> list[dict[str, Any]]:
 
 
 def fetch_semantic_scholar(limit: int) -> list[dict[str, Any]]:
-    fields = "title,url,abstract,year,externalIds"
-    combined: dict[str, dict[str, Any]] = {}
-    errors: list[str] = []
-    for term in PASHTO_QUERY_TERMS:
-        query = urllib.parse.urlencode(
-            {"query": term, "limit": str(limit), "fields": fields}
-        )
-        url = f"https://api.semanticscholar.org/graph/v1/paper/search?{query}"
-        try:
-            payload = _fetch_json(
-                url,
-                timeout=30.0,
-                source_name="semantic-scholar",
-            )
-        except Exception as exc:  # noqa: BLE001
-            errors.append(f"{term}: {exc}")
-            if isinstance(exc, HTTPError) and exc.code in (401, 403, 429):
-                break
-            continue
-        for item in payload.get("data", []):
-            title = (item.get("title") or "").strip()
-            if not title:
-                continue
-            combined[title] = item
-
-    if not combined and errors:
-        raise RuntimeError("; ".join(errors))
+    # One bulk request replaces six relevance searches on a shared IP.
+    query = urllib.parse.urlencode({
+        "query": "pashto | pukhto | pushto | pakhto | پښتو | پشتو",
+        "fields": "title,url,year,externalIds",
+        "sort": "publicationDate:desc",
+    })
+    payload = _fetch_json("https://api.semanticscholar.org/graph/v1/paper/search/bulk?" + query,
+                          timeout=30.0, source_name="semantic-scholar")
+    combined = {r["title"]: r for r in payload["data"] if r.get("title")}
 
     out: list[dict[str, Any]] = []
     for item in combined.values():
@@ -1058,12 +1086,12 @@ def fetch_semantic_scholar(limit: int) -> list[dict[str, Any]]:
             continue
         if _is_low_signal_name(title):
             continue
+        ext = item.get("externalIds") or {}
         paper_url = (item.get("url") or "").strip()
-        if not paper_url:
-            ext = item.get("externalIds") or {}
-            arxiv_id = ext.get("ArXiv")
-            if arxiv_id:
-                paper_url = f"https://arxiv.org/abs/{arxiv_id}"
+        if ext.get("DOI"):
+            paper_url = "https://doi.org/" + ext["DOI"]
+        elif ext.get("ArXiv"):
+            paper_url = "https://arxiv.org/abs/" + ext["ArXiv"]
         if not paper_url:
             continue
 
@@ -1229,9 +1257,10 @@ def main() -> int:
         ("semantic-scholar", lambda: fetch_semantic_scholar(args.limit)),
     ]
 
+    fallback_notes = []
     for source_name, step in fetch_steps:
         try:
-            results = step()
+            results = discover(source_name, step, args.limit, fallback_notes)
             all_candidates.extend(results)
             sources_used.append(source_name)
         except Exception as exc:  # noqa: BLE001
@@ -1252,11 +1281,13 @@ def main() -> int:
         "candidate_count": len(unique_candidates),
         "candidates": unique_candidates,
     }
+    if fallback_notes:
+        payload["warnings"] = fallback_notes
     if source_errors:
         payload["errors"] = source_errors
     if skipped_prior_removals:
         payload["skipped_prior_removals"] = skipped_prior_removals
-        payload["warnings"] = [
+        payload["warnings"] = fallback_notes + [
             f"Skipped {len(skipped_prior_removals)} candidate(s) that matched prior blocking removal log entries."
         ]
 

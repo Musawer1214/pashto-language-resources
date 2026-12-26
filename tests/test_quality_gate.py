@@ -38,7 +38,7 @@ def test_multilingual_category_checks_and_tasks():
                 cardData={"license": ["mit"], "language": ["en","pbu"], "task_categories":["automatic-speech-recognition"]})
     def run(*files):
         return check(row, dict(card, siblings=[{"rfilename": f} for f in files]))
-    assert run("sample.csv", "config.json")[1]["reason"] == "missing_weights"
+    assert run("sample.csv", "config.json")[1]["reason"] == "dataset_in_model_repository"
     assert run("model.safetensors")[1]["reason"] == "missing_config"
     new, record = run("model.safetensors", "config.json", "README.md")
     assert record["relevance"] == "inclusive"
@@ -109,7 +109,7 @@ def test_stop_blocked_queries(monkeypatch, function, status):
         attempts.append(url)
         raise HTTPError(url,status,"unavailable",{},None)
     monkeypatch.setattr(sync,"_fetch_json",fail)
-    with pytest.raises(RuntimeError):
+    with pytest.raises((HTTPError, RuntimeError)):
         function(3)
     assert len(attempts) == 1
 

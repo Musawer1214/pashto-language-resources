@@ -96,7 +96,28 @@ def verify(row, get, facts=None):
     require(re.fullmatch(r"https?://[a-zA-Z0-9./_:%+-]+", url), "unsafe_url")
     zen = re.fullmatch(r"https://doi.org/10\.5281/zenodo\.(\d+)", key)
     doi = re.fullmatch(r"https://doi.org/(10\.\d{4,9}/[a-z0-9._;()/:-]+)", key)
-    if source == "huggingface" and category in ("dataset", "model"):
+    if source == "kaggle" and category == "dataset":
+        match = re.fullmatch(r"https://www.kaggle.com/datasets/([a-z0-9_-]+/[a-z0-9_-]+)", url, re.I)
+        require(match, "source_mismatch")
+        ref = match[1]
+        api = "https://www.kaggle.com/api/v1/datasets/"
+        info = json.loads(get(api + "view/" + ref))
+        require(info.get("ref") == ref and info.get("isPrivate") is False, "access_or_identity")
+        paper_title(title, info["title"])
+        require(info.get("totalBytes", 0) > 0, "missing_dataset_files")
+        facts.update(publisher=True, access=True, revision=bool(info.get("currentVersionNumber")))
+        desc = info.get("description") or ""
+        require(explicit(desc) and len(desc) >= 100, "weak_description")
+        facts["docs"] = True
+        license_names = {"CC BY-SA 4.0":"cc-by-sa-4.0", "CC BY 4.0":"cc-by-4.0",
+                         "Attribution 4.0 International (CC BY 4.0)":"cc-by-4.0", "MIT":"mit",
+                         "Apache 2.0":"apache-2.0", "CC0: Public Domain":"cc0-1.0"}
+        facts["license"] = license_id(license_names.get(info.get("licenseName")))
+        files = json.loads(get(api + "list/" + ref))["datasetFiles"]
+        require(any(f.get("name","").lower().endswith(DATA + (".arrow", ".txt")) and
+                    f.get("totalBytes", 0) > 0 for f in files), "missing_dataset_files")
+        facts["evidence"] = "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle."
+    elif source == "huggingface" and category in ("dataset", "model"):
         require(re.fullmatch(r"[\w-]+/[\w.-]+", title, re.ASCII) and not title.endswith(("/.", "/..")), "invalid_id")
         path = "datasets/" if category == "dataset" else ""
         require(url == "https://huggingface.co/" + path + title, "source_mismatch")
@@ -109,10 +130,22 @@ def verify(row, get, facts=None):
         langs = meta.get("language", [])
         if isinstance(langs, str):
             langs = [langs]
-        require(any(str(x).lower() in CODES for x in langs), "missing_language_tag")
+        require(any(str(x).lower() in CODES for x in langs),
+                "conflicting_language_tag" if langs else "missing_language_tag")
         if len(langs) > 1 or facts["relevance"] != "specific":
             facts["relevance"] = "inclusive"
-        if category == "model":
+        if category == "model" and "tokenizer" in title.lower() and (
+                "tokenizer.json" in files or (any(f.endswith(".model") for f in files)
+                                              and any(f.endswith(".vocab") for f in files))):
+            require("readme.md" in files, "missing_usage_evidence")
+            facts.update(category="tool", tasks=["nlp"])
+        elif category == "model" and "kenlm" in title.lower() and any(
+                f.endswith((".binary", ".arpa")) for f in files):
+            require("readme.md" in files, "missing_usage_evidence")
+            facts.update(tasks=["nlp"])
+        elif category == "model":
+            if any(f.endswith(DATA) for f in files) and not any(f.endswith(WEIGHTS + (".bin",)) for f in files):
+                raise Hold("dataset_in_model_repository")
             require(any(f.endswith(WEIGHTS) or re.search(r"(?:^|/)(pytorch_model|adapter_model)(-\d+-of-\d+)?\.bin$", f)
                         for f in files), "missing_weights")
             require("config.json" in files or "adapter_config.json" in files or
@@ -121,7 +154,7 @@ def verify(row, get, facts=None):
             require(any(f.endswith(DATA) for f in files), "missing_dataset_files")
         facts.update(content=True, docs="readme.md" in files, revision=bool(card.get("sha")))
         pipeline = PIPELINES.get(card.get("pipeline_tag"))
-        if pipeline and category == "model":
+        if pipeline and category == "model" and not facts.get("category"):
             facts["tasks"] = [pipeline]
         if category == "dataset" and not tasks:
             tags = meta.get("task_categories", [])

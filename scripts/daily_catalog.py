@@ -38,10 +38,11 @@ def candidate(row, facts):
         extra["year"] = str(facts["year"])
     if facts.get("license"):
         extra.update(license=facts["license"], license_url=facts["evidence_url"], access_type="open")
+    category = facts.get("category", row["category"])
     return dict(id=row["id"], title=row["title"], url=facts.get("url", row["url"]),
-                category=row["category"], source=row["source"], status="candidate",
+                category=category, source=row["source"], status="candidate",
                 summary=facts["evidence"], primary_use="Explore Pashto " + ", ".join(facts["tasks"]),
-                tasks=facts["tasks"], tags=["pashto", row["category"], "candidate"],
+                tasks=facts["tasks"], tags=["pashto", category, "candidate"],
                 pashto_evidence=dict(evidence_text=facts["evidence"], evidence_url=facts["evidence_url"],
                                      markers=["pashto"]), **extra)
 

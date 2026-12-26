@@ -33,7 +33,9 @@ const labels = {
   reviewed:["Reviewed","کتل شوی"],evaluated:["Evaluated","ارزول شوی"],reproduced:["Reproduced","بیا ازمویل شوی"],
   proprietary:["Proprietary","اختصاصي"],other:["Other","نور"]
 };
-const label = key => labels[key] ? t(...labels[key]) : key;
+const publishers = {huggingface:"Hugging Face",github:"GitHub",gitlab:"GitLab",datacite:"DataCite",
+  kaggle:"Kaggle",arxiv:"arXiv",openalex:"OpenAlex",crossref:"Crossref",zenodo:"Zenodo",dataverse:"Dataverse"};
+const label = key => labels[key] ? t(...labels[key]) : publishers[key] || key;
 const tasks = r => [...r.tasks,...(r.suggested_tasks || [])];
 const link = (url, title) => `<a href="${esc(url)}">${esc(title)} ↗</a>`;
 const change = (key,value) => value ? params.set(key,value) : params.delete(key);
@@ -47,6 +49,7 @@ function header() {
   <nav><a href="${base}search/" class="${page==="search"?"active":""}">${t("Resources","سرچینې")}</a>
   <a href="${base}papers/" class="${papers?"active":""}">${t("Papers","مقالې")}</a>
   <a href="${base}#compare">${t("Benchmarks","ارزونې")}</a>
+  <a href="${base}#health">${t("Catalog health","د لړلیک وضعیت")}</a>
   <a href="${base}#join">${t("Contribute","ګډون")}</a></nav>
   <select id="language" aria-label="Language · ژبه · زبان">
     ${Object.entries(languages).map(([code,name])=>`<option lang="${code}" value="${code}" ${code===lang?"selected":""}>${name}</option>`).join("")}
@@ -68,6 +71,7 @@ function landing() {
     ["project",t("Projects","پروژې"),"search/?category=project"]
   ];
   return `<section class="hero">
+    <div class="specimen" aria-hidden="true"><span lang="ps" dir="rtl">پښتو</span><small dir="rtl">ی ي ې ۍ ئ</small></div>
     <div class="eyebrow">${items.length} ${t("catalog records","ثبت شوې سرچینې")} · <bdi>${tech.generated_on.slice(0,10)}</bdi></div>
     <h1>${t("Pashto language resources","د پښتو ژبې سرچینې")}</h1>
     <p>${t("Explore speech, writing and translation technology for Pashto.","د پښتو وینا، لیکنې او ژباړې لپاره ټکنالوژي ومومئ.")}</p>
@@ -75,16 +79,16 @@ function landing() {
     <div class="shortcuts">${["asr","tts","ocr","dictionary"].map(k=>`<a href="search/?task=${k}">${label(k)}</a>`).join("")}</div>
   </section>
   <div class="tiles">${cards.map(([k,title,url])=>`<a href="${url}"><strong>${items.filter(r=>r.category===k).length}</strong>${title} ↗</a>`).join("")}</div>
-  <section id="compare"><h2>${t("Compare model results","د ماډلونو پایلې پرتله کړئ")}</h2>
+  <section id="compare"><div><h2>${t("Compare model results","د ماډلونو پایلې پرتله کړئ")}</h2>
   <p>${t("Published results from two studies. These scores have not been independently rerun here. Compare models within a study only. Lower error rates are better.","دا د دوو خپرو شویو څېړنو پایلې دي. دلته ازموینې بیا نه دي ترسره شوې. ماډلونه یوازې د یوې څېړنې دننه پرتله کړئ. د تېروتنې ټیټه کچه غوره ده.")}</p>
   <div class="choices"><select id="study" aria-label="${t("Study","څېړنه")}"><option value="asr">FLEURS · ${label("asr")}</option><option value="ocr">PsOCR · ${label("ocr")}</option></select>
   <select id="metric" aria-label="${t("Rank by","ترتیب")}"><option value="wer">${t("Word error rate","د کلمو تېروتنې")} (WER)</option><option value="cer">${t("Character error rate","د تورو تېروتنې")} (CER)</option></select></div>
-  <div id="scores" aria-live="polite"></div></section>
+  </div><div id="scores" aria-live="polite"></div></section>
   <section id="health"></section>
   <section id="join"><h2>${t("Help improve the catalog","د لړلیک په ښه کولو کې مرسته وکړئ")}</h2>
   <p>${items.filter(r=>r.tasks.length).length} ${t("records have assigned tasks","سرچینې ټاکلې دندې لري")} · ${items.filter(r=>r.license).length} ${t("have license information","د جواز معلومات لري")}</p>
   <p>${t("Check one record against its source. Include the ID and evidence in your suggestion. Matching titles can be different editions.","یوه سرچینه له اصلي پاڼې سره پرتله کړئ. په وړاندیز کې پېژند او ثبوت ولیکئ. ورته سرلیکونه کېدای شي بېلابېلې نسخې وي.")}</p>
-  <div class="choices"><a href="#health">${t("Catalog health","د لړلیک وضعیت")}</a><button id="queue">${t("Download review CSV","د کتنې لړلیک ښکته کړئ")} ↓</button>
+  <div class="choices"><button id="queue">${t("Download review CSV","د کتنې لړلیک ښکته کړئ")} ↓</button>
   ${link(repo+"/issues/new?template=resource_addition.md",t("Suggest a resource","سرچینه وړاندیز کړئ"))}
   ${link(repo+"/graphs/contributors",t("Contributors","ګډونوال"))}</div>
   <p>${t("Community spotlight","د ټولنې ونډه")} · ${link(repo+"/pull/71","Aziz0346")} · <a href="search/?id=pushto-dictionary-1000-words">${t("1,000-word dictionary sample","د قاموس د زرو کلمو بېلګه")}</a></p>
@@ -97,7 +101,7 @@ function scores() {
   const note=asr?t("Read Pashto speech, basic normalization, flagged clips excluded. Training data differs across models. Small gaps may fall within uncertainty.","لوستل شوې پښتو وینا، بنسټیز سمون او د نښه شویو غږونو ایستل. د روزنې معلومات توپیر لري. واړه توپیرونه ښايي د اټکل په حدودو کې وي."):
     t("Zero-shot recognition on 10,000 synthetic Pashto images. Insertions can raise error rates above 100%.","پر لس زره مصنوعي پښتو انځورونو له مخکینیو بېلګو پرته ازموینه. اضافي توري یا کلمې د تېروتنې کچه له ۱۰۰ سلنې لوړولی شي.");
   $("scores").innerHTML=`<p>${note}</p><table><thead><tr><th>${label("model")}</th><th>WER</th><th>CER</th></tr></thead><tbody>
-  ${ranked.map(r=>`<tr><td><bdi>${esc(r.model)}</bdi><div class="bar" style="width:${100*r[metric]/max}%"></div></td><td>${r.wer}%</td><td>${r.cer}%</td></tr>`).join("")}</tbody></table>
+  ${ranked.map(r=>`<tr><td><bdi>${esc(r.model)}</bdi><div class="bar" style="width:${100*r[metric]/max}%"></div></td><td class="${metric==="wer"?"metric":""}">${r.wer}%</td><td class="${metric==="cer"?"metric":""}">${r.cer}%</td></tr>`).join("")}</tbody></table>
   <p>${link(study.url,t("Original study · Table 4","اصلي څېړنه · څلورم جدول"))} · <a href="comparisons.json" download>JSON ↓</a></p>`;
 }
 function catalog() {
@@ -117,14 +121,14 @@ function catalog() {
   <div class="choices"><strong id="count" role="status"></strong>
   <button id="clear">${t("Reset","پاکول")}</button><button id="copy">${t("Copy link","تړونی کاپي کړئ")}</button>
   <button id="view">${t("List / grid","لړلیک / جال")}</button><a href="resources.json" download>JSON ↓</a></div>
-  <p class="note">${t("Standard and automated labels describe intake, not human approval. Suggestions come from titles. Check original terms before reuse.","عادي او اتومات د ثبت ډول ښيي، د انسان تایید نه دی. وړاندیزونه له سرلیکونو اخیستل کېږي. د بیا کارولو مخکې اصلي شرایط وګورئ.")}</p>
+  <details class="note"><summary>${t("How records are checked","سرچینې څنګه کتل کېږي؟")}</summary><p>${t("Standard and automated labels describe intake, not human approval. Suggestions come from titles. Check original terms before reuse.","عادي او اتومات د ثبت ډول ښيي، د انسان تایید نه دی. وړاندیزونه له سرلیکونو اخیستل کېږي. د بیا کارولو مخکې اصلي شرایط وګورئ.")}</p></details>
   <div id="results"></div><button id="more">${t("Show more","نور وښایئ")}</button>
   <dialog id="detail" aria-labelledby="detail-title"></dialog>`;
 }
 let limit=24;
 function summary(r) {
   if (lang !== "en" || r.quality_flags.includes("generic_summary") || /^Candidate /i.test(r.summary))
-    return t("See the publisher’s description.", label(r.category)+" · "+label(r.access_type || "Unknown")+(lang==="ur"?" رسائی":" لاسرسی"));
+    return "";
   return esc(r.summary);
 }
 function results() {
@@ -147,7 +151,7 @@ function results() {
     <div class="line"><span class="tag">${label(r.category)}</span>
     <button data-save="${esc(r.id)}" aria-pressed="${saved.has(r.id)}">${saved.has(r.id)?t("★ Saved","★ خوندي شو"):t("☆ Save","☆ خوندي کړئ")}</button></div>
     <h2 dir="auto"><a href="?id=${encodeURIComponent(r.id)}" data-id="${esc(r.id)}">${esc(r.title)}</a></h2>
-    <p dir="auto">${summary(r)}</p>
+    ${summary(r)?`<p dir="auto">${summary(r)}</p>`:""}
     <div class="tags">${r.suggested_tasks?.length?t("Suggested · ","وړاندیز · "):""}${tasks(r).map(k=>`<a href="?task=${encodeURIComponent(k)}">${esc(label(k))}</a>`).join(" ")}</div>
     <small>${esc(label(r.source))} · ${esc(label(r.license || "Unknown"))} · ${r.review_state==="verified"?t("Standard","عادي"):t("Automated","اتومات")}</small>
     <div class="line"><button data-id="${esc(r.id)}">${t("Details","نور معلومات")}</button>${link(r.url,t("Source","اصلي پاڼه"))}</div></article>`).join("") ||
@@ -160,7 +164,7 @@ function detail(id) {
   if (!r) d.innerHTML+=`<h2 id="detail-title">${t("Record unavailable","توکی نشته")}</h2>`;
   else {
     const fields=[
-      [t("ID","پېژند"),r.id],[t("Original description","اصلي تشریح"),lang!=="en"?r.summary:null],[t("Category","ډول"),label(r.category)],
+      [t("ID","پېژند"),r.id],[t("Original description","اصلي تشریح"),!summary(r)?r.summary:null],[t("Category","ډول"),label(r.category)],
       [t("Assigned tasks","ټاکلې دندې"),r.tasks.map(label).join(", ")],
       [t("Suggested","وړاندیز"),r.suggested_tasks?.map(label).join(", ")],
       [t("License","جواز"),label(r.license || "Unknown")],
@@ -171,8 +175,8 @@ function detail(id) {
     ];
     d.innerHTML+=`<h2 id="detail-title" dir="auto">${esc(r.title)}</h2><p dir="auto">${summary(r)}</p>
       <dl>${fields.filter(([,v])=>v).map(([k,v])=>`<dt>${k}</dt><dd dir="auto">${esc(v)}</dd>`).join("")}</dl>
-      <div class="choices">${link(r.url,t("Source","سرچینه"))} ${link(r.evidence_url,t("Evidence","شواهد"))}
-      ${r.license_url?link(r.license_url,t("Terms","شرایط")):""}
+      <div class="choices">${link(r.url,t("Source","سرچینه"))} ${r.evidence_url!==r.url?link(r.evidence_url,t("Evidence","شواهد")):""}
+      ${r.license_url && r.license_url!==r.url?link(r.license_url,t("Terms","شرایط")):""}
       ${r.review?link(r.review.evidence_url,[label(r.review.stage),r.review.reviewer,r.review.date].join(" · ")):""}
       <button id="share">${t("Copy link","تړونی کاپي کړئ")}</button></div>`;
     $("share").onclick=copy;
@@ -240,8 +244,9 @@ function render() {
     $("study").onchange=$("metric").onchange=scores;
     scores();
     $("queue").onclick=downloadQueue;
-    showHealth();
-    if(["#compare","#join","#health"].includes(location.hash)) $(location.hash.slice(1)).scrollIntoView();
+    showHealth().then(()=>{
+      if(["#compare","#join","#health"].includes(location.hash)) $(location.hash.slice(1)).scrollIntoView();
+    });
   } else bind();
 }
 async function get(path) {
