@@ -1,6 +1,6 @@
 {
   "generated_on": "2026-12-26T00:00:00Z",
-  "count": 156,
+  "count": 161,
   "resources": [
     {
       "id": "dataset-google-fleurs",
@@ -4997,6 +4997,167 @@
       ],
       "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
       "evidence_url": "https://huggingface.co/datasets/nassimjp/fible-pashto-reasoning",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-chat-9k",
+      "title": "nassimjp/pashto-chat-9k",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-chat-9k",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/datasets/nassimjp/pashto-chat-9k",
+      "access_type": "open",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto llm",
+      "tasks": [
+        "llm"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "evidence_url": "https://huggingface.co/datasets/nassimjp/pashto-chat-9k",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-ethics-based-reasoning",
+      "title": "nassimjp/pashto-ethics-based-reasoning",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-ethics-based-reasoning",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc-by-sa-4.0",
+      "license_url": "https://huggingface.co/datasets/nassimjp/pashto-ethics-based-reasoning",
+      "access_type": "open",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto llm",
+      "tasks": [
+        "llm"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "evidence_url": "https://huggingface.co/datasets/nassimjp/pashto-ethics-based-reasoning",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-humor-stf",
+      "title": "nassimjp/pashto-humor-stf",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-humor-stf",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc-by-4.0",
+      "license_url": "https://huggingface.co/datasets/nassimjp/pashto-humor-stf",
+      "access_type": "open",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto llm",
+      "tasks": [
+        "llm"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "evidence_url": "https://huggingface.co/datasets/nassimjp/pashto-humor-stf",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashtoaiqamus-q",
+      "title": "nassimjp/PashtoAiQamus-Q",
+      "url": "https://huggingface.co/datasets/nassimjp/PashtoAiQamus-Q",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc-by-4.0",
+      "license_url": "https://huggingface.co/datasets/nassimjp/PashtoAiQamus-Q",
+      "access_type": "open",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto llm",
+      "tasks": [
+        "llm"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "evidence_url": "https://huggingface.co/datasets/nassimjp/PashtoAiQamus-Q",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-hf-dataset-plda-pashto-pashto-clean-sentences-v1",
+      "title": "PLDA-Pashto/pashto-clean-sentences-v1",
+      "url": "https://huggingface.co/datasets/PLDA-Pashto/pashto-clean-sentences-v1",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc-by-4.0",
+      "license_url": "https://huggingface.co/datasets/PLDA-Pashto/pashto-clean-sentences-v1",
+      "access_type": "open",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto llm, nlp",
+      "tasks": [
+        "llm",
+        "nlp"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "evidence_url": "https://huggingface.co/datasets/PLDA-Pashto/pashto-clean-sentences-v1",
       "markers": [
         "pashto"
       ],
