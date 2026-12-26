@@ -38,6 +38,7 @@ async function showHealth() {
   const bar=put(target,"div","");
   bar.className="health-counts";
   for(const [key,title] of Object.entries(labels)) {
+    if(key==="defer" && !report.decisions.defer) continue;
     const item=put(bar,"button","");
     item.dataset.decision=key;
     item.setAttribute("aria-pressed","false");

@@ -8,7 +8,7 @@ def paper(i=1):
                 url=f"http://arxiv.org/abs/2612.1234{i}v1")
 
 
-def test_daily_limit_and_replay():
+def test_all_eligible_records_publish_together_and_replay_is_empty():
     old = {"id": "existing", "title": "Other", "url": "https://example.com/"}
     catalog = {"resources": [old.copy()]}
     feed = {"candidates": [paper(i) for i in range(7)]}
@@ -17,9 +17,11 @@ def test_daily_limit_and_replay():
         return (f'<meta name="citation_title" content="{title}">'
                 '<meta name="citation_author" content="Researcher">'
                 '<meta name="citation_date" content="2026/01/01">').encode()
-    assert len(update(catalog, feed, (), get)) == 5
+    decisions = []
+    added = update(catalog, feed, (), get, decisions)
+    assert len(added) == len(decisions) == 7
+    assert all(r["decision"] == "publish" for r in decisions)
     assert catalog["resources"][0] == old
-    assert len(update(catalog, feed, (), get)) == 2
     assert update(catalog, feed, (), get) == []
 
 

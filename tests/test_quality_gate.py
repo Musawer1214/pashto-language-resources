@@ -127,7 +127,9 @@ def test_report_totals_and_catalog_consistency():
     report = json.loads(Path("docs/health.json").read_text(encoding="utf8"))
     assert len(report["records"]) == report["candidates"] == sum(report["decisions"].values())
     assert report["catalog"]["count"] == len(report["catalog"]["items"])
-    assert report["decisions"].get("publish",0) <= 5
+    assert report["decisions"].get("publish", 0) == sum(
+        row["decision"] == "publish" for row in report["records"]
+    )
     for record in report["records"]:
         assert record["score"] == sum(record["points"].values())
         if record["decision"] == "publish":
