@@ -10,6 +10,7 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 from scripts.catalog_identity import canonical_url
 from scripts.filter_report import Index, report, score
 from scripts.promote_candidates import promote_candidates
+from scripts.rechecks import prepare, schedule
 from scripts.source_checks import Hold, relevance, task_hints, verify
 
 ROOT = Path("resources/catalog")
@@ -86,17 +87,17 @@ def update(catalog, feed, exclusions, get=fetch, decisions=None):
         elif reason == "publisher_unavailable_or_invalid":
             entry["decision"] = "retry"
         elif reason in ("matching_title", "similar_title", "weak_language_evidence", "source_review"):
-            entry["decision"] = "review"
+            entry["decision"] = "hold"
         elif reason != "eligible":
-            entry["decision"] = "enrich" if entry["score"] >= 60 else "review"
+            entry["decision"] = "enrich" if entry["score"] >= 60 else "hold"
         elif entry["score"] < 80:
-            entry.update(decision="enrich" if entry["score"] >= 60 else "review", reason="below_threshold")
+            entry.update(decision="enrich" if entry["score"] >= 60 else "hold", reason="below_threshold")
         else:
             ranked.append((entry, row, facts))
     for entry, row, facts in sorted(ranked, key=lambda triple: (-triple[0]["score"], triple[0]["id"])):
         match = index.match(row, facts)
         if match:
-            entry.update(decision="review", reason=match[0], related_id=match[1])
+            entry.update(decision="hold", reason=match[0], related_id=match[1])
         elif len(added) >= 5:
             entry.update(decision="defer", reason="daily_limit")
         else:
@@ -106,26 +107,37 @@ def update(catalog, feed, exclusions, get=fetch, decisions=None):
                 added.extend(new)
                 entry.update(decision="publish", reason="checks_passed")
             else:
-                entry.update(decision="review", reason="catalog_validation")
+                entry.update(decision="hold", reason="catalog_validation")
     return added
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--feed", default="daily-feed.json")
+    parser.add_argument("--scheduled", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--report", default="docs/health.json")
     args = parser.parse_args()
     path = ROOT / "resources.json"
     catalog = json.loads(path.read_text(encoding="utf-8"))
     original = list(catalog["resources"])
+    if (args.dry_run or not args.scheduled) and Path(args.report).resolve() == Path("docs/health.json").resolve():
+        parser.error("Use --report replay.json to keep scheduled rechecks intact")
     pending = json.loads(Path(args.feed).read_text(encoding="utf-8"))
     blocked = json.loads((ROOT / "exclusions.json").read_text(encoding="utf-8"))
+    state = {}
+    if args.scheduled:
+        report_path = Path(args.report)
+        prior = json.loads(report_path.read_text(encoding="utf-8")) if report_path.exists() else {}
+        pending, state = prepare(pending, prior, catalog, blocked, ROOT / "removal_log.json")
     decisions = []
     additions = update(catalog, pending, tuple(r["url"] for r in blocked), decisions=decisions)
     if additions and not args.dry_run:
         path.write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+    queue = schedule(pending, state, decisions) if args.scheduled else []
     result = report(pending, decisions, original if args.dry_run else catalog["resources"])
+    if args.scheduled:
+        result["rechecks"] = queue
     result["simulation"] = args.dry_run
     Path(args.report).write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(result["decisions"], result["reasons"])

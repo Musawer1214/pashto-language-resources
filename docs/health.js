@@ -14,13 +14,27 @@ async function showHealth() {
   try { report=await get("health.json"); }
   catch { put(target,"p",text("Report unavailable","راپور نشته","رپورٹ دستیاب نہیں")); return; }
   const labels = {
-    publish:text("Eligible","وړ","اہل"), review:text("Review","کتنه","جائزہ"),
+    publish:text(report.simulation?"Eligible":"Published",report.simulation?"وړ":"خپاره شوي",report.simulation?"اہل":"شائع شدہ"), hold:text("On hold","ځنډول شوي","زیر التوا"),
     exclude:text("Excluded","لرې شوي","خارج"), retry:text("Retry","بیا هڅه","دوبارہ کوشش"),
-    enrich:text("Enrich","معلومات زیاتول","مزید معلومات"), defer:text("Deferred","ځنډول شوي","ملتوی")
+    enrich:text("Missing data","نیمګړي معلومات","نامکمل معلومات"), defer:text("Next run","بل پړاو","اگلی بار")
   };
   const kind=report.simulation ? text("Simulation · no changes", "ازمایښت · بدلون نشته","آزمائش · کوئی تبدیلی نہیں")
     : text("Daily checks","ورځنۍ کتنه","روزانہ جانچ");
   put(target,"p",kind+" · "+report.feed_date+" · "+report.candidates+" "+text("candidates","نوماندي سرچینې","امیدوار وسائل"));
+  for(const r of report.records) if(r.decision==="review") r.decision="hold";
+  report.decisions.hold ??= report.decisions.review || 0;
+  if(report.rechecks) put(target,"p",report.rechecks.length+" · "+text(
+    "Scheduled for automatic rechecks. Entries publish when they qualify. No approval needed.",
+    "سرچینې بیا په اتومات ډول کتل کېږي. د شرطونو له پوره کولو وروسته خپرېږي. تایید ته اړتیا نشته.",
+    "خودکار جانچ کے لیے مقرر ہیں۔ شرائط پوری ہونے پر خود شائع ہوں گے۔ منظوری درکار نہیں۔"));
+  if(report.followup?.length){
+    const followup=put(target,"details","");
+    put(followup,"summary",text("Published after a second check","له بیا کتنې وروسته خپاره شول","دوبارہ جانچ کے بعد شائع ہوئے")+" · "+report.followup.length);
+    for(const record of report.followup) {
+      const a=put(put(followup,"div",""),"a",record.title);
+      a.href="search/?id="+encodeURIComponent(record.id);
+    }
+  }
   const bar=put(target,"div","");
   bar.className="health-counts";
   for(const [key,title] of Object.entries(labels)) {
@@ -62,7 +76,9 @@ async function showHealth() {
     const item=put(list,"li","");
     item.dataset.decision=record.decision;
     put(item,"bdi",record.title);
-    put(item,"small",label(record.source)+" · "+labels[record.decision]+" · "+record.score+"/100 · "+record.reason.replaceAll("_"," "));
+    if(report.followup?.some(r=>r.id===record.id)) put(item,"strong"," · "+labels.publish);
+    put(item,"small",label(record.source)+" · "+labels[record.decision]+" · "+record.score+"/100 · "+record.reason.replaceAll("_"," ")+
+      (record.next_check?" · "+text("Next check","بله کتنه","اگلی جانچ")+" "+record.next_check:""));
   }
   filter("");
   const audit=put(target,"details","");

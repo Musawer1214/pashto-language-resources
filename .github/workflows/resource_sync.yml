@@ -55,7 +55,7 @@ jobs:
         run: |
           python -m pip install -e ".[dev]"
           python scripts/sync_resources.py --limit 20 --output daily-feed.json
-          python -m scripts.daily_catalog
+          python -m scripts.daily_catalog --scheduled
       - uses: actions/upload-artifact@v4
         with:
           name: daily-review
