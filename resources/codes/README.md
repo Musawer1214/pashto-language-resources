@@ -10,6 +10,7 @@ _Tip: all links below are clickable and reviewed through the resource pipeline._
 | mrychlik/worldly-ocr | [github](https://github.com/mrychlik/worldly-ocr) | [Repository metadata (name/description/topics) includes Pashto markers. (`pashto`)](https://github.com/mrychlik/worldly-ocr) | Automated discovery entry for Pashto resource tracking. |
 | nlpashto Toolkit | [github](https://github.com/ijazul-haq/nlpashto) | [Repository name and description explicitly identify a Pashto NLP toolkit. (`Pashto`, `NLP`)](https://api.github.com/repos/ijazul-haq/nlpashto) | Pashto NLP code integration and experimentation |
 | sinaahmadi/PersoArabicLID | [github](https://github.com/sinaahmadi/PersoArabicLID) | [Repository metadata (name/description/topics) includes Pashto markers. (`pashto`)](https://github.com/sinaahmadi/PersoArabicLID) | Automated discovery entry for Pashto resource tracking. |
+| Vidya Open: free, offline learning app with verified lessons in 16 languages | [zenodo](https://zenodo.org/records/25362564) | [Zenodo metadata includes Pashto markers in title or description. (`pashto`)](https://zenodo.org/records/25362564) | Cataloged Pashto resource discovered through the automated intake pipeline. |
 
 ## 🛠️ Maintenance
 - Source of truth: [../catalog/resources.json](../catalog/resources.json)

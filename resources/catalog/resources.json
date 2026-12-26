@@ -1,6 +1,6 @@
 {
   "version": "1.1.1",
-  "updated_on": "2026-11-14",
+  "updated_on": "2026-12-26",
   "resources": [
     {
       "id": "dataset-google-fleurs",
@@ -8151,6 +8151,187 @@
         "pashto",
         "paper",
         "zenodo"
+      ]
+    },
+    {
+      "id": "candidate-hf-dataset-devvmuhammad-pashto-printed-ocr-lines",
+      "title": "devvMuhammad/pashto-printed-ocr-lines",
+      "url": "https://huggingface.co/datasets/devvMuhammad/pashto-printed-ocr-lines",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
+      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
+        "evidence_url": "https://huggingface.co/datasets/devvMuhammad/pashto-printed-ocr-lines",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "dataset"
+      ]
+    },
+    {
+      "id": "candidate-zenodo-paper-essential-skills-for-a-lexicographer-based-on-pashto-lexicography",
+      "title": "Essential Skills for a Lexicographer: Based on Pashto Lexicography",
+      "url": "https://zenodo.org/records/24845999",
+      "category": "paper",
+      "source": "zenodo",
+      "status": "verified",
+      "summary": "How Pashto dictionaries meet rules of modern lexicography? Lexicography is a division of linguistic working on recording and developing data of languages. Pashto is one of the languages which do not have many resources in lexicography. Most",
+      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
+        "evidence_url": "https://zenodo.org/records/24845999",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "paper",
+        "zenodo"
+      ]
+    },
+    {
+      "id": "candidate-zenodo-paper-from-macaulay-s-codifications-to-the-adaptation-of-laws-order-of-1947-and-the-pe",
+      "title": "From Macaulay's codifications to the Adaptation of Laws Order of 1947 and the persistence of English forms",
+      "url": "https://zenodo.org/records/25197070",
+      "category": "paper",
+      "source": "zenodo",
+      "status": "verified",
+      "summary": "The law administered in Pakistan in 1998 is recognisably the law assembled for British India between the 1830s and the first decade of the twentieth century, retained after partition by a series of adaptation orders and rewritten only in fr",
+      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
+        "evidence_url": "https://zenodo.org/records/25197070",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "paper",
+        "zenodo"
+      ]
+    },
+    {
+      "id": "candidate-hf-dataset-noor-khan-noor-pashto-corpus-v1-0",
+      "title": "Noor-Khan/noor-pashto-corpus-v1.0",
+      "url": "https://huggingface.co/datasets/Noor-Khan/noor-pashto-corpus-v1.0",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
+      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
+        "evidence_url": "https://huggingface.co/datasets/Noor-Khan/noor-pashto-corpus-v1.0",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "dataset"
+      ]
+    },
+    {
+      "id": "candidate-zenodo-dataset-pushto-dictionary-top-1-000-core-pashto-words-open-sample",
+      "title": "Pushto Dictionary — Top 1,000 Core Pashto Words (Open Sample)",
+      "url": "https://zenodo.org/records/25469680",
+      "category": "dataset",
+      "source": "zenodo",
+      "status": "verified",
+      "summary": "Pushto Dictionary (https://pushtodictionary.com) is a free online Pashto–English–Urdu dictionary launched on 15 November 2026. The full dictionary contains 126,232 entries (70,893 primary lemmas), 197,679 senses, 29,557 proverbs and 504,916",
+      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
+        "evidence_url": "https://zenodo.org/records/25469680",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "dataset",
+        "zenodo"
+      ]
+    },
+    {
+      "id": "candidate-zenodo-dataset-the-language-and-style-of-qiyomiddin-khodim-s-essays",
+      "title": "The Language and Style of Qiyomiddin Khodim's Essays",
+      "url": "https://zenodo.org/records/24220075",
+      "category": "dataset",
+      "source": "zenodo",
+      "status": "verified",
+      "summary": "This article examines the artistic language and style of the essays by Qiyomiddin Khodim, a prolific writer, poet, and public figure who made significant contributions to Pashto literature in the mid-twentieth century.",
+      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
+        "evidence_url": "https://zenodo.org/records/24220075",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "dataset",
+        "zenodo"
+      ]
+    },
+    {
+      "id": "candidate-zenodo-code-vidya-open-free-offline-learning-app-with-verified-lessons-in-16-languages",
+      "title": "Vidya Open: free, offline learning app with verified lessons in 16 languages",
+      "url": "https://zenodo.org/records/25362564",
+      "category": "code",
+      "source": "zenodo",
+      "status": "verified",
+      "summary": "A free, offline-first learning app and open-science research programme: 161 lessons in 16 languages (Gujarati, Amharic, Arabic, Bengali, Chinese (Mandarin), Dari, French, Hausa, Hindi, Indonesian, Pashto, Portuguese (Brazil), Russian, Spani",
+      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
+        "evidence_url": "https://zenodo.org/records/25362564",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "code",
+        "zenodo"
+      ]
+    },
+    {
+      "id": "candidate-arxiv-where-pashto-asr-errors-come-from-read-versus-unscripted-speech-variety-orthogra",
+      "title": "Where Pashto ASR errors come from: read versus unscripted speech, variety, orthography and script",
+      "url": "http://arxiv.org/abs/2612.20675v1",
+      "category": "paper",
+      "source": "arxiv",
+      "status": "verified",
+      "summary": "Published Pashto speech recognition results come from read speech or broadcast news, and a single word error rate (WER) mixes several error sources. We evaluate eleven systems (four multilingual models, seven Pashto fine-tunes) on FLEURS re",
+      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "tasks": [],
+      "pashto_evidence": {
+        "evidence_text": "Matched by Pashto marker in paper title from arXiv query results.",
+        "evidence_url": "http://arxiv.org/abs/2612.20675v1",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "tags": [
+        "pashto",
+        "paper"
       ]
     }
   ]
