@@ -815,7 +815,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -846,7 +848,9 @@
       "source": "openalex",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "lexicography"
+      ],
       "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -878,7 +882,9 @@
       "source": "openalex",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -972,7 +978,9 @@
       "source": "zenodo",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "Pashto folk literature represents various social realities through poetic expressions, with Landai being a crucial form. This article explores the representation of women’s grief and protest in Pashto Landai. Through qualitative and analyti",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1159,7 +1167,9 @@
       "source": "zenodo",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "Abstract : This paper introduces foundational text preprocessing strategies designed for the Pashto language, focusing on linguistic structure, educational adaptation, and syntactic modeling. Given Pashto's complex morphology, diverse diale",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1190,7 +1200,9 @@
       "source": "zenodo",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "speech"
+      ],
       "summary": "An individual's language style may undergo changes based on factors such as the topic of conversation, the passage of time, the interlocutors involved, and the social context or setting of the conversation. During this shift in speech style",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1314,7 +1326,9 @@
       "source": "datacite",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "llm"
+      ],
       "summary": "Recent advances in Large Language Models (LLMs) have shown remarkable capability and now sit at the center of this revolution, delivering strong performance across diverse Natural Language Processing (NLP) and multilingualism tasks. LLMs sh",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1345,7 +1359,9 @@
       "source": "datacite",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "llm"
+      ],
       "summary": "Large Language Models (LLMs) increasingly shape public discourse, yet most evaluations of political and economic bias have focused on high-resource, Western languages and contexts. This leaves critical blind spots in low-resource, multiling",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1376,7 +1392,9 @@
       "source": "datacite",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "speech"
+      ],
       "summary": "Large, openly licensed speech datasets are essential for building automatic speech recognition (ASR) systems, yet many widely spoken languages remain underrepresented in public resources. Pashto, spoken by more than 60 million people, has h",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1407,7 +1425,9 @@
       "source": "crossref",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "The purpose of the present study was to analyze gemination in Pashto. For this purpose, first, data was collected generally from elder native speakers who speak the Yousafzai dialect. The collected data then was verified and discussed sever",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1469,7 +1489,9 @@
       "source": "openalex",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "recognition"
+      ],
       "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1532,7 +1554,9 @@
       "source": "zenodo",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "Candidate resource returned from Zenodo search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1563,7 +1587,9 @@
       "source": "zenodo",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "In this paper, we explore negation in Pashto – an Eastern Iranian language spoken mainly in Pakistan and Afghanistan. Based on the Yousafzai dialect of Pashto, with the questionnaire provided by the editors as our main instrument, we invest",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1594,7 +1620,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1656,7 +1684,9 @@
       "source": "openalex",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1721,7 +1751,9 @@
       "source": "crossref",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "recognition"
+      ],
       "summary": "Candidate paper returned from Crossref search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1785,7 +1817,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "The present study sheds light on Pashto or Pakhto Poetry and Militancy in Khyber Pakhtunkhwa after 9/11. The fieldwork for this study was conducted in the Peshawar district of Khyber Pakhtunkhwa, Pakistan, from December 2020 to April 2021.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1815,7 +1849,9 @@
       "source": "crossref",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "Candidate paper returned from Crossref search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1847,7 +1883,9 @@
       "source": "crossref",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "In , and since, the nineteenth century a more than passing interest inPashto verse, both literary and popular, has been shown in Europe, as thefollowing titles (not to mention a number of chrestomathies) testify:",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1941,7 +1979,9 @@
       "source": "zenodo",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "This article studies the theme of death in the works of two poets for whom death is the most resonant, mysterious, moving and fascinating of all possible poetic themes that is connected to an awareness of human finitude: Ghani khan and Emil",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1972,7 +2012,9 @@
       "source": "openalex",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2069,7 +2111,9 @@
       "source": "openalex",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2257,7 +2301,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "This study conducts a comparative analysis of Pashto ghazals and English sonnets in 17th century  to explore their unique structures, themes, and cultural significance. Utilizing descriptive and comparative methods, the study examines how t",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2348,7 +2394,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "This research explores the syntactic and pragmatic aspects that condition word order flexibility in Pashto and English, comparing how the two languages communicate emphasis, focus, and topicalization. This paper compares the flexibility of",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2378,7 +2426,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "As other ancient languages of the world, Pashto is one of them having  rich folkloric literature. One of the most important part of this literature is proverbs, which makes a special part of history of this language. These proverbs shows  d",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2469,7 +2519,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "In Pashto, adjectives align with nouns in terms of number, gender, and case, which distinguishthem from adjectives in Modern Persian-Dari. In both Old and Modern Persian, unlike in Pashto, adjectives are divided into two categories: attribu",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2499,7 +2551,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "Introduction: The phonological systems of a first language (L1) can fundamentally constrain the acquisition of a second language (L2), particularly in speech sound perception and production. In Pashto-English bilinguals, the absence of the",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2590,7 +2644,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2621,7 +2677,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "recognition"
+      ],
       "summary": "Computer vision (CV) is a subfield of computer science that enables machines to perceive, interpret, and understand visual data. It combines image processing, analysis, and machine learning to extract meaningful insights from images and vid",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2681,7 +2739,9 @@
       "source": "openalex",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "recognition"
+      ],
       "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2931,7 +2991,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2993,7 +3055,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "The role of early literary biographies in the ancient history of Pashto literature is a significant and fundamental subject, as these biographies have transmitted to us the thoughts, styles, and contributions of early poets, writers, and Su",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3023,7 +3087,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "Literature is the mirror of society. The purpose of this article was to review the achievements and literary services of the Roshani Movement, in order to use their positive points in the development of Pashto language and literature. The r",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3115,7 +3181,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "Pashto proverbs are a significant genre in the Pashto folklore and communication. The proverbs play an important role in framing the social cognition of the Pashtun community. Few past studies have been carried out on the various social asp",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3145,7 +3213,10 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics",
+        "lexicography"
+      ],
       "summary": "This research investigates the influence of Pashto as a mother tongue on the acquisition of English as a second language among Pashto-speaking learners. A wide-scale investigation of several dimensions across phonology grammar and lexicon d",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3235,7 +3306,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "The purpose of the present study was to analyze gemination in Pashto. For this purpose, first, data was collected generally from elder native speakers who speak the Yousafzai dialect. The collected data then was verified and discussed sever",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3325,7 +3398,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "This study examines the portrayal of women in Pashto songs, with a specific focus on how it reflects and reinforces the gender roles within Pashtun society. Recognising the cultural importance of Pashto music, the research explores how lyri",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3355,7 +3430,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "Mashal is an important figure in Pashto journalistic literature . This article sheds light on the field of interviews of  mashal magazine . An interview is a process of sitting with a personality and asking them questions directly, related",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3385,7 +3462,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "This study explores the motif of insomnia in Pashto tappa as a culturally embedded literary symptom that reflects emotional, social, and existential tensions in Pashtun life. Drawing on a qualitative content analysis of a purposive corpus o",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3445,7 +3524,9 @@
       "source": "zenodo",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "Abstract German and Pashto are members of the Indo-European language family, yet they belong to different branches—Germanic and Indo-Iranian, respectively. Despite their geographical separation and independent development, both languages re",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3567,7 +3648,9 @@
       "source": "zenodo",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "Abstract Hindko is a northwestern Indo-Aryan language spoken primarily in Pakistan, especially in Khyber Pakhtunkhwa, northern Punjab, and Azad Jammu and Kashmir. It belongs to the Lahnda subgroup and shares linguistic similarities with Pun",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3598,7 +3681,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "The paper explores the compelling nature of Pashto poetry as a weapon of resistance in the War on Terror, how it has been used to reveal Pashtun identity, political protest, and cultural strength. With military activities dismantling the Pa",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3971,7 +4056,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4002,7 +4089,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4033,7 +4122,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "Child marriage is a major concern we read in Pashto poetry. They believe fewer financial resources left people in desperate need to survive, and it has caused both girls and boys to pay the price. Poor parents give away their girls to wealt",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4094,7 +4185,9 @@
       "source": "datacite",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "Candidate record returned from DataCite DOI search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4125,7 +4218,9 @@
       "source": "datacite",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "Candidate record returned from DataCite DOI search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4186,7 +4281,10 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature",
+        "translation"
+      ],
       "summary": "Machine Translation (MT) has advanced rapidly with the emergence of neural and AI- powered systems, yet translating culturally embedded figurative language particularly proverbs continue to pose significant challenges, especially in low-res",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4246,7 +4344,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "Pashto poetry, a rich tradition dating back to the 8th century, has been a cornerstone of cultural and literary heritage in the region. However, Pashto remains a low-resource language in computational linguistics, with limited annotated dat",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4337,7 +4437,10 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics",
+        "literature"
+      ],
       "summary": "Abdul Ghani Khan is a revered poet of Pashto, but he is widely unknown to both Pashto and non-Pashto readers in Pakistan. This study is an attempt to introduce Ghani Khan as a poet to Pashto and non-Pashto readers both nationally and intern",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4495,7 +4598,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4526,7 +4631,11 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics",
+        "literature",
+        "translation"
+      ],
       "summary": "The translation of figurative language especially metaphors, idioms, and proverbs poses significant challenges for translators working between culturally distant languages such as English and Pashto. This study investigates the linguistic a",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4742,7 +4851,9 @@
       "source": "openalex",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -5055,7 +5166,9 @@
       "source": "other",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "Pashto, a major language in Afghanistan and Pakistan, faces persistent orthographic inconsistencies regarding the dual graphemes Yā (\"ی\", U+06CC and \"ې\", U+06D0). These graphemes represent distinct phonological and morphological functions b",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -5173,7 +5286,9 @@
       "source": "zenodo",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "The linguistic situation of newly arrived families threatened by forced migration in Germany after 2015 is characterised by attempts to learn German as the new official language and an unclear status of other languages, which played a role",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
       "tasks": [],
@@ -5202,7 +5317,9 @@
       "source": "arxiv",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "speech"
+      ],
       "summary": "We present the Pashto Common Voice corpus -- the first large-scale, openly licensed speech resource for Pashto, a language with over 60 million native speakers largely absent from open speech technology. Through a community effort spanning",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
       "tasks": [],
@@ -5231,6 +5348,7 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [
+        "speech",
         "asr"
       ],
       "summary": "Pashto is spoken by approximately 60--80 million people but has no published benchmarks for multilingual automatic speech recognition (ASR) on any shared public test set. This paper reports the first reproducible multi-model evaluation on p",
@@ -5291,6 +5409,7 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [
+        "speech",
         "tts"
       ],
       "summary": "Text-to-speech (TTS) evaluation for low-resource non-Latin-script languages can fail when it relies on a single ASR round-trip word error rate (WER). A system may produce no audio, speak a neighbouring language, preserve target script text",
@@ -5378,7 +5497,9 @@
       "source": "zenodo",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "Candidate resource returned from Zenodo search for Pashto.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
       "tasks": [],
@@ -5407,7 +5528,9 @@
       "source": "zenodo",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "translation"
+      ],
       "summary": "Candidate resource returned from Zenodo search for Pashto.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
       "tasks": [],
@@ -5436,7 +5559,9 @@
       "source": "zenodo",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "Contemporary Pashto poetry offers a rich literary record of the changing experiences, anxieties, and aspirations of Pashtuns in the twenty-first century. Focusing primarily on poets from Khyber Pakhtunkhwa, Pakistan, this article examines h",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
       "tasks": [],
@@ -5465,7 +5590,9 @@
       "source": "zenodo",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "literature"
+      ],
       "summary": "Candidate resource returned from Zenodo search for Pashto.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
       "tasks": [],
@@ -5494,7 +5621,9 @@
       "source": "zenodo",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "This study investigated the linguistic challenges faced by Grade 10 students in public high schools in District D.I. Khan, Khyber Pakhtunkhwa, Pakistan. It aimed to identify the major difficulties students encounter in learning English, exa",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
       "tasks": [],

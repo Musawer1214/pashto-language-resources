@@ -12,6 +12,10 @@ This page explains how Pashto resources are stored, validated, and published.
 - Resources where Pashto is only a side mention are rejected.
 - Multilingual resources are accepted only when `pashto_evidence` is clear and strong.
 
+## Intake exclusions
+
+[Exclusions](https://github.com/Musawer1214/pashto-language-resources/blob/main/resources/catalog/exclusions.json) record alternate URLs and sources with insufficient evidence. The promotion CLI skips these URLs. Restore one by submitting evidence and removing its exclusion in the same pull request.
+
 ## Document a review
 
 The legacy status `verified` means indexed. Search uses candidate markers to distinguish automated entries from standard entries. Neither label proves human review.

@@ -137,6 +137,14 @@ def _write_resources_home(path: Path, counts: dict[str, int], total_verified: in
 
 
 TASK_HINTS = {
+    "linguistics": r"\b(grammar|phonology|phonetic|phonetics|morphology|linguistic|syntactic|syntax|clitics|gemination|phonological|negation|adjectives)\b",
+    "literature": r"\b(poetry|poet|poems?|verse|literature|ghazals?|proverbs?|literary|tappa|novels?)\b",
+    "lexicography": r"\b(lexicography|lexicographer|vocabulary)\b",
+    "speech": r"\b(voice|speech|common voice)\b",
+    "recognition": r"\b(handwritten|handwriting)\b",
+    "llm": r"\b(llms?|gguf|large language models?)\b",
+    "translation": r"\b(translation|translating)\b",
+    "typography": r"\b(fonts?|typeface)\b",
     "asr": r"\b(asr|speech recognition|whisper)\b",
     "tts": r"\b(tts|text to speech|speech synthesis)\b",
     "ocr": r"\b(ocr|optical character recognition)\b",

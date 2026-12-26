@@ -50,7 +50,23 @@ An automated check can publish a record. The legacy \`verified\` status means it
 
 [Browse by category](resources/README.md) · [Catalog rules](docs/resource_catalog.md) · [Review queue](https://musawer1214.github.io/pashto-language-resources/search/?license=Unknown)
 
+## Compare published models
+
+[Explore the interactive results](https://musawer1214.github.io/pashto-language-resources/#compare) · [Download scores](docs/comparisons.json)
+
+The speech table covers read Pashto on FLEURS and follows [Rahman, Table 4](https://arxiv.org/pdf/2612.20675v1#page=11). The OCR table covers 10,000 synthetic images from [PsOCR, Table 4](https://arxiv.org/html/2505.10055v2). Both display WER and CER as percentages. The authors ran these experiments. Training data, test sets and normalization vary, so compare systems only within each table.
+
 ## Use the data
+
+After installing from this repository, use the Python client or browse the [static API manifest](docs/api/v1.json). Resolve the paths against its `base` field. The client returns a list of dictionaries. Omit `docs` to read the hosted indexes.
+
+```python
+from pashto_resources import search
+
+for record in search(docs="docs", category="dataset", task="asr"):
+    print(record["title"], record["url"])
+```
+
 
 [Full catalog](resources/catalog/resources.json) · [Technical JSON](https://musawer1214.github.io/pashto-language-resources/search/resources.json) · [Papers JSON](https://musawer1214.github.io/pashto-language-resources/papers/resources.json)
 
@@ -122,6 +138,8 @@ The catalog has both manual review and automation:
 More detail is in [docs/resource_cycle_runbook.md](docs/resource_cycle_runbook.md).
 
 ## Contributing
+
+Thanks to [Aziz0346](https://github.com/Musawer1214/pashto-language-resources/pull/71) for contributing the [1,000-word sample](https://zenodo.org/records/25469680) and [Pushto Dictionary](https://pushtodictionary.com/). CC BY 4.0 applies to the sample only. The full lexicon is proprietary.
 
 Start with one record. Check a missing license, add a Pashto search term or link a paper to its dataset. Include the original source in your issue or pull request. You can suggest a resource from your browser without installing Python.
 

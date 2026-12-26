@@ -2747,7 +2747,9 @@
       "source": "dataverse",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "speech"
+      ],
       "summary": "Introduction Multi-Language Conversational Telephone Speech 2011 – Central Asian was developed by the Linguistic Data Consortium (LDC) and is comprised of approximately 37 hours of telephone speech in three distinct language varieties of Ce",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2908,7 +2910,9 @@
       "source": "dataverse",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "speech"
+      ],
       "summary": "Abstract Introduction RATS Low Speech Density was developed by the Linguistic Data Consortium (LDC) and is comprised of approximately 87 hours of English, Levantine Arabic, Farsi, Pashto and Urdu speech and non-speech samples. The recording",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2970,7 +2974,9 @@
       "source": "dataverse",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "speech"
+      ],
       "summary": "Introduction RATS Speech Activity Detection was developed by the Linguistic Data Consortium (LDC) and is comprised of approximately 3,000 hours of Levantine Arabic, English, Farsi, Pashto, and Urdu conversational telephone speech with autom",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3227,7 +3233,9 @@
       "source": "github",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "typography"
+      ],
       "summary": "Extra Arabic fonts for Slackware Linux",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3295,7 +3303,9 @@
       "source": "datacite",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "Abstract German and Pashto are members of the Indo-European language family, yet they belong to different branches—Germanic and Indo-Iranian, respectively. Despite their geographical separation and independent development, both languages re",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3357,7 +3367,9 @@
       "source": "datacite",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "linguistics"
+      ],
       "summary": "Abstract Hindko is an important Indo-Aryan language spoken in northern Pakistan. Its relationship with neighboring languages such as Punjabi, Saraiki, Pahari, and Potohari has led to debate about whether Hindko should be considered a “mothe",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3388,7 +3400,9 @@
       "source": "datacite",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "speech"
+      ],
       "summary": "We introduce the Bilingual Pashtu Speech and Text Dataset (BPSTD) for low-resource language research. BPSTD is a bilingual speech-text dataset created to facilitate research in Pashto voice processing, speech recognition, and text-to-speech",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3486,7 +3500,9 @@
       "source": "datacite",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "llm"
+      ],
       "summary": "Recent advances in Large Language Models (LLMs) have shown remarkable capability and now sit at the center of this revolution, delivering strong performance across diverse Natural Language Processing (NLP) and multilingualism tasks. LLMs sh",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3615,7 +3631,9 @@
       "source": "huggingface",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "llm"
+      ],
       "license": "fair-noncommercial-research-license",
       "license_url": "https://huggingface.co/mradermacher/PakhtoVoice-Orpheus-60H-GGUF/blob/dd8939cc8db13c49c2bdfa3cb580fab3128e0cb1/README.md",
       "access_type": "open",
@@ -3771,7 +3789,9 @@
       "source": "huggingface",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "llm"
+      ],
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/spaces/junaid008/qehwa-pashto-llm/blob/93c7df99c879f8f61b26460af14469406f0d4872/README.md",
       "summary": "Candidate project app returned from Hugging Face Spaces Pashto search.",
@@ -3960,7 +3980,9 @@
       "source": "zenodo",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "speech"
+      ],
       "summary": "The dataset consists of ~35,000 audio clips spanning seven major Pakistani languages: Urdu, Punjabi, Pashto, Sindhi, Saraiki, Balochi, and Kashmiri. The dataset combines publicly available sources with manually collected data to address the",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
       "tasks": [],
@@ -4245,7 +4267,9 @@
       "source": "huggingface",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "llm"
+      ],
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/mradermacher/LFM2.5-2.6B-Pashto-Zi-b-GGUF/blob/b2695efd75efb6a95f499c74cf7183746e997a15/README.md",
       "access_type": "open",
@@ -4439,7 +4463,9 @@
       "source": "huggingface",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "llm"
+      ],
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/mradermacher/MiniCPM-V-4.7-1B-Pashto-Base-GGUF/blob/2706e2f9473f6ab681c13f5f4526d9dce3ad983f/README.md",
       "access_type": "open",
@@ -4504,6 +4530,7 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [
+        "speech",
         "tts"
       ],
       "access_type": "gated",

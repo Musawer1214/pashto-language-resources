@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "base": "https://musawer1214.github.io/pashto-language-resources/",
+  "resources": "search/resources.json",
+  "papers": "papers/resources.json",
+  "comparisons": "comparisons.json"
+}
