@@ -19,7 +19,7 @@ Previous slug:
 If slug changes again in future, update:
 
 - `docs/_config.yml` `baseurl`
-- Hardcoded URLs in `README.md`, `docs/index.md`, `docs/search/index.html`, and `docs/papers/index.html`
+- Hardcoded URLs in `README.md`, `docs/index.html`, `docs/search/index.html`, and `docs/papers/index.html`
 
 ## 2) GitHub About Section (Manual UI)
 

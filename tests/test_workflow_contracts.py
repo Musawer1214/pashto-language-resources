@@ -3,6 +3,16 @@ from pathlib import Path
 from scripts.generate_resource_views import CATEGORY_CONFIG, PAPERS_SEARCH_OUTPUT, TECHNICAL_SEARCH_OUTPUT
 
 
+def test_pages_serves_html_without_markdown_conversion():
+    docs = Path(__file__).resolve().parents[1] / "docs"
+    assert not (docs / "index.md").exists()
+    for folder in (docs, docs / "search", docs / "papers"):
+        html = (folder / "index.html").read_text(encoding="utf-8")
+        if html.startswith("---\n"):
+            html = html.split("---\n", 2)[2]
+        assert html.lstrip().lower().startswith("<!doctype html>")
+
+
 def test_resource_sync_workflow_tracks_generated_outputs() -> None:
     workflow = (
         Path(__file__).resolve().parents[1]
