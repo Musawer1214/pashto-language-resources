@@ -1,6 +1,6 @@
 {
   "generated_on": "2026-12-27T00:00:00Z",
-  "count": 181,
+  "count": 189,
   "resources": [
     {
       "id": "paper-s2-psocr-lmm-pashto",
@@ -5697,6 +5697,239 @@
       ],
       "evidence_text": "Matched by Pashto marker in paper title from arXiv query results.",
       "evidence_url": "http://arxiv.org/abs/2612.20675v1",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-s2-a-comparative-analysis-of-phonetic-representation-pashto-script-in-contrast-with",
+      "title": "A Comparative Analysis of Phonetic Representation: Pashto Script in Contrast with Farsi, Urdu, and Arabic",
+      "url": "https://doi.org/10.70436/nujah.v2i01.33",
+      "category": "paper",
+      "source": "other",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
+      "primary_use": "Explore Pashto linguistics",
+      "tasks": [
+        "linguistics"
+      ],
+      "tags": [
+        "pashto",
+        "paper"
+      ],
+      "evidence_text": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
+      "evidence_url": "https://doi.org/10.70436/nujah.v2i01.33",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-s2-a-study-of-the-syntactic-relationship-between-subject-and-verb-in-pashto",
+      "title": "A study of the syntactic relationship between subject and verb in Pashto",
+      "url": "https://doi.org/10.70436/nujah.v2i02.25",
+      "category": "paper",
+      "source": "other",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
+      "primary_use": "Explore Pashto linguistics",
+      "tasks": [
+        "linguistics"
+      ],
+      "tags": [
+        "pashto",
+        "paper"
+      ],
+      "evidence_text": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
+      "evidence_url": "https://doi.org/10.70436/nujah.v2i02.25",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-s2-an-analytical-study-of-emotions-and-feelings-in-the-poetry-of-several-contempora",
+      "title": "An Analytical Study of Emotions and Feelings in the Poetry of Several Contemporary Pashto Poets",
+      "url": "https://doi.org/10.64394/10.64394/njll.v3i1.82",
+      "category": "paper",
+      "source": "other",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
+      "primary_use": "Explore Pashto literature",
+      "tasks": [
+        "literature"
+      ],
+      "tags": [
+        "pashto",
+        "paper"
+      ],
+      "evidence_text": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
+      "evidence_url": "https://doi.org/10.64394/10.64394/njll.v3i1.82",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-s2-between-afghanistan-and-the-caucasus-historical-linguistic-connections-and-cultu",
+      "title": "Between Afghanistan and the Caucasus: Historical Linguistic Connections and Cultural Parallels between Pashto and Ossetic",
+      "url": "https://doi.org/10.69040/29794595.2026.01.01.03",
+      "category": "paper",
+      "source": "other",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
+      "primary_use": "Explore Pashto linguistics",
+      "tasks": [
+        "linguistics"
+      ],
+      "tags": [
+        "pashto",
+        "paper"
+      ],
+      "evidence_text": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
+      "evidence_url": "https://doi.org/10.69040/29794595.2026.01.01.03",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-s2-detection-of-hate-and-dehumanizing-speech-in-pashto-text-using-machine-learning-",
+      "title": "Detection of Hate and Dehumanizing Speech in Pashto Text Using Machine Learning Algorithms",
+      "url": "https://doi.org/10.62810/jns.v9i2.580",
+      "category": "paper",
+      "source": "other",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
+      "primary_use": "Explore Pashto speech",
+      "tasks": [
+        "speech"
+      ],
+      "tags": [
+        "pashto",
+        "paper"
+      ],
+      "evidence_text": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
+      "evidence_url": "https://doi.org/10.62810/jns.v9i2.580",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-s2-implementation-specific-performance-evaluation-and-security-strength-interpretat",
+      "title": "Implementation Specific Performance Evaluation and Security Strength Interpretation of Cryptographic Algorithms for a Selected Unicode-Encoded Pashto Text Sample",
+      "url": "https://doi.org/10.67314/harij.v2i1.24",
+      "category": "paper",
+      "source": "other",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
+      "primary_use": "Explore Pashto benchmarking",
+      "tasks": [
+        "benchmarking"
+      ],
+      "tags": [
+        "pashto",
+        "paper"
+      ],
+      "evidence_text": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
+      "evidence_url": "https://doi.org/10.67314/harij.v2i1.24",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-s2-multilevel-deep-feature-fusion-and-dimensionality-reduction-for-handwriting-base",
+      "title": "Multilevel Deep Feature Fusion and Dimensionality Reduction for Handwriting Based Gender Prediction Using EfficientNet-B0 and ResNet50: Evidence from Pashto Handwriting",
+      "url": "https://doi.org/10.17762/jidmis.v3.6528",
+      "category": "paper",
+      "source": "other",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
+      "primary_use": "Explore Pashto recognition",
+      "tasks": [
+        "recognition"
+      ],
+      "tags": [
+        "pashto",
+        "paper"
+      ],
+      "evidence_text": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
+      "evidence_url": "https://doi.org/10.17762/jidmis.v3.6528",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-s2-two-stage-handcrafted-feature-fusion-and-dimensionality-reduction-with-ensemble-",
+      "title": "Two-Stage Handcrafted Feature Fusion and Dimensionality Reduction with Ensemble Learning for Gender Prediction from Low-Resource Pashto Handwriting: A Multi-Resolution Benchmark",
+      "url": "https://doi.org/10.17762/jidmis.v3.6068",
+      "category": "paper",
+      "source": "other",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
+      "primary_use": "Explore Pashto recognition, benchmarking",
+      "tasks": [
+        "recognition",
+        "benchmarking"
+      ],
+      "tags": [
+        "pashto",
+        "paper"
+      ],
+      "evidence_text": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
+      "evidence_url": "https://doi.org/10.17762/jidmis.v3.6068",
       "markers": [
         "pashto"
       ],
