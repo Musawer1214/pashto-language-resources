@@ -1,6 +1,6 @@
 {
   "generated_on": "2026-12-27T00:00:00Z",
-  "count": 166,
+  "count": 179,
   "resources": [
     {
       "id": "dataset-google-fleurs",
@@ -5318,6 +5318,423 @@
       ],
       "evidence_text": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
       "evidence_url": "https://www.kaggle.com/datasets/karimnaimy/pashto-common-voice-26-0-preprocessed-subset",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-hf-dataset-tasal9-zamai-pashto-mega-dataset",
+      "title": "tasal9/ZamAI-Pashto-Mega-Dataset",
+      "url": "https://huggingface.co/datasets/tasal9/ZamAI-Pashto-Mega-Dataset",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/datasets/tasal9/ZamAI-Pashto-Mega-Dataset",
+      "access_type": "open",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto llm",
+      "tasks": [
+        "llm"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "evidence_url": "https://huggingface.co/datasets/tasal9/ZamAI-Pashto-Mega-Dataset",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-hf-model-cptn-maazff37-whisper-small-pashto",
+      "title": "Cptn-maazff37/whisper-small-Pashto__",
+      "url": "https://huggingface.co/Cptn-maazff37/whisper-small-Pashto__",
+      "category": "model",
+      "source": "huggingface",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/Cptn-maazff37/whisper-small-Pashto__",
+      "access_type": "open",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto asr",
+      "tasks": [
+        "asr"
+      ],
+      "tags": [
+        "pashto",
+        "model"
+      ],
+      "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "evidence_url": "https://huggingface.co/Cptn-maazff37/whisper-small-Pashto__",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-hf-model-mibarhim-whisper-small-pashto",
+      "title": "mibarhim/whisper-small-pashto",
+      "url": "https://huggingface.co/mibarhim/whisper-small-pashto",
+      "category": "model",
+      "source": "huggingface",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/mibarhim/whisper-small-pashto",
+      "access_type": "open",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto asr",
+      "tasks": [
+        "asr"
+      ],
+      "tags": [
+        "pashto",
+        "model"
+      ],
+      "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "evidence_url": "https://huggingface.co/mibarhim/whisper-small-pashto",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-hf-model-nassimjp-minicpm-v-4-7-1b-pashto-base-gguf",
+      "title": "nassimjp/MiniCPM-V-4.7-1B-Pashto-Base-GGUF",
+      "url": "https://huggingface.co/nassimjp/MiniCPM-V-4.7-1B-Pashto-Base-GGUF",
+      "category": "model",
+      "source": "huggingface",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/nassimjp/MiniCPM-V-4.7-1B-Pashto-Base-GGUF",
+      "access_type": "open",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto llm",
+      "tasks": [
+        "llm"
+      ],
+      "tags": [
+        "pashto",
+        "model"
+      ],
+      "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "evidence_url": "https://huggingface.co/nassimjp/MiniCPM-V-4.7-1B-Pashto-Base-GGUF",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-hf-dataset-ahmadsajid2026-pashto-engineering-dictionary",
+      "title": "Ahmadsajid2026/pashto-engineering-dictionary",
+      "url": "https://huggingface.co/datasets/Ahmadsajid2026/pashto-engineering-dictionary",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "mit",
+      "license_url": "https://huggingface.co/datasets/Ahmadsajid2026/pashto-engineering-dictionary",
+      "access_type": "open",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto dictionary",
+      "tasks": [
+        "dictionary"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "evidence_url": "https://huggingface.co/datasets/Ahmadsajid2026/pashto-engineering-dictionary",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-hf-dataset-junaid008-pak-pashto-roman",
+      "title": "junaid008/pak_pashto_roman",
+      "url": "https://huggingface.co/datasets/junaid008/pak_pashto_roman",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc-by-4.0",
+      "license_url": "https://huggingface.co/datasets/junaid008/pak_pashto_roman",
+      "access_type": "open",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto mt",
+      "tasks": [
+        "mt"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "evidence_url": "https://huggingface.co/datasets/junaid008/pak_pashto_roman",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-english-translation-showcase",
+      "title": "nassimjp/pashto-english-translation-showcase",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-english-translation-showcase",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc-by-4.0",
+      "license_url": "https://huggingface.co/datasets/nassimjp/pashto-english-translation-showcase",
+      "access_type": "open",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto translation",
+      "tasks": [
+        "translation"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "evidence_url": "https://huggingface.co/datasets/nassimjp/pashto-english-translation-showcase",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-legal-context-2k-raw-data",
+      "title": "nassimjp/Pashto-Legal-Context-2K-Raw-Data",
+      "url": "https://huggingface.co/datasets/nassimjp/Pashto-Legal-Context-2K-Raw-Data",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc-by-4.0",
+      "license_url": "https://huggingface.co/datasets/nassimjp/Pashto-Legal-Context-2K-Raw-Data",
+      "access_type": "open",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto llm",
+      "tasks": [
+        "llm"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "evidence_url": "https://huggingface.co/datasets/nassimjp/Pashto-Legal-Context-2K-Raw-Data",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-nepali-sft-4ways",
+      "title": "nassimjp/pashto-nepali-sft-4ways",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-nepali-sft-4ways",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc-by-4.0",
+      "license_url": "https://huggingface.co/datasets/nassimjp/pashto-nepali-sft-4ways",
+      "access_type": "open",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto llm, mt",
+      "tasks": [
+        "llm",
+        "mt"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "evidence_url": "https://huggingface.co/datasets/nassimjp/pashto-nepali-sft-4ways",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-thai-parallel-corpus",
+      "title": "nassimjp/pashto-thai-parallel-corpus",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-thai-parallel-corpus",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc-by-4.0",
+      "license_url": "https://huggingface.co/datasets/nassimjp/pashto-thai-parallel-corpus",
+      "access_type": "open",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto nlp",
+      "tasks": [
+        "nlp"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "evidence_url": "https://huggingface.co/datasets/nassimjp/pashto-thai-parallel-corpus",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-spanish-pashto-parallel-reverse-corpus",
+      "title": "nassimjp/spanish-pashto-parallel-reverse-corpus",
+      "url": "https://huggingface.co/datasets/nassimjp/spanish-pashto-parallel-reverse-corpus",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc-by-4.0",
+      "license_url": "https://huggingface.co/datasets/nassimjp/spanish-pashto-parallel-reverse-corpus",
+      "access_type": "open",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto nlp",
+      "tasks": [
+        "nlp"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "evidence_url": "https://huggingface.co/datasets/nassimjp/spanish-pashto-parallel-reverse-corpus",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-turkish-pashto-parallel-corpus",
+      "title": "nassimjp/turkish-pashto-parallel-corpus",
+      "url": "https://huggingface.co/datasets/nassimjp/turkish-pashto-parallel-corpus",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc-by-4.0",
+      "license_url": "https://huggingface.co/datasets/nassimjp/turkish-pashto-parallel-corpus",
+      "access_type": "open",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto nlp",
+      "tasks": [
+        "nlp"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "evidence_url": "https://huggingface.co/datasets/nassimjp/turkish-pashto-parallel-corpus",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-hf-model-muumair11-qehwa-pashto-llm-q4-k-m-gguf",
+      "title": "muumair11/Qehwa-Pashto-LLM-Q4_K_M-GGUF",
+      "url": "https://huggingface.co/muumair11/Qehwa-Pashto-LLM-Q4_K_M-GGUF",
+      "category": "model",
+      "source": "huggingface",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/muumair11/Qehwa-Pashto-LLM-Q4_K_M-GGUF",
+      "access_type": "open",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Explore Pashto llm",
+      "tasks": [
+        "llm"
+      ],
+      "tags": [
+        "pashto",
+        "model"
+      ],
+      "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "evidence_url": "https://huggingface.co/muumair11/Qehwa-Pashto-LLM-Q4_K_M-GGUF",
       "markers": [
         "pashto"
       ],
