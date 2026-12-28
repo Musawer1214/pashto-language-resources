@@ -9328,6 +9328,114 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/muumair11/Qehwa-Pashto-LLM-Q4_K_M-GGUF",
       "access_type": "open"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-friendly-pashto-ai-assistant-reasoning-dataset",
+      "title": "nassimjp/Friendly-Pashto-AI-Assistant-Reasoning-Dataset",
+      "url": "https://huggingface.co/datasets/nassimjp/Friendly-Pashto-AI-Assistant-Reasoning-Dataset",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Check the language split and sampling method for language modeling.",
+      "tasks": [
+        "llm"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "pashto_evidence": {
+        "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+        "evidence_url": "https://huggingface.co/datasets/nassimjp/Friendly-Pashto-AI-Assistant-Reasoning-Dataset",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/datasets/nassimjp/Friendly-Pashto-AI-Assistant-Reasoning-Dataset",
+      "access_type": "open"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-garzanda-abi-pashto-reasoning",
+      "title": "nassimjp/garzanda-abi-pashto-reasoning",
+      "url": "https://huggingface.co/datasets/nassimjp/garzanda-abi-pashto-reasoning",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Check the language split and sampling method for language modeling.",
+      "tasks": [
+        "llm"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "pashto_evidence": {
+        "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+        "evidence_url": "https://huggingface.co/datasets/nassimjp/garzanda-abi-pashto-reasoning",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/datasets/nassimjp/garzanda-abi-pashto-reasoning",
+      "access_type": "open"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-ai-gemma4-pollution-benchmark",
+      "title": "nassimjp/pashto-ai-gemma4-pollution-benchmark",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-ai-gemma4-pollution-benchmark",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Check the language split and sampling method for benchmarking.",
+      "tasks": [
+        "benchmarking"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "pashto_evidence": {
+        "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+        "evidence_url": "https://huggingface.co/datasets/nassimjp/pashto-ai-gemma4-pollution-benchmark",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/datasets/nassimjp/pashto-ai-gemma4-pollution-benchmark",
+      "access_type": "open"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-reasoning-plus",
+      "title": "nassimjp/pashto-reasoning-plus",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-reasoning-plus",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Check the language split and sampling method for language modeling.",
+      "tasks": [
+        "llm"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "pashto_evidence": {
+        "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+        "evidence_url": "https://huggingface.co/datasets/nassimjp/pashto-reasoning-plus",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/datasets/nassimjp/pashto-reasoning-plus",
+      "access_type": "open"
     }
   ]
 }
