@@ -5,13 +5,9 @@ Use this runbook when you want a repeatable, safe update process for Pashto reso
 ## 🤖 Daily Automation (Already Enabled)
 
 - Workflow: [../.github/workflows/resource_sync.yml](../.github/workflows/resource_sync.yml)
-- Schedule: every day at 04:00 UTC
-- Automation output:
-  - reviews existing resources for stale or low-signal entries
-  - updates [../resources/catalog/pending_candidates.json](../resources/catalog/pending_candidates.json)
-  - auto-promotes valid non-duplicate entries into [../resources/catalog/resources.json](../resources/catalog/resources.json)
-  - regenerates views and search payloads
-  - opens a review PR
+- Schedule at 04:17 UTC with a catch-up check at 12:17 UTC.
+- Daily runs publish validated additions, updated search indexes and the [health report](health.json) directly to main after validation. The manual review path uses a separate pending feed and pull request.
+- See [automation details](resource_automation.md) for retry rules and publisher checks.
 
 ## 🧭 Manual Run (One Command)
 

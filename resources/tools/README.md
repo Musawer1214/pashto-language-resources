@@ -6,7 +6,7 @@ _Tip: check the linked evidence and original terms before reuse. Inclusion can b
 
 | Resource | Link | Pashto Evidence | Primary Use |
 |---|---|---|---|
-| ihanif/pashto-tokenizer | [huggingface](https://huggingface.co/ihanif/pashto-tokenizer) | [Pashto language tag and category-specific files verified on Hugging Face. (`pashto`)](https://huggingface.co/ihanif/pashto-tokenizer) | Explore Pashto nlp |
+| ihanif/pashto-tokenizer | [huggingface](https://huggingface.co/ihanif/pashto-tokenizer) | [Pashto language tag and category-specific files verified on Hugging Face. (`pashto`)](https://huggingface.co/ihanif/pashto-tokenizer) | Check installation and supported inputs for text processing. |
 
 ## 🛠️ Maintenance
 - Source of truth: [../catalog/resources.json](../catalog/resources.json)

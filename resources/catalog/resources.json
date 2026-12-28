@@ -1,6 +1,6 @@
 {
   "version": "1.1.1",
-  "updated_on": "2026-12-27",
+  "updated_on": "2026-12-28",
   "resources": [
     {
       "id": "dataset-google-fleurs",
@@ -1237,7 +1237,9 @@
         "project",
         "github",
         "demo"
-      ]
+      ],
+      "license": "mit",
+      "license_url": "https://github.com/Fazlullahmamond/Pashto-Typing"
     },
     {
       "id": "paper-s2-benchmarking-whisper-for-low-resource-speech-recognition-an-n-shot-evaluation-on-pashto-pu",
@@ -1246,7 +1248,7 @@
       "category": "paper",
       "source": "other",
       "status": "verified",
-      "summary": "Pashto language technology paper discovered from other for research reference.",
+      "summary": "Paper on semanticscholar.org. Tasks — speech recognition, machine translation.",
       "primary_use": "Pashto research reference for methods and benchmarking",
       "tasks": [
         "asr",
@@ -1274,7 +1276,7 @@
       "category": "paper",
       "source": "other",
       "status": "verified",
-      "summary": "Pashto language technology paper discovered from other for research reference.",
+      "summary": "Paper on semanticscholar.org. Tasks — optical character recognition.",
       "primary_use": "Pashto research reference for methods and benchmarking",
       "tasks": [
         "ocr"
@@ -1300,7 +1302,7 @@
       "category": "paper",
       "source": "other",
       "status": "verified",
-      "summary": "Pashto language technology paper discovered from other for research reference.",
+      "summary": "Paper on semanticscholar.org. Tasks — text processing.",
       "primary_use": "Pashto research reference for methods and benchmarking",
       "tasks": [
         "nlp"
@@ -1326,7 +1328,7 @@
       "category": "paper",
       "source": "other",
       "status": "verified",
-      "summary": "Pashto language technology paper discovered from other for research reference.",
+      "summary": "Paper on semanticscholar.org. Tasks — text processing.",
       "primary_use": "Pashto research reference for methods and benchmarking",
       "tasks": [
         "nlp"
@@ -1352,7 +1354,7 @@
       "category": "paper",
       "source": "other",
       "status": "verified",
-      "summary": "Pashto language technology paper discovered from other for research reference.",
+      "summary": "Paper on semanticscholar.org. Tasks — text processing.",
       "primary_use": "Pashto research reference for methods and benchmarking",
       "tasks": [
         "nlp"
@@ -1378,7 +1380,7 @@
       "category": "paper",
       "source": "arxiv",
       "status": "verified",
-      "summary": "Pashto language technology paper discovered from arxiv for research reference.",
+      "summary": "Paper on arxiv.org. Tasks — text processing.",
       "primary_use": "Pashto research reference for methods and benchmarking",
       "tasks": [
         "nlp"
@@ -1404,7 +1406,7 @@
       "category": "paper",
       "source": "arxiv",
       "status": "verified",
-      "summary": "Pashto language technology paper discovered from arxiv for research reference.",
+      "summary": "Paper on arxiv.org. Tasks — optical character recognition.",
       "primary_use": "Pashto research reference for methods and benchmarking",
       "tasks": [
         "ocr"
@@ -1741,7 +1743,7 @@
       "category": "paper",
       "source": "other",
       "status": "verified",
-      "summary": "Pashto language technology paper discovered from other for research reference.",
+      "summary": "Paper on semanticscholar.org. Tasks — text processing.",
       "primary_use": "Pashto research reference for methods and benchmarking",
       "tasks": [
         "nlp"
@@ -2581,7 +2583,7 @@
       "source": "zenodo",
       "status": "verified",
       "summary": "Candidate resource returned from Zenodo search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Check the language split and sampling method for possible relevance to dictionary lookup.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
@@ -2595,7 +2597,9 @@
         "candidate",
         "dataset",
         "zenodo"
-      ]
+      ],
+      "license": "cc-by-4.0",
+      "license_url": "https://zenodo.org/records/17487678"
     },
     {
       "id": "candidate-s2-pushto-pakhto-nasar-kay-da-matbooa-tarjumo-yova-tanqeedi-mutala-jaiza",
@@ -2627,8 +2631,8 @@
       "category": "paper",
       "source": "other",
       "status": "verified",
-      "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on semanticscholar.org. Title suggests — dictionary lookup.",
+      "primary_use": "Consult the paper and its references for possible relevance to dictionary lookup.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -2650,8 +2654,8 @@
       "category": "paper",
       "source": "other",
       "status": "verified",
-      "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on semanticscholar.org. Title suggests — dictionary lookup.",
+      "primary_use": "Consult the paper and its references for possible relevance to dictionary lookup.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -2673,8 +2677,8 @@
       "category": "paper",
       "source": "other",
       "status": "verified",
-      "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on semanticscholar.org. Title suggests — linguistics.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -2696,8 +2700,8 @@
       "category": "paper",
       "source": "openalex",
       "status": "verified",
-      "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on openalex.org. Title suggests — lexicography.",
+      "primary_use": "Consult the paper and its references for possible relevance to lexicography.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in title from OpenAlex works search.",
@@ -2720,8 +2724,8 @@
       "category": "paper",
       "source": "openalex",
       "status": "verified",
-      "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on wals.info. Title suggests — linguistics.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in title from OpenAlex works search.",
@@ -2745,7 +2749,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Candidate project app returned from Hugging Face Spaces Pashto search.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Inspect the project documentation and examples for possible relevance to speech recognition.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face Spaces search.",
@@ -2769,7 +2773,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Candidate project app returned from Hugging Face Spaces Pashto search.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Inspect the project documentation and examples for possible relevance to speech recognition.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face Spaces search.",
@@ -2858,7 +2862,9 @@
         "candidate",
         "dataset",
         "zenodo"
-      ]
+      ],
+      "license": "cc-by-4.0",
+      "license_url": "https://zenodo.org/records/15010591"
     },
     {
       "id": "candidate-zenodo-paper-critical-study-of-the-travelogues-of-dr-altaf-yousafzai-in-the-context-of-thaila",
@@ -2892,7 +2898,7 @@
       "source": "zenodo",
       "status": "verified",
       "summary": "Pashto folk literature represents various social realities through poetic expressions, with Landai being a crucial form. This article explores the representation of women’s grief and protest in Pashto Landai. Through qualitative and analyti",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
@@ -2963,7 +2969,7 @@
       "category": "project",
       "source": "datacite",
       "status": "verified",
-      "summary": "Candidate record returned from DataCite DOI search for Pashto.",
+      "summary": "Project on zenodo.org. License — cc-by-4.0.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
       "pashto_evidence": {
@@ -2978,7 +2984,9 @@
         "candidate",
         "project",
         "datacite"
-      ]
+      ],
+      "license": "cc-by-4.0",
+      "license_url": "https://zenodo.org/doi/10.5281/zenodo.18325729"
     },
     {
       "id": "candidate-datacite-paper-editorial-note-dari",
@@ -3060,7 +3068,7 @@
       "source": "zenodo",
       "status": "verified",
       "summary": "Abstract : This paper introduces foundational text preprocessing strategies designed for the Pashto language, focusing on linguistic structure, educational adaptation, and syntactic modeling. Given Pashto's complex morphology, diverse diale",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
@@ -3084,7 +3092,7 @@
       "source": "zenodo",
       "status": "verified",
       "summary": "An individual's language style may undergo changes based on factors such as the topic of conversation, the passage of time, the interlocutors involved, and the social context or setting of the conversation. During this shift in speech style",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to speech data.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
@@ -3180,7 +3188,7 @@
       "source": "datacite",
       "status": "verified",
       "summary": "Recent advances in Large Language Models (LLMs) have shown remarkable capability and now sit at the center of this revolution, delivering strong performance across diverse Natural Language Processing (NLP) and multilingualism tasks. LLMs sh",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to language modeling.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
@@ -3279,7 +3287,7 @@
       "source": "datacite",
       "status": "verified",
       "summary": "Large Language Models (LLMs) increasingly shape public discourse, yet most evaluations of political and economic bias have focused on high-resource, Western languages and contexts. This leaves critical blind spots in low-resource, multiling",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to language modeling.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
@@ -3303,7 +3311,7 @@
       "source": "datacite",
       "status": "verified",
       "summary": "Large, openly licensed speech datasets are essential for building automatic speech recognition (ASR) systems, yet many widely spoken languages remain underrepresented in public resources. Pashto, spoken by more than 60 million people, has h",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to speech data.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
@@ -3327,7 +3335,7 @@
       "source": "crossref",
       "status": "verified",
       "summary": "The purpose of the present study was to analyze gemination in Pashto. For this purpose, first, data was collected generally from elder native speakers who speak the Yousafzai dialect. The collected data then was verified and discussed sever",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in title from Crossref search.",
@@ -3402,7 +3410,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Candidate project app returned from Hugging Face Spaces Pashto search.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Inspect the project documentation and examples for possible relevance to speech recognition.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face Spaces search.",
@@ -3443,7 +3451,9 @@
         "addon",
         "arabic",
         "beautify"
-      ]
+      ],
+      "license": "gpl-3.0",
+      "license_url": "https://github.com/IhyaCommunity/Khushkhat-Extension"
     },
     {
       "id": "candidate-zenodo-paper-is-the-pushto-a-semitic-language",
@@ -3476,8 +3486,8 @@
       "category": "paper",
       "source": "openalex",
       "status": "verified",
-      "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on doi.org. Title suggests — handwriting recognition.",
+      "primary_use": "Consult the paper and its references for possible relevance to handwriting recognition.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in title from OpenAlex works search.",
@@ -3569,7 +3579,9 @@
         "arabic",
         "dari",
         "diacritics"
-      ]
+      ],
+      "license": "mit",
+      "license_url": "https://github.com/LGUG2Z/tashkil"
     },
     {
       "id": "candidate-gh-project-mastermoo-pashto-quran",
@@ -3605,7 +3617,7 @@
       "source": "zenodo",
       "status": "verified",
       "summary": "Candidate resource returned from Zenodo search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
@@ -3629,7 +3641,7 @@
       "source": "github",
       "status": "verified",
       "summary": "Text-to-image conversion (OCR) for Pashto and Chinese, with a view towards comprehensive, multi-lingual OCR",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Inspect the implementation and dependencies for possible relevance to optical character recognition.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Repository metadata (name/description/topics) includes Pashto markers.",
@@ -3656,7 +3668,7 @@
       "source": "dataverse",
       "status": "verified",
       "summary": "Introduction Multi-Language Conversational Telephone Speech 2011 – Central Asian was developed by the Linguistic Data Consortium (LDC) and is comprised of approximately 37 hours of telephone speech in three distinct language varieties of Ce",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Check the language split and sampling method for possible relevance to speech data.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Dataverse metadata includes Pashto markers in dataset title or description.",
@@ -3707,7 +3719,7 @@
       "source": "datacite",
       "status": "verified",
       "summary": "NAVOIY-TERRA v1.0 is the first open-access computational corpus of Alisher Navoi's (1441-1501) literary works, featuring fractal semantic annotations and a nine-language Plural-Lingual Translation (PLT) layer. Contents: 26 authentic texts i",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Check the language split and sampling method for possible relevance to text processing.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
@@ -3731,7 +3743,7 @@
       "source": "zenodo",
       "status": "verified",
       "summary": "In this paper, we explore negation in Pashto – an Eastern Iranian language spoken mainly in Pakistan and Afghanistan. Based on the Yousafzai dialect of Pashto, with the questionnaire provided by the editors as our main instrument, we invest",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
@@ -3754,8 +3766,8 @@
       "category": "paper",
       "source": "other",
       "status": "verified",
-      "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on semanticscholar.org. Title suggests — literature.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -3828,8 +3840,8 @@
       "category": "paper",
       "source": "openalex",
       "status": "verified",
-      "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on nbn-resolving.de. Title suggests — linguistics.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in title from OpenAlex works search.",
@@ -3852,8 +3864,8 @@
       "category": "paper",
       "source": "other",
       "status": "verified",
-      "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on semanticscholar.org. Title suggests — dictionary lookup.",
+      "primary_use": "Consult the paper and its references for possible relevance to dictionary lookup.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -3875,8 +3887,8 @@
       "category": "paper",
       "source": "crossref",
       "status": "verified",
-      "summary": "Candidate paper returned from Crossref search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on doi.org. Title suggests — handwriting recognition.",
+      "primary_use": "Consult the paper and its references for possible relevance to handwriting recognition.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in title from Crossref search.",
@@ -3924,7 +3936,7 @@
       "source": "other",
       "status": "verified",
       "summary": "The present study sheds light on Pashto or Pakhto Poetry and Militancy in Khyber Pakhtunkhwa after 9/11. The fieldwork for this study was conducted in the Peshawar district of Khyber Pakhtunkhwa, Pakistan, from December 2020 to April 2021.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -3946,8 +3958,8 @@
       "category": "paper",
       "source": "crossref",
       "status": "verified",
-      "summary": "Candidate paper returned from Crossref search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on doi.org. Title suggests — literature.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in title from Crossref search.",
@@ -3971,7 +3983,7 @@
       "source": "crossref",
       "status": "verified",
       "summary": "In , and since, the nineteenth century a more than passing interest inPashto verse, both literary and popular, has been shown in Europe, as thefollowing titles (not to mention a number of chrestomathies) testify:",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in title from Crossref search.",
@@ -4042,7 +4054,7 @@
       "source": "zenodo",
       "status": "verified",
       "summary": "This article studies the theme of death in the works of two poets for whom death is the most resonant, mysterious, moving and fascinating of all possible poetic themes that is connected to an awareness of human finitude: Ghani khan and Emil",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
@@ -4066,7 +4078,7 @@
       "source": "dataverse",
       "status": "verified",
       "summary": "RATS Language Identification was developed by the Linguistic Data Consortium (LDC) and is comprised of approximately 5,400 hours of Levantine Arabic, Farsi, Dari, Pashto and Urdu conversational telephone speech with annotation of speech seg",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Check the language split and sampling method for possible relevance to text processing.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Dataverse metadata includes Pashto markers in dataset title or description.",
@@ -4090,7 +4102,7 @@
       "source": "dataverse",
       "status": "verified",
       "summary": "Abstract Introduction RATS Low Speech Density was developed by the Linguistic Data Consortium (LDC) and is comprised of approximately 87 hours of English, Levantine Arabic, Farsi, Pashto and Urdu speech and non-speech samples. The recording",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Check the language split and sampling method for possible relevance to speech data.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Dataverse metadata includes Pashto markers in dataset title or description.",
@@ -4138,7 +4150,7 @@
       "source": "dataverse",
       "status": "verified",
       "summary": "Introduction RATS Speech Activity Detection was developed by the Linguistic Data Consortium (LDC) and is comprised of approximately 3,000 hours of Levantine Arabic, English, Farsi, Pashto, and Urdu conversational telephone speech with autom",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Check the language split and sampling method for possible relevance to speech data.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Dataverse metadata includes Pashto markers in dataset title or description.",
@@ -4161,8 +4173,8 @@
       "category": "paper",
       "source": "openalex",
       "status": "verified",
-      "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on doi.org. Title suggests — linguistics.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in title from OpenAlex works search.",
@@ -4203,7 +4215,9 @@
         "arabic",
         "balochi",
         "brahui"
-      ]
+      ],
+      "license": "mit",
+      "license_url": "https://github.com/sinaahmadi/PersoArabicLID"
     },
     {
       "id": "candidate-zenodo-paper-some-remarks-on-the-origin-of-the-afgh-n-people-and-dialect-and-on-the-connexion",
@@ -4213,7 +4227,7 @@
       "source": "zenodo",
       "status": "verified",
       "summary": "(Uploaded by Plazi from the Biodiversity Heritage Library) No abstract provided.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
@@ -4284,8 +4298,8 @@
       "category": "paper",
       "source": "openalex",
       "status": "verified",
-      "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on doi.org. Title suggests — optical character recognition.",
+      "primary_use": "Consult the paper and its references for possible relevance to optical character recognition.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in title from OpenAlex works search.",
@@ -4308,8 +4322,8 @@
       "category": "paper",
       "source": "openalex",
       "status": "verified",
-      "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on hdl.handle.net. Title suggests — linguistics.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in title from OpenAlex works search.",
@@ -4442,7 +4456,9 @@
         "candidate",
         "dataset",
         "zenodo"
-      ]
+      ],
+      "license": "cc-by-4.0",
+      "license_url": "https://zenodo.org/records/15041544"
     },
     {
       "id": "candidate-zenodo-paper-resource",
@@ -4476,7 +4492,7 @@
       "source": "other",
       "status": "verified",
       "summary": "This study conducts a comparative analysis of Pashto ghazals and English sonnets in 17th century  to explore their unique structures, themes, and cultural significance. Utilizing descriptive and comparative methods, the study examines how t",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -4499,7 +4515,7 @@
       "source": "other",
       "status": "verified",
       "summary": "Pashto, an ancient language written in Perso-Arabic script, is predominantly spoken in Pakistan's Khyber Pakhtunkhwa Province and Afghanistan. Despite its wide usage, more research is needed on the consonantal sounds of the Khattak dialect.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -4546,7 +4562,7 @@
       "source": "other",
       "status": "verified",
       "summary": "This research explores the syntactic and pragmatic aspects that condition word order flexibility in Pashto and English, comparing how the two languages communicate emphasis, focus, and topicalization. This paper compares the flexibility of",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -4569,7 +4585,7 @@
       "source": "other",
       "status": "verified",
       "summary": "As other ancient languages of the world, Pashto is one of them having  rich folkloric literature. One of the most important part of this literature is proverbs, which makes a special part of history of this language. These proverbs shows  d",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -4639,7 +4655,7 @@
       "source": "other",
       "status": "verified",
       "summary": "In Pashto, adjectives align with nouns in terms of number, gender, and case, which distinguishthem from adjectives in Modern Persian-Dari. In both Old and Modern Persian, unlike in Pashto, adjectives are divided into two categories: attribu",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -4662,7 +4678,7 @@
       "source": "other",
       "status": "verified",
       "summary": "Introduction: The phonological systems of a first language (L1) can fundamentally constrain the acquisition of a second language (L2), particularly in speech sound perception and production. In Pashto-English bilinguals, the absence of the",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -4733,8 +4749,8 @@
       "category": "paper",
       "source": "other",
       "status": "verified",
-      "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on semanticscholar.org. Title suggests — literature.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -4757,7 +4773,7 @@
       "source": "other",
       "status": "verified",
       "summary": "Computer vision (CV) is a subfield of computer science that enables machines to perceive, interpret, and understand visual data. It combines image processing, analysis, and machine learning to extract meaningful insights from images and vid",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to handwriting recognition.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -4805,8 +4821,8 @@
       "category": "model",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Model on huggingface.co. Tasks — text processing. License — mit.",
+      "primary_use": "Check the model card and evaluation results for text processing.",
       "tasks": [
         "nlp"
       ],
@@ -4856,7 +4872,7 @@
       "category": "project",
       "source": "datacite",
       "status": "verified",
-      "summary": "Candidate record returned from DataCite DOI search for Pashto.",
+      "summary": "Project on zenodo.org. License — cc-by-4.0.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
       "pashto_evidence": {
@@ -4871,7 +4887,9 @@
         "candidate",
         "project",
         "datacite"
-      ]
+      ],
+      "license": "cc-by-4.0",
+      "license_url": "https://zenodo.org/doi/10.5281/zenodo.18324878"
     },
     {
       "id": "candidate-openalex-isolated-handwritten-pashto-character-recognition-using-a-i-k-i-nn-classificatio",
@@ -4880,8 +4898,8 @@
       "category": "paper",
       "source": "openalex",
       "status": "verified",
-      "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on doi.org. Title suggests — handwriting recognition.",
+      "primary_use": "Consult the paper and its references for possible relevance to handwriting recognition.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in title from OpenAlex works search.",
@@ -4929,7 +4947,7 @@
       "source": "github",
       "status": "verified",
       "summary": "Extra Arabic fonts for Slackware Linux",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Inspect the project documentation and examples for possible relevance to typography.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Repository metadata (name/description/topics) includes Pashto markers.",
@@ -5126,8 +5144,8 @@
       "category": "paper",
       "source": "other",
       "status": "verified",
-      "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on semanticscholar.org. Title suggests — linguistics.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -5173,7 +5191,7 @@
       "source": "other",
       "status": "verified",
       "summary": "The role of early literary biographies in the ancient history of Pashto literature is a significant and fundamental subject, as these biographies have transmitted to us the thoughts, styles, and contributions of early poets, writers, and Su",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -5196,7 +5214,7 @@
       "source": "other",
       "status": "verified",
       "summary": "Literature is the mirror of society. The purpose of this article was to review the achievements and literary services of the Roshani Movement, in order to use their positive points in the development of Pashto language and literature. The r",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -5266,7 +5284,7 @@
       "source": "other",
       "status": "verified",
       "summary": "Pashto proverbs are a significant genre in the Pashto folklore and communication. The proverbs play an important role in framing the social cognition of the Pashtun community. Few past studies have been carried out on the various social asp",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -5289,7 +5307,7 @@
       "source": "other",
       "status": "verified",
       "summary": "This research investigates the influence of Pashto as a mother tongue on the acquisition of English as a second language among Pashto-speaking learners. A wide-scale investigation of several dimensions across phonology grammar and lexicon d",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics, lexicography.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -5358,7 +5376,7 @@
       "source": "other",
       "status": "verified",
       "summary": "The purpose of the present study was to analyze gemination in Pashto. For this purpose, first, data was collected generally from elder native speakers who speak the Yousafzai dialect. The collected data then was verified and discussed sever",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -5427,7 +5445,7 @@
       "source": "other",
       "status": "verified",
       "summary": "This study examines the portrayal of women in Pashto songs, with a specific focus on how it reflects and reinforces the gender roles within Pashtun society. Recognising the cultural importance of Pashto music, the research explores how lyri",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -5450,7 +5468,7 @@
       "source": "other",
       "status": "verified",
       "summary": "Mashal is an important figure in Pashto journalistic literature . This article sheds light on the field of interviews of  mashal magazine . An interview is a process of sitting with a personality and asking them questions directly, related",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -5473,7 +5491,7 @@
       "source": "other",
       "status": "verified",
       "summary": "This study explores the motif of insomnia in Pashto tappa as a culturally embedded literary symptom that reflects emotional, social, and existential tensions in Pashtun life. Drawing on a qualitative content analysis of a purposive corpus o",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -5519,7 +5537,7 @@
       "source": "zenodo",
       "status": "verified",
       "summary": "Abstract German and Pashto are members of the Indo-European language family, yet they belong to different branches—Germanic and Indo-Iranian, respectively. Despite their geographical separation and independent development, both languages re",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
@@ -5543,7 +5561,7 @@
       "source": "datacite",
       "status": "verified",
       "summary": "Abstract German and Pashto are members of the Indo-European language family, yet they belong to different branches—Germanic and Indo-Iranian, respectively. Despite their geographical separation and independent development, both languages re",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Inspect the project documentation and examples for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
@@ -5661,7 +5679,7 @@
       "source": "zenodo",
       "status": "verified",
       "summary": "Abstract Hindko is a northwestern Indo-Aryan language spoken primarily in Pakistan, especially in Khyber Pakhtunkhwa, northern Punjab, and Azad Jammu and Kashmir. It belongs to the Lahnda subgroup and shares linguistic similarities with Pun",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
@@ -5685,7 +5703,7 @@
       "source": "other",
       "status": "verified",
       "summary": "The paper explores the compelling nature of Pashto poetry as a weapon of resistance in the War on Terror, how it has been used to reveal Pashtun identity, political protest, and cultural strength. With military activities dismantling the Pa",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -5707,8 +5725,8 @@
       "category": "paper",
       "source": "other",
       "status": "verified",
-      "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on semanticscholar.org. Title suggests — dictionary lookup.",
+      "primary_use": "Consult the paper and its references for possible relevance to dictionary lookup.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -5961,8 +5979,8 @@
       "category": "paper",
       "source": "other",
       "status": "verified",
-      "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on semanticscholar.org. Title suggests — literature.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -5984,8 +6002,8 @@
       "category": "paper",
       "source": "other",
       "status": "verified",
-      "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on semanticscholar.org. Title suggests — literature.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -6008,7 +6026,7 @@
       "source": "datacite",
       "status": "verified",
       "summary": "Abstract Hindko is an important Indo-Aryan language spoken in northern Pakistan. Its relationship with neighboring languages such as Punjabi, Saraiki, Pahari, and Potohari has led to debate about whether Hindko should be considered a “mothe",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Inspect the project documentation and examples for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
@@ -6032,7 +6050,7 @@
       "source": "other",
       "status": "verified",
       "summary": "Child marriage is a major concern we read in Pashto poetry. They believe fewer financial resources left people in desperate need to survive, and it has caused both girls and boys to pay the price. Poor parents give away their girls to wealt",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -6055,7 +6073,7 @@
       "source": "zenodo",
       "status": "verified",
       "summary": "Candidate resource returned from Zenodo search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
@@ -6078,8 +6096,8 @@
       "category": "paper",
       "source": "datacite",
       "status": "verified",
-      "summary": "Candidate record returned from DataCite DOI search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on zenodo.org. Title suggests — linguistics.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
@@ -6102,8 +6120,8 @@
       "category": "paper",
       "source": "datacite",
       "status": "verified",
-      "summary": "Candidate record returned from DataCite DOI search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on zenodo.org. Title suggests — linguistics.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
@@ -6127,7 +6145,7 @@
       "source": "other",
       "status": "verified",
       "summary": "Coreference resolution is an important problem in fields such as natural language understanding, natural language generation, named entity recognition, text summarization, and anaphora resolution. Determining whether or not two proper nouns",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to text processing.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -6150,7 +6168,7 @@
       "source": "other",
       "status": "verified",
       "summary": "Machine Translation (MT) has advanced rapidly with the emergence of neural and AI- powered systems, yet translating culturally embedded figurative language particularly proverbs continue to pose significant challenges, especially in low-res",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature, translation.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -6196,7 +6214,7 @@
       "source": "other",
       "status": "verified",
       "summary": "Pashto poetry, a rich tradition dating back to the 8th century, has been a cornerstone of cultural and literary heritage in the region. However, Pashto remains a low-resource language in computational linguistics, with limited annotated dat",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -6265,34 +6283,11 @@
       "source": "other",
       "status": "verified",
       "summary": "Abdul Ghani Khan is a revered poet of Pashto, but he is widely unknown to both Pashto and non-Pashto readers in Pakistan. This study is an attempt to introduce Ghani Khan as a poet to Pashto and non-Pashto readers both nationally and intern",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics, literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
         "evidence_url": "https://www.semanticscholar.org/paper/ef7cfec2968a8b06a772533cd507fea153999a10",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "paper"
-      ]
-    },
-    {
-      "id": "candidate-s2-design-and-implementation-for-sip-based-pushto-talk-services-over-802-11-network",
-      "title": "Design and Implementation for SIP-based Pushto-Talk Services over 802 . 11 Networks",
-      "url": "https://www.semanticscholar.org/paper/7fd98a22fd3e31db1ca6107d2b35e97cebf6ac8d",
-      "category": "paper",
-      "source": "other",
-      "status": "verified",
-      "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
-        "evidence_url": "https://www.semanticscholar.org/paper/7fd98a22fd3e31db1ca6107d2b35e97cebf6ac8d",
         "markers": [
           "pashto"
         ]
@@ -6310,58 +6305,12 @@
       "category": "paper",
       "source": "other",
       "status": "verified",
-      "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on semanticscholar.org. Title suggests — dictionary lookup.",
+      "primary_use": "Consult the paper and its references for possible relevance to dictionary lookup.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
         "evidence_url": "https://www.semanticscholar.org/paper/b1fc6fef2a2632cf0c32ab7ef7c456c6917901e8",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "paper"
-      ]
-    },
-    {
-      "id": "candidate-s2-gazebosim-pushto-talk-microphone-google-chrome-client-npceditor-google-asr-autom",
-      "title": "GazeboSim Pushto-Talk Microphone Google Chrome Client NPCEditor Google ASR Automated Robot Navigator Jackal Simulator Environment Simulator Commander Display Map & Pose Photo Utterances ros 2 vhmsg",
-      "url": "https://www.semanticscholar.org/paper/f8c4a1719400a5701e1428683fddd5a258350177",
-      "category": "paper",
-      "source": "other",
-      "status": "verified",
-      "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
-        "evidence_url": "https://www.semanticscholar.org/paper/f8c4a1719400a5701e1428683fddd5a258350177",
-        "markers": [
-          "pashto"
-        ]
-      },
-      "tags": [
-        "pashto",
-        "candidate",
-        "paper"
-      ]
-    },
-    {
-      "id": "candidate-s2-performance-estimation-of-a-sip-based-pushto-talk-service-for-3-g-networks",
-      "title": "Performance Estimation of a SIP based Pushto-Talk Service for 3 G Networks",
-      "url": "https://www.semanticscholar.org/paper/7281f1eaa17138962a562201c446c02d8b1e93a1",
-      "category": "paper",
-      "source": "other",
-      "status": "verified",
-      "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
-      "tasks": [],
-      "pashto_evidence": {
-        "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
-        "evidence_url": "https://www.semanticscholar.org/paper/7281f1eaa17138962a562201c446c02d8b1e93a1",
         "markers": [
           "pashto"
         ]
@@ -6379,8 +6328,8 @@
       "category": "paper",
       "source": "other",
       "status": "verified",
-      "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on semanticscholar.org. Title suggests — literature.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -6403,7 +6352,7 @@
       "source": "other",
       "status": "verified",
       "summary": "The translation of figurative language especially metaphors, idioms, and proverbs poses significant challenges for translators working between culturally distant languages such as English and Pashto. This study investigates the linguistic a",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics, literature, translation.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -6473,7 +6422,7 @@
       "source": "datacite",
       "status": "verified",
       "summary": "We introduce the Bilingual Pashtu Speech and Text Dataset (BPSTD) for low-resource language research. BPSTD is a bilingual speech-text dataset created to facilitate research in Pashto voice processing, speech recognition, and text-to-speech",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Check the language split and sampling method for possible relevance to speech data.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
@@ -6591,8 +6540,8 @@
       "category": "paper",
       "source": "openalex",
       "status": "verified",
-      "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Paper on doi.org. Title suggests — linguistics.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in title from OpenAlex works search.",
@@ -6663,8 +6612,8 @@
       "category": "model",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Model on huggingface.co. Tasks — language modeling. License — apache-2.0.",
+      "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -6692,7 +6641,7 @@
       "source": "datacite",
       "status": "verified",
       "summary": "Afghanistan's protracted displacement crisis has produced millions of long-term refugees in Pakistan, many of whom now face forced repatriation under the government's Illegal Foreigners' Repatriation Plan announced in October 2023. While ex",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to sentiment analysis.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
@@ -6836,7 +6785,7 @@
       "source": "datacite",
       "status": "verified",
       "summary": "We present PashtoCorp, a 1.25-billion-word corpus for Pashto, a language spoken by 60 million people that remains severely underrepresented in NLP. The corpus is assembled from 39 sources spanning seven HuggingFace datasets and 32 purpose-b",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to text processing.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
@@ -6860,7 +6809,7 @@
       "source": "arxiv",
       "status": "verified",
       "summary": "We present PashtoCorp, a 1.25-billion-word corpus for Pashto, a language spoken by 60 million people that remains severely underrepresented in NLP. The corpus is assembled from 39 sources spanning seven HuggingFace datasets and 32 purpose-b",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to text processing.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto marker in paper title from arXiv query results.",
@@ -6883,7 +6832,7 @@
       "source": "other",
       "status": "verified",
       "summary": "Pashto, a major language in Afghanistan and Pakistan, faces persistent orthographic inconsistencies regarding the dual graphemes Yā (\"ی\", U+06CC and \"ې\", U+06D0). These graphemes represent distinct phonological and morphological functions b",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by explicit Pashto marker in paper title from Semantic Scholar search.",
@@ -6929,7 +6878,7 @@
       "source": "datacite",
       "status": "verified",
       "summary": "Recent advances in Large Language Models (LLMs) have shown remarkable capability and now sit at the center of this revolution, delivering strong performance across diverse Natural Language Processing (NLP) and multilingualism tasks. LLMs sh",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Inspect the project documentation and examples for possible relevance to language modeling.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "DataCite metadata includes Pashto markers in title or description.",
@@ -6952,8 +6901,8 @@
       "category": "model",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Tasks — language modeling. License — apache-2.0.",
+      "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -7026,7 +6975,7 @@
       "source": "zenodo",
       "status": "verified",
       "summary": "The linguistic situation of newly arrived families threatened by forced migration in Germany after 2015 is characterised by attempts to learn German as the new official language and an unclear status of other languages, which played a role",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
@@ -7049,7 +6998,7 @@
       "source": "arxiv",
       "status": "verified",
       "summary": "We present the Pashto Common Voice corpus -- the first large-scale, openly licensed speech resource for Pashto, a language with over 60 million native speakers largely absent from open speech technology. Through a community effort spanning",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "primary_use": "Consult the paper and its references for possible relevance to text processing, speech data.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto marker in paper title from arXiv query results.",
@@ -7070,9 +7019,12 @@
       "category": "dataset",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "summary": "Dataset on huggingface.co. Tasks — language modeling, text processing. License — apache-2.0.",
+      "primary_use": "Check the language split and sampling method for language modeling, text processing.",
+      "tasks": [
+        "llm",
+        "nlp"
+      ],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
         "evidence_url": "https://huggingface.co/datasets/tasal9/ZamAI-Pashto-Dataset-Cleaned",
@@ -7096,7 +7048,7 @@
       "source": "arxiv",
       "status": "verified",
       "summary": "Pashto is spoken by approximately 60--80 million people but has no published benchmarks for multilingual automatic speech recognition (ASR) on any shared public test set. This paper reports the first reproducible multi-model evaluation on p",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "primary_use": "Consult the paper and its references for possible relevance to speech data, speech recognition.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto marker in paper title from arXiv query results.",
@@ -7118,7 +7070,7 @@
       "source": "arxiv",
       "status": "verified",
       "summary": "Pashto is absent from Whisper's pre-training corpus despite being one of CommonVoice's largest language collections, leaving off-the-shelf models unusable: all Whisper sizes output Arabic, Dari, or Urdu script on Pashto audio, achieving wor",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "primary_use": "Consult the paper and its references for possible relevance to speech recognition.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto marker in paper title from arXiv query results.",
@@ -7139,8 +7091,8 @@
       "category": "model",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Tasks — speech synthesis. License — fair-noncommercial-research-license.",
+      "primary_use": "Check the model card and evaluation results for speech synthesis.",
       "tasks": [
         "tts"
       ],
@@ -7166,8 +7118,8 @@
       "category": "model",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Title suggests — language modeling. License — fair-noncommercial-research-license.",
+      "primary_use": "Check the model card and evaluation results for possible relevance to language modeling.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
@@ -7191,8 +7143,8 @@
       "category": "dataset",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Dataset on huggingface.co. Title suggests — text processing. License — mit.",
+      "primary_use": "Check the language split and sampling method for possible relevance to text processing.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
@@ -7262,9 +7214,12 @@
       "category": "dataset",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "summary": "Dataset on huggingface.co. Tasks — language modeling, machine translation. License — apache-2.0.",
+      "primary_use": "Check the language split and sampling method for language modeling, machine translation.",
+      "tasks": [
+        "llm",
+        "mt"
+      ],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
         "evidence_url": "https://huggingface.co/datasets/junaid008/Pashto-100k-Pairs",
@@ -7288,7 +7243,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Candidate project app returned from Hugging Face Spaces Pashto search.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "primary_use": "Inspect the project documentation and examples for possible relevance to language modeling.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face Spaces search.",
@@ -7312,9 +7267,11 @@
       "category": "dataset",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "summary": "Dataset on huggingface.co. Tasks — language modeling.",
+      "primary_use": "Check the language split and sampling method for language modeling.",
+      "tasks": [
+        "llm"
+      ],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
         "evidence_url": "https://huggingface.co/datasets/nassimjp/Pashto-Reasoning-RescueBench",
@@ -7335,8 +7292,8 @@
       "category": "dataset",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Dataset on huggingface.co. Title suggests — text processing. License — mit.",
+      "primary_use": "Check the language split and sampling method for possible relevance to text processing.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
@@ -7361,7 +7318,7 @@
       "source": "arxiv",
       "status": "verified",
       "summary": "Text-to-speech (TTS) evaluation for low-resource non-Latin-script languages can fail when it relies on a single ASR round-trip word error rate (WER). A system may produce no audio, speak a neighbouring language, preserve target script text",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "primary_use": "Consult the paper and its references for possible relevance to speech data, speech synthesis.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto marker in paper title from arXiv query results.",
@@ -7382,9 +7339,11 @@
       "category": "dataset",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "summary": "Dataset on huggingface.co. Tasks — speech recognition. License — mit.",
+      "primary_use": "Check the language split and sampling method for speech recognition.",
+      "tasks": [
+        "asr"
+      ],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
         "evidence_url": "https://huggingface.co/datasets/Sabtain-Dev/Pashto-ASR-Dataset",
@@ -7407,8 +7366,8 @@
       "category": "model",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Tasks — speech recognition. License — mit.",
+      "primary_use": "Check the model card and evaluation results for speech recognition.",
       "tasks": [
         "asr"
       ],
@@ -7480,7 +7439,7 @@
       "source": "zenodo",
       "status": "verified",
       "summary": "The dataset consists of ~35,000 audio clips spanning seven major Pakistani languages: Urdu, Punjabi, Pashto, Sindhi, Saraiki, Balochi, and Kashmiri. The dataset combines publicly available sources with manually collected data to address the",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "primary_use": "Check the language split and sampling method for possible relevance to text processing, speech data.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
@@ -7493,7 +7452,9 @@
         "pashto",
         "dataset",
         "zenodo"
-      ]
+      ],
+      "license": "cc-by-4.0",
+      "license_url": "https://zenodo.org/records/19323537"
     },
     {
       "id": "candidate-hf-dataset-tasal9-zamai-pashto-datasets-v2",
@@ -7502,9 +7463,11 @@
       "category": "dataset",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "summary": "Dataset on huggingface.co. Tasks — language modeling. License — apache-2.0.",
+      "primary_use": "Check the language split and sampling method for language modeling.",
+      "tasks": [
+        "llm"
+      ],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
         "evidence_url": "https://huggingface.co/datasets/tasal9/ZamAi-Pashto-Datasets-V2",
@@ -7527,9 +7490,11 @@
       "category": "dataset",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "summary": "Dataset on huggingface.co. Tasks — speech recognition. License — cc-by-4.0.",
+      "primary_use": "Check the language split and sampling method for speech recognition.",
+      "tasks": [
+        "asr"
+      ],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
         "evidence_url": "https://huggingface.co/datasets/tasal9/zamai-pashto-voice2voice",
@@ -7575,9 +7540,11 @@
       "category": "dataset",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "summary": "Dataset on huggingface.co. Tasks — language modeling. License — cc-by-sa-4.0.",
+      "primary_use": "Check the language split and sampling method for language modeling.",
+      "tasks": [
+        "llm"
+      ],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
         "evidence_url": "https://huggingface.co/datasets/nassimjp/pashto-wikipedia-sft",
@@ -7601,7 +7568,7 @@
       "source": "zenodo",
       "status": "verified",
       "summary": "Today text classification becomes critical task for concerned individuals for numerous purposes. Hence, several researches have been conducted to develop automatic text classification for national and international languages. However, the n",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "primary_use": "Consult the paper and its references for possible relevance to text processing.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
@@ -7624,7 +7591,7 @@
       "source": "zenodo",
       "status": "verified",
       "summary": "Candidate resource returned from Zenodo search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
@@ -7646,9 +7613,12 @@
       "category": "dataset",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "summary": "Dataset on huggingface.co. Tasks — language modeling, machine translation. License — mit.",
+      "primary_use": "Check the language split and sampling method for language modeling, machine translation.",
+      "tasks": [
+        "llm",
+        "mt"
+      ],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
         "evidence_url": "https://huggingface.co/datasets/tasal9/ZamAI-Pashto-High-Qualituly-Dataset",
@@ -7671,8 +7641,8 @@
       "category": "model",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Tasks — speech recognition. License — mit.",
+      "primary_use": "Check the model card and evaluation results for speech recognition.",
       "tasks": [
         "asr"
       ],
@@ -7698,8 +7668,8 @@
       "category": "model",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Tasks — language modeling. License — apache-2.0.",
+      "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -7725,8 +7695,8 @@
       "category": "model",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Tasks — language modeling. License — apache-2.0.",
+      "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -7752,8 +7722,8 @@
       "category": "model",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Title suggests — language modeling. License — apache-2.0.",
+      "primary_use": "Check the model card and evaluation results for possible relevance to language modeling.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
@@ -7777,8 +7747,8 @@
       "category": "model",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Tasks — language modeling. License — apache-2.0.",
+      "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -7804,8 +7774,8 @@
       "category": "model",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Tasks — speech recognition.",
+      "primary_use": "Check the model card and evaluation results for speech recognition.",
       "tasks": [
         "asr"
       ],
@@ -7830,7 +7800,7 @@
       "source": "zenodo",
       "status": "verified",
       "summary": "Candidate resource returned from Zenodo search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "primary_use": "Consult the paper and its references for possible relevance to translation.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
@@ -7852,8 +7822,8 @@
       "category": "model",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Tasks — language modeling. License — apache-2.0.",
+      "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -7879,8 +7849,8 @@
       "category": "model",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Tasks — language modeling. License — apache-2.0.",
+      "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -7906,9 +7876,11 @@
       "category": "dataset",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "summary": "Dataset on huggingface.co. Tasks — machine translation. License — mit.",
+      "primary_use": "Check the language split and sampling method for machine translation.",
+      "tasks": [
+        "mt"
+      ],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
         "evidence_url": "https://huggingface.co/datasets/nassimjp/Persian-Pashto-Cache",
@@ -7931,8 +7903,8 @@
       "category": "model",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Title suggests — language modeling. License — apache-2.0.",
+      "primary_use": "Check the model card and evaluation results for possible relevance to language modeling.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
@@ -7957,7 +7929,7 @@
       "source": "zenodo",
       "status": "verified",
       "summary": "Contemporary Pashto poetry offers a rich literary record of the changing experiences, anxieties, and aspirations of Pashtuns in the twenty-first century. Focusing primarily on poets from Khyber Pakhtunkhwa, Pakistan, this article examines h",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
@@ -7979,7 +7951,7 @@
       "category": "model",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
+      "summary": "Model on huggingface.co. License — apache-2.0.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
       "tasks": [],
       "pashto_evidence": {
@@ -8005,7 +7977,7 @@
       "source": "zenodo",
       "status": "verified",
       "summary": "Candidate resource returned from Zenodo search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
@@ -8027,8 +7999,8 @@
       "category": "dataset",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Dataset on huggingface.co. Title suggests — speech data, speech synthesis.",
+      "primary_use": "Check the language split and sampling method for possible relevance to speech data, speech synthesis.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
@@ -8050,7 +8022,7 @@
       "category": "dataset",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
+      "summary": "Dataset on huggingface.co. License — apache-2.0.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
       "tasks": [],
       "pashto_evidence": {
@@ -8075,9 +8047,12 @@
       "category": "dataset",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "summary": "Dataset on huggingface.co. Tasks — language modeling, machine translation. License — apache-2.0.",
+      "primary_use": "Check the language split and sampling method for language modeling, machine translation.",
+      "tasks": [
+        "llm",
+        "mt"
+      ],
       "pashto_evidence": {
         "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
         "evidence_url": "https://huggingface.co/datasets/nassimjp/Pashto-Psychology-Reasoning-Responses",
@@ -8101,7 +8076,7 @@
       "source": "zenodo",
       "status": "verified",
       "summary": "This study investigated the linguistic challenges faced by Grade 10 students in public high schools in District D.I. Khan, Khyber Pakhtunkhwa, Pakistan. It aimed to identify the major difficulties students encounter in learning English, exa",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
       "pashto_evidence": {
         "evidence_text": "Zenodo metadata includes Pashto markers in title or description.",
@@ -8148,7 +8123,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Noor Khan’s Pashto text corpus, version 1.0.",
-      "primary_use": "Explore Pashto text data.",
+      "primary_use": "Check the language split and sampling method for text processing.",
       "tasks": [
         "nlp"
       ],
@@ -8373,7 +8348,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -8400,7 +8375,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -8427,7 +8402,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -8454,7 +8429,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto speech",
+      "primary_use": "Check the language split and sampling method for speech data.",
       "tasks": [
         "speech"
       ],
@@ -8481,7 +8456,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -8508,7 +8483,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -8535,7 +8510,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -8562,7 +8537,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -8589,7 +8564,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -8616,7 +8591,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm, nlp",
+      "primary_use": "Check the language split and sampling method for language modeling, text processing.",
       "tasks": [
         "llm",
         "nlp"
@@ -8644,7 +8619,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto nlp",
+      "primary_use": "Check the model card and evaluation results for text processing.",
       "tasks": [
         "nlp"
       ],
@@ -8671,7 +8646,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto nlp",
+      "primary_use": "Check installation and supported inputs for text processing.",
       "tasks": [
         "nlp"
       ],
@@ -8698,7 +8673,7 @@
       "source": "kaggle",
       "status": "verified",
       "summary": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
-      "primary_use": "Explore Pashto nlp",
+      "primary_use": "Check the language split and sampling method for text processing.",
       "tasks": [
         "nlp"
       ],
@@ -8725,7 +8700,7 @@
       "source": "kaggle",
       "status": "verified",
       "summary": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
-      "primary_use": "Explore Pashto speech",
+      "primary_use": "Check the language split and sampling method for speech data.",
       "tasks": [
         "speech"
       ],
@@ -8752,7 +8727,7 @@
       "source": "kaggle",
       "status": "verified",
       "summary": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
-      "primary_use": "Explore Pashto speech",
+      "primary_use": "Check the language split and sampling method for speech data.",
       "tasks": [
         "speech"
       ],
@@ -8779,7 +8754,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -8806,7 +8781,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto asr",
+      "primary_use": "Check the model card and evaluation results for speech recognition.",
       "tasks": [
         "asr"
       ],
@@ -8833,7 +8808,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto asr",
+      "primary_use": "Check the model card and evaluation results for speech recognition.",
       "tasks": [
         "asr"
       ],
@@ -8860,7 +8835,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -8887,7 +8862,7 @@
       "source": "other",
       "status": "verified",
       "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
-      "primary_use": "Explore Pashto linguistics",
+      "primary_use": "Consult the paper and its references for linguistics.",
       "tasks": [
         "linguistics"
       ],
@@ -8916,7 +8891,7 @@
       "source": "other",
       "status": "verified",
       "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
-      "primary_use": "Explore Pashto linguistics",
+      "primary_use": "Consult the paper and its references for linguistics.",
       "tasks": [
         "linguistics"
       ],
@@ -8945,7 +8920,7 @@
       "source": "other",
       "status": "verified",
       "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
-      "primary_use": "Explore Pashto literature",
+      "primary_use": "Consult the paper and its references for literature.",
       "tasks": [
         "literature"
       ],
@@ -8974,7 +8949,7 @@
       "source": "other",
       "status": "verified",
       "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
-      "primary_use": "Explore Pashto linguistics",
+      "primary_use": "Consult the paper and its references for linguistics.",
       "tasks": [
         "linguistics"
       ],
@@ -9003,7 +8978,7 @@
       "source": "other",
       "status": "verified",
       "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
-      "primary_use": "Explore Pashto speech",
+      "primary_use": "Consult the paper and its references for speech data.",
       "tasks": [
         "speech"
       ],
@@ -9032,7 +9007,7 @@
       "source": "other",
       "status": "verified",
       "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
-      "primary_use": "Explore Pashto benchmarking",
+      "primary_use": "Consult the paper and its references for benchmarking.",
       "tasks": [
         "benchmarking"
       ],
@@ -9061,7 +9036,7 @@
       "source": "other",
       "status": "verified",
       "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
-      "primary_use": "Explore Pashto recognition",
+      "primary_use": "Consult the paper and its references for handwriting recognition.",
       "tasks": [
         "recognition"
       ],
@@ -9089,7 +9064,7 @@
       "source": "other",
       "status": "verified",
       "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
-      "primary_use": "Explore Pashto recognition, benchmarking",
+      "primary_use": "Consult the paper and its references for handwriting recognition, benchmarking.",
       "tasks": [
         "recognition",
         "benchmarking"
@@ -9118,7 +9093,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto dictionary",
+      "primary_use": "Check the language split and sampling method for dictionary lookup.",
       "tasks": [
         "dictionary"
       ],
@@ -9145,7 +9120,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto mt",
+      "primary_use": "Check the language split and sampling method for machine translation.",
       "tasks": [
         "mt"
       ],
@@ -9172,7 +9147,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto translation",
+      "primary_use": "Check the language split and sampling method for translation.",
       "tasks": [
         "translation"
       ],
@@ -9199,7 +9174,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -9226,7 +9201,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm, mt",
+      "primary_use": "Check the language split and sampling method for language modeling, machine translation.",
       "tasks": [
         "llm",
         "mt"
@@ -9254,7 +9229,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto nlp",
+      "primary_use": "Check the language split and sampling method for text processing.",
       "tasks": [
         "nlp"
       ],
@@ -9281,7 +9256,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto nlp",
+      "primary_use": "Check the language split and sampling method for text processing.",
       "tasks": [
         "nlp"
       ],
@@ -9308,7 +9283,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto nlp",
+      "primary_use": "Check the language split and sampling method for text processing.",
       "tasks": [
         "nlp"
       ],
@@ -9335,7 +9310,7 @@
       "source": "huggingface",
       "status": "verified",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
         "llm"
       ],

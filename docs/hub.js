@@ -90,6 +90,7 @@ function landing() {
   <p>${t("Check one record against its source. Include the ID and evidence in your suggestion. Matching titles can be different editions.","یوه سرچینه له اصلي پاڼې سره پرتله کړئ. په وړاندیز کې پېژند او ثبوت ولیکئ. ورته سرلیکونه کېدای شي بېلابېلې نسخې وي.")}</p>
   <div class="choices"><button id="queue">${t("Download review CSV","د کتنې لړلیک ښکته کړئ")} ↓</button>
   ${link(repo+"/issues/new?template=resource_addition.md",t("Suggest a resource","سرچینه وړاندیز کړئ"))}
+  ${link(repo+"/blob/main/community/campus.md",t("Campus guide","د پوهنتون لارښود"))}
   ${link(repo+"/graphs/contributors",t("Contributors","ګډونوال"))}</div>
   <p>${t("Community spotlight","د ټولنې ونډه")} · ${link(repo+"/pull/71","Aziz0346")} · <a href="search/?id=pushto-dictionary-1000-words">${t("1,000-word dictionary sample","د قاموس د زرو کلمو بېلګه")}</a></p>
   <p>${t("Guides","لارښودونه")} · <a href="pashto_datasets.html">${t("Datasets","د معلوماتو ټولګې")}</a> · <a href="pashto_asr.html">ASR</a> · <a href="pashto_tts.html">TTS</a></p></section>`;

@@ -2,7 +2,7 @@
 
 import re
 import unicodedata
-from urllib.parse import unquote, urlsplit
+from urllib.parse import parse_qs, unquote, urlsplit
 
 
 def canonical_url(value):
@@ -13,7 +13,11 @@ def canonical_url(value):
         return value
     host = (parts.hostname or "").lower().removeprefix("www.")
     path = unquote(parts.path).strip("/")
-    if host == "arxiv.org":
+    if host == "dataverse.harvard.edu" and path == "dataset.xhtml":
+        ids = parse_qs(parts.query).get("persistentId", [])
+        if len(ids) == 1 and re.fullmatch(r"doi:10\.7910/DVN/[A-Z0-9]+", ids[0], re.I):
+            return "https://doi.org/" + ids[0][4:].lower()
+    if host in ("arxiv.org", "export.arxiv.org"):
         match = re.fullmatch(r"(?:abs|pdf)/(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?", path, re.I)
         if match:
             return "https://arxiv.org/abs/" + match[1]
@@ -28,6 +32,9 @@ def canonical_url(value):
         return "https://doi.org/" + doi
     if host == "github.com" and len(path.split("/")) == 2:
         return "https://github.com/" + path.lower().removesuffix(".git")
+    if host == "huggingface.co" and re.fullmatch(r"(?:(?:datasets|spaces)/)?[\w.-]+/[\w.-]+(?:/tree/main)?", path):
+        path = path.removesuffix("/tree/main")
+        return "https://huggingface.co/" + path.lower()
     if host == "huggingface.co" and not parts.query:
         return "https://huggingface.co/" + path.lower()
     return value

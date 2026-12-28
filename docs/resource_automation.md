@@ -4,7 +4,15 @@ This project uses automation to keep Pashto, Pukhto, and Pushto AI resources cur
 
 ## Daily publishing
 
-At 04:00 UTC (09:00 Pakistan time) GitHub Actions runs discovery. It may start later. A daily PR can refresh the health report alone or append every qualifying entry. Scheduled runs never edit prior records or accept community PRs. They run repository tests and compare the exact base and head commits before merging.
+Discovery is scheduled for 04:17 UTC (09:17 Pakistan time). A second trigger at 12:17 UTC catches missed runs. Both check the latest report on main and skip dates already processed. GitHub may delay either trigger. A manual run with `daily` enabled bypasses the date check.
+
+The daily job runs tests, verifies the original catalog is unchanged, and compares every addition with the live decision report. It pushes the validated commit by fast-forward only if main still matches the checkout. Community contributions continue through pull requests. The growth chart uses dated catalog snapshots, including corrections. The initial series comes from the last catalog revision for each recorded update date since 12 October 2026.
+
+Optional Actions secrets `S2_API_KEY` and `DATAVERSE_API_TOKEN` enable authenticated discovery. Without credentials the job uses public endpoints and discloses fallbacks. An empty fallback means no qualifying results were returned.
+
+### Metadata maintenance
+
+Daily publication adds task-specific descriptions. For a separate refresh of existing records run `python -m scripts.enrich_catalog` and regenerate the views. Inspect the diff before submitting. Only explicit publisher license declarations on the supported list and known pipeline tags can fill missing fields. Topics inferred from titles in older entries remain suggestions. The refresh never sets access rights.
 
 ### Reading the report
 

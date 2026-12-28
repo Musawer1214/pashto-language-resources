@@ -133,3 +133,9 @@ footer{padding:26px 0 44px}
  .shortcuts{font-size:.88em;gap:8px 14px}
  .logo{font-size:1em}
 }
+
+.growth{margin-block:1rem;border-block:1px solid var(--line);padding-block:.75rem}
+.growth-rows{max-height:20rem;overflow:auto;padding-inline-end:.75rem;font-variant-numeric:tabular-nums}
+.growth-rows>div{display:grid;grid-template-columns:minmax(7rem,auto) 1fr 3rem;align-items:center;gap:.75rem;padding-block:.25rem}
+.growth-rows span{background:var(--blue);height:.55rem;border-radius:2px}
+.growth-rows strong{text-align:end}

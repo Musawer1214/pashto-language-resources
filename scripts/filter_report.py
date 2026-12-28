@@ -40,7 +40,7 @@ class Index:
             self.concepts[meta["concept"]] = rid
 
     def match(self, row, facts=None):
-        key = canonical_url(row["url"])
+        key = canonical_url((facts or {}).get("url", row["url"]))
         if key in self.urls:
             return "duplicate_url", self.urls[key]
         if row["id"] in self.ids:

@@ -1,4 +1,5 @@
 const urdu = {
+  "Campus guide": "جامعات کے لیے رہنما",
   "How records are checked": "اندراجات کی جانچ کیسے ہوتی ہے؟",
   "Catalog health": "فہرست کی حالت",
   "Linguistics": "لسانیات",

@@ -63,5 +63,20 @@
     "id": "candidate-zenodo-dataset-pushto-dictionary-top-1-000-core-pashto-words-open-sample",
     "url": "https://zenodo.org/records/25469680",
     "reason": "Alternate source or version of a catalog entry."
+  },
+  {
+    "id": "candidate-s2-design-and-implementation-for-sip-based-pushto-talk-services-over-802-11-network",
+    "url": "https://www.semanticscholar.org/paper/7fd98a22fd3e31db1ca6107d2b35e97cebf6ac8d",
+    "reason": "Push-to-talk communication technology. No Pashto language evidence."
+  },
+  {
+    "id": "candidate-s2-gazebosim-pushto-talk-microphone-google-chrome-client-npceditor-google-asr-autom",
+    "url": "https://www.semanticscholar.org/paper/f8c4a1719400a5701e1428683fddd5a258350177",
+    "reason": "Push-to-talk communication technology. No Pashto language evidence."
+  },
+  {
+    "id": "candidate-s2-performance-estimation-of-a-sip-based-pushto-talk-service-for-3-g-networks",
+    "url": "https://www.semanticscholar.org/paper/7281f1eaa17138962a562201c446c02d8b1e93a1",
+    "reason": "Push-to-talk communication technology. No Pashto language evidence."
   }
 ]
