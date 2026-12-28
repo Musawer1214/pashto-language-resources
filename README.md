@@ -20,7 +20,7 @@ tags:
 
 ![Pashto Language Resources — د پښتو ژبې سرچینې](docs/pashto.svg)
 
-[**Explore the hub**](https://musawer1214.github.io/pashto-language-resources/) · [**Search resources**](https://musawer1214.github.io/pashto-language-resources/search/) · [**Find papers**](https://musawer1214.github.io/pashto-language-resources/papers/) · [**Suggest a resource**](https://github.com/Musawer1214/pashto-language-resources/issues/new?template=resource_addition.md)
+[**Explore the hub**](https://musawer1214.github.io/pashto-language-resources/) · [**Search resources**](https://musawer1214.github.io/pashto-language-resources/search/) · [**Find papers**](https://musawer1214.github.io/pashto-language-resources/papers/) · [**Campus guide**](community/campus.md) · [**Suggest a resource**](https://github.com/Musawer1214/pashto-language-resources/issues/new?template=resource_addition.md)
 
 An open catalog of Pashto datasets, models, papers and benchmarks. Find a source, check the evidence for Pashto support and follow the original publisher’s terms.
 

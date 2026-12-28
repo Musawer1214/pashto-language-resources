@@ -7,6 +7,7 @@ from http.client import HTTPException
 from pathlib import Path
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
+from scripts.catalog_descriptions import describe
 from scripts.catalog_identity import canonical_url
 from scripts.filter_report import Index, report, score
 from scripts.promote_candidates import promote_candidates
@@ -40,12 +41,13 @@ def candidate(row, facts):
     if facts.get("license"):
         extra.update(license=facts["license"], license_url=facts["evidence_url"], access_type="open")
     category = facts.get("category", row["category"])
-    return dict(id=row["id"], title=row["title"], url=facts.get("url", row["url"]),
+    record = dict(id=row["id"], title=row["title"], url=facts.get("url", row["url"]),
                 category=category, source=row["source"], status="candidate",
                 summary=facts["evidence"], primary_use="Explore Pashto " + ", ".join(facts["tasks"]),
                 tasks=facts["tasks"], tags=["pashto", category, "candidate"],
                 pashto_evidence=dict(evidence_text=facts["evidence"], evidence_url=facts["evidence_url"],
                                      markers=["pashto"]), **extra)
+    return describe(record)
 
 
 def update(catalog, feed, exclusions, get=fetch, decisions=None):
@@ -109,6 +111,15 @@ def update(catalog, feed, exclusions, get=fetch, decisions=None):
     return added
 
 
+def history(prior, current):
+    snapshots = dict(prior.get("history", {}))
+    for report in (prior, current):
+        if report.get("catalog") and not report.get("simulation"):
+            if report is current or report["feed_date"] not in snapshots:
+                snapshots[report["feed_date"]] = report["catalog"]["count"]
+    return dict(sorted(snapshots.items()))
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--feed", default="daily-feed.json")
@@ -136,6 +147,8 @@ if __name__ == "__main__":
     result = report(pending, decisions, original if args.dry_run else catalog["resources"])
     if args.scheduled:
         result["rechecks"] = queue
+        if not args.dry_run:
+            result["history"] = history(prior, result)
     result["simulation"] = args.dry_run
     Path(args.report).write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(result["decisions"], result["reasons"])

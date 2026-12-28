@@ -32,6 +32,7 @@ def require(condition, reason):
 
 
 def explicit(text):
+    text = re.sub(r"\bpush[\s_-]*to[\s_-]*talk\b", " ", text, flags=re.I)
     return bool(LANGUAGE.search(title_key(re.sub(r"([a-z])([A-Z])", r"\1 \2", text))))
 
 

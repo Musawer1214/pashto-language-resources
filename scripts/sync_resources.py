@@ -17,6 +17,7 @@ else:
 
 import argparse
 import hashlib
+import os
 from functools import lru_cache
 import json
 import re
@@ -82,7 +83,7 @@ def _slug(value: str) -> str:
 
 
 def _contains_pashto_marker(value: str) -> bool:
-    text = (value or "").strip()
+    text = re.sub(r"\bpush[\s_-]*to[\s_-]*talk\b", " ", value or "", flags=re.I).strip()
     if not text:
         return False
     if PASHTO_WORD_RE.search(text):
@@ -185,6 +186,14 @@ def _fetch_bytes(
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     if source_name in ("semantic-scholar", "dataverse"):
         req.add_header("Accept", "application/json")
+    credentials = {
+        "semantic-scholar": ("https://api.semanticscholar.org/", "x-api-key", "S2_API_KEY"),
+        "dataverse": ("https://dataverse.harvard.edu/", "X-Dataverse-key", "DATAVERSE_API_TOKEN"),
+    }
+    if source_name in credentials:
+        origin, header, variable = credentials[source_name]
+        if url.startswith(origin) and os.getenv(variable):
+            req.add_unredirected_header(header, os.environ[variable])
     last_exc: BaseException | None = None
 
     for attempt in range(1, MAX_FETCH_RETRIES + 1):
@@ -798,7 +807,7 @@ def fetch_zenodo_records(limit: int) -> list[dict[str, Any]]:
 def dataverse_index(limit):
     """Public DOI index for Harvard Dataverse. It may lag the live repository."""
     query = urllib.parse.urlencode({"query": "(pashto OR pukhto OR pushto OR pakhto OR پښتو OR پشتو)",
-                                    "prefix": "10.7910", "page[size]": min(limit, 100)})
+                                    "prefix": "10.7910", "resource-type-id": "dataset", "page[size]": 100})
     payload = _fetch_json("https://api.datacite.org/dois?" + query, source_name="datacite-harvard")
     rows = []
     for record in payload["data"]:
@@ -818,7 +827,7 @@ def dataverse_index(limit):
                     summary=description[:240] or "Harvard Dataverse dataset indexed by DataCite.",
                     evidence_text="Pashto match in the DataCite record for Harvard Dataverse.",
                     evidence_url=url, markers=["pashto"], tags=["pashto","candidate","dataset","dataverse"]))
-    return rows
+    return rows[:limit]
 
 
 def discover(source, step, limit, warnings):
@@ -843,33 +852,15 @@ def discover(source, step, limit, warnings):
 
 def fetch_dataverse_datasets(limit: int) -> list[dict[str, Any]]:
     combined: dict[str, dict[str, Any]] = {}
-    errors: list[str] = []
     base_url = "https://dataverse.harvard.edu"
-    for term in PASHTO_QUERY_TERMS:
-        query = urllib.parse.urlencode(
-            {
-                "q": term,
-                "type": "dataset",
-                "per_page": str(limit),
-                "start": "0",
-            }
-        )
-        url = f"{base_url}/api/search?{query}"
-        try:
-            payload = _fetch_json(url, timeout=30.0, source_name="dataverse")
-        except Exception as exc:  # noqa: BLE001
-            errors.append(f"{term}: {exc}")
-            if isinstance(exc, HTTPError) and exc.code in (401, 403, 429):
-                break
-            continue
-        for item in payload.get("data", {}).get("items", []):
-            key = str(item.get("global_id") or item.get("identifier") or item.get("url") or "").strip()
-            if not key:
-                continue
+    query = urllib.parse.urlencode({
+        "q": " OR ".join(PASHTO_QUERY_TERMS), "type": "dataset", "per_page": limit, "start": 0,
+    })
+    payload = _fetch_json(f"{base_url}/api/search?{query}", timeout=30.0, source_name="dataverse")
+    for item in payload["data"]["items"]:
+        key = str(item.get("global_id") or item.get("identifier") or item.get("url") or "").strip()
+        if key:
             combined[key] = item
-
-    if not combined and errors:
-        raise RuntimeError("; ".join(errors))
 
     out: list[dict[str, Any]] = []
     for item in combined.values():

@@ -33,16 +33,16 @@
   ],
   "errors": [],
   "catalog": {
-    "count": 368,
+    "count": 365,
     "flags": {
       "metadata_only_pashto_signal": 1,
       "check_language": 56,
-      "missing_license": 80,
+      "missing_license": 70,
       "matching_title": 22,
-      "generic_summary": 97,
-      "automated_discovery": 278,
-      "placeholder_primary_use": 185,
-      "missing_tasks": 221
+      "automated_discovery": 275,
+      "placeholder_primary_use": 98,
+      "generic_summary": 33,
+      "missing_tasks": 208
     },
     "items": [
       {
@@ -310,57 +310,42 @@
       {
         "id": "project-github-fazlullahmamond-pashto-typing",
         "relevance": "specific",
-        "flags": [
-          "missing_license"
-        ]
+        "flags": []
       },
       {
         "id": "paper-s2-benchmarking-whisper-for-low-resource-speech-recognition-an-n-shot-evaluation-on-pashto-pu",
         "relevance": "specific",
-        "flags": [
-          "generic_summary"
-        ]
+        "flags": []
       },
       {
         "id": "paper-s2-deep-learning-based-detection-of-one-and-two-column-textual-blocks-in-camera-captured-pash",
         "relevance": "specific",
-        "flags": [
-          "generic_summary"
-        ]
+        "flags": []
       },
       {
         "id": "paper-s2-out-of-vocabulary-pashto-spell-checker-using-morphological-operations",
         "relevance": "specific",
-        "flags": [
-          "generic_summary"
-        ]
+        "flags": []
       },
       {
         "id": "paper-s2-pashto-shallow-parsing-a-deep-learning-approach",
         "relevance": "specific",
-        "flags": [
-          "generic_summary"
-        ]
+        "flags": []
       },
       {
         "id": "paper-s2-pos-tagging-of-low-resource-pashto-language-annotated-corpus-and-bert-based-model",
         "relevance": "specific",
-        "flags": [
-          "generic_summary"
-        ]
+        "flags": []
       },
       {
         "id": "paper-arxiv-enhancing-pashto-text-classification-using-language-processing-techniques-for-single-and-m",
         "relevance": "specific",
-        "flags": [
-          "generic_summary"
-        ]
+        "flags": []
       },
       {
         "id": "paper-arxiv-knn-and-ann-based-recognition-of-handwritten-pashto-letters-using-zoning-features",
         "relevance": "specific",
         "flags": [
-          "generic_summary",
           "matching_title"
         ]
       },
@@ -434,9 +419,7 @@
       {
         "id": "paper-s2-enhancing-pashto-ner-using-machine-labeled-data-and-transformer-based-models",
         "relevance": "specific",
-        "flags": [
-          "generic_summary"
-        ]
+        "flags": []
       },
       {
         "id": "dataset-hf-aamirhs-pashto-audio-wav2vec",
@@ -618,9 +601,7 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "missing_tasks",
-          "missing_license"
+          "missing_tasks"
         ]
       },
       {
@@ -638,8 +619,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -648,18 +627,14 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks"
         ]
       },
       {
         "id": "candidate-s2-a-grammar-of-the-puk-h-to-or-pus-h-to-language",
-        "relevance": "related",
+        "relevance": "incidental",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks",
           "check_language"
         ]
@@ -669,8 +644,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -679,8 +652,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -689,7 +660,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "missing_license"
         ]
@@ -699,7 +669,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "missing_license"
         ]
@@ -732,7 +701,6 @@
           "automated_discovery",
           "placeholder_primary_use",
           "missing_tasks",
-          "missing_license",
           "check_language"
         ]
       },
@@ -751,7 +719,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -780,8 +747,7 @@
         "flags": [
           "automated_discovery",
           "placeholder_primary_use",
-          "missing_tasks",
-          "missing_license"
+          "missing_tasks"
         ]
       },
       {
@@ -818,7 +784,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -827,7 +792,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -865,7 +829,6 @@
         "relevance": "incidental",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "matching_title",
           "check_language"
@@ -906,7 +869,6 @@
         "relevance": "incidental",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "check_language"
         ]
@@ -916,7 +878,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -925,7 +886,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "matching_title"
         ]
@@ -955,7 +915,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "missing_license"
         ]
@@ -967,7 +926,6 @@
           "automated_discovery",
           "placeholder_primary_use",
           "missing_tasks",
-          "missing_license",
           "check_language"
         ]
       },
@@ -985,8 +943,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks",
           "matching_title"
         ]
@@ -1019,7 +975,6 @@
           "automated_discovery",
           "placeholder_primary_use",
           "missing_tasks",
-          "missing_license",
           "check_language"
         ]
       },
@@ -1038,7 +993,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -1047,7 +1001,6 @@
         "relevance": "related",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "missing_license",
           "check_language"
@@ -1058,7 +1011,6 @@
         "relevance": "incidental",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "missing_license",
           "check_language"
@@ -1080,7 +1032,6 @@
         "relevance": "incidental",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "missing_license",
           "check_language"
@@ -1091,7 +1042,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -1100,8 +1050,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -1131,8 +1079,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -1141,8 +1087,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -1151,8 +1095,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -1171,7 +1113,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -1180,8 +1121,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -1190,7 +1129,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -1219,7 +1157,6 @@
         "relevance": "incidental",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "check_language"
         ]
@@ -1229,7 +1166,6 @@
         "relevance": "related",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "missing_license",
           "check_language"
@@ -1240,7 +1176,6 @@
         "relevance": "related",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "missing_license",
           "check_language"
@@ -1262,7 +1197,6 @@
         "relevance": "related",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "missing_license",
           "check_language"
@@ -1273,8 +1207,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -1285,7 +1217,6 @@
           "automated_discovery",
           "placeholder_primary_use",
           "missing_tasks",
-          "missing_license",
           "check_language"
         ]
       },
@@ -1294,7 +1225,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -1323,8 +1253,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -1333,8 +1261,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -1383,7 +1309,6 @@
           "automated_discovery",
           "placeholder_primary_use",
           "missing_tasks",
-          "missing_license",
           "check_language"
         ]
       },
@@ -1402,7 +1327,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -1411,7 +1335,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -1429,7 +1352,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -1438,7 +1360,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -1466,7 +1387,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -1475,7 +1395,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -1500,8 +1419,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -1510,7 +1427,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -1527,9 +1443,7 @@
         "id": "candidate-hf-model-ijazulhaq-bert-base-pashto-c",
         "relevance": "specific",
         "flags": [
-          "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary"
+          "automated_discovery"
         ]
       },
       {
@@ -1547,8 +1461,7 @@
         "flags": [
           "automated_discovery",
           "placeholder_primary_use",
-          "missing_tasks",
-          "missing_license"
+          "missing_tasks"
         ]
       },
       {
@@ -1556,8 +1469,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -1576,7 +1487,6 @@
         "relevance": "incidental",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "missing_license",
           "check_language"
@@ -1653,8 +1563,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -1673,7 +1581,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -1682,7 +1589,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -1710,7 +1616,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -1719,7 +1624,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -1746,7 +1650,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "matching_title"
         ]
@@ -1774,7 +1677,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -1783,7 +1685,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -1792,7 +1693,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -1810,7 +1710,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "matching_title"
         ]
@@ -1820,7 +1719,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "missing_license",
           "matching_title"
@@ -1872,7 +1770,6 @@
         "relevance": "incidental",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "check_language"
         ]
@@ -1882,7 +1779,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -1891,8 +1787,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -2001,8 +1895,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -2011,8 +1903,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -2021,7 +1911,6 @@
         "relevance": "incidental",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "missing_license",
           "check_language"
@@ -2032,7 +1921,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -2041,7 +1929,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -2050,7 +1937,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -2059,7 +1945,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -2068,7 +1953,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -2077,7 +1961,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -2095,7 +1978,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -2123,17 +2005,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "missing_tasks"
-        ]
-      },
-      {
-        "id": "candidate-s2-design-and-implementation-for-sip-based-pushto-talk-services-over-802-11-network",
-        "relevance": "specific",
-        "flags": [
-          "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -2142,28 +2013,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
-          "missing_tasks"
-        ]
-      },
-      {
-        "id": "candidate-s2-gazebosim-pushto-talk-microphone-google-chrome-client-npceditor-google-asr-autom",
-        "relevance": "specific",
-        "flags": [
-          "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
-          "missing_tasks"
-        ]
-      },
-      {
-        "id": "candidate-s2-performance-estimation-of-a-sip-based-pushto-talk-service-for-3-g-networks",
-        "relevance": "specific",
-        "flags": [
-          "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -2172,8 +2021,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -2182,7 +2029,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -2211,7 +2057,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "missing_license"
         ]
@@ -2260,8 +2105,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -2292,8 +2135,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
-          "generic_summary",
           "matching_title"
         ]
       },
@@ -2302,7 +2143,6 @@
         "relevance": "incidental",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "check_language"
         ]
@@ -2361,7 +2201,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "matching_title"
         ]
@@ -2371,7 +2210,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "matching_title"
         ]
@@ -2381,7 +2219,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks"
         ]
       },
@@ -2399,7 +2236,6 @@
         "relevance": "incidental",
         "flags": [
           "automated_discovery",
-          "placeholder_primary_use",
           "missing_tasks",
           "missing_license",
           "matching_title",
@@ -2410,8 +2246,7 @@
         "id": "candidate-hf-model-hasnainayaz-qehwa-pashto-llm-gguf",
         "relevance": "specific",
         "flags": [
-          "automated_discovery",
-          "generic_summary"
+          "automated_discovery"
         ]
       },
       {
@@ -2453,9 +2288,7 @@
         "id": "candidate-hf-dataset-tasal9-zamai-pashto-dataset-cleaned",
         "relevance": "specific",
         "flags": [
-          "automated_discovery",
-          "generic_summary",
-          "missing_tasks"
+          "automated_discovery"
         ]
       },
       {
@@ -2478,8 +2311,7 @@
         "id": "candidate-hf-model-tbogamer22-pakhtovoice-orpheus-60h",
         "relevance": "specific",
         "flags": [
-          "automated_discovery",
-          "generic_summary"
+          "automated_discovery"
         ]
       },
       {
@@ -2487,7 +2319,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -2496,7 +2327,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -2524,9 +2354,7 @@
         "id": "candidate-hf-dataset-junaid008-pashto-100k-pairs",
         "relevance": "specific",
         "flags": [
-          "automated_discovery",
-          "generic_summary",
-          "missing_tasks"
+          "automated_discovery"
         ]
       },
       {
@@ -2543,8 +2371,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "generic_summary",
-          "missing_tasks",
           "missing_license"
         ]
       },
@@ -2553,7 +2379,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -2569,17 +2394,14 @@
         "id": "candidate-hf-dataset-sabtain-dev-pashto-asr-dataset",
         "relevance": "specific",
         "flags": [
-          "automated_discovery",
-          "generic_summary",
-          "missing_tasks"
+          "automated_discovery"
         ]
       },
       {
         "id": "candidate-hf-model-sabtain-dev-whisper-pashto-lora",
         "relevance": "specific",
         "flags": [
-          "automated_discovery",
-          "generic_summary"
+          "automated_discovery"
         ]
       },
       {
@@ -2607,7 +2429,6 @@
         "flags": [
           "automated_discovery",
           "missing_tasks",
-          "missing_license",
           "check_language"
         ]
       },
@@ -2615,18 +2436,14 @@
         "id": "candidate-hf-dataset-tasal9-zamai-pashto-datasets-v2",
         "relevance": "specific",
         "flags": [
-          "automated_discovery",
-          "generic_summary",
-          "missing_tasks"
+          "automated_discovery"
         ]
       },
       {
         "id": "candidate-hf-dataset-tasal9-zamai-pashto-voice2voice",
         "relevance": "specific",
         "flags": [
-          "automated_discovery",
-          "generic_summary",
-          "missing_tasks"
+          "automated_discovery"
         ]
       },
       {
@@ -2643,9 +2460,7 @@
         "id": "candidate-hf-dataset-nassimjp-pashto-wikipedia-sft",
         "relevance": "specific",
         "flags": [
-          "automated_discovery",
-          "generic_summary",
-          "missing_tasks"
+          "automated_discovery"
         ]
       },
       {
@@ -2669,33 +2484,28 @@
         "id": "candidate-hf-dataset-tasal9-zamai-pashto-high-qualituly-dataset",
         "relevance": "specific",
         "flags": [
-          "automated_discovery",
-          "generic_summary",
-          "missing_tasks"
+          "automated_discovery"
         ]
       },
       {
         "id": "candidate-hf-model-buzzasr-pashto",
         "relevance": "specific",
         "flags": [
-          "automated_discovery",
-          "generic_summary"
+          "automated_discovery"
         ]
       },
       {
         "id": "candidate-hf-model-tinyopsec-minicpm5-2b-sft-pashto-gguf",
         "relevance": "specific",
         "flags": [
-          "automated_discovery",
-          "generic_summary"
+          "automated_discovery"
         ]
       },
       {
         "id": "candidate-hf-model-nassimjp-minicpm5-1b-pashto",
         "relevance": "specific",
         "flags": [
-          "automated_discovery",
-          "generic_summary"
+          "automated_discovery"
         ]
       },
       {
@@ -2703,7 +2513,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -2711,8 +2520,7 @@
         "id": "candidate-hf-model-nassimjp-lfm2-5-2-6b-pashto-zi",
         "relevance": "specific",
         "flags": [
-          "automated_discovery",
-          "generic_summary"
+          "automated_discovery"
         ]
       },
       {
@@ -2720,7 +2528,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "generic_summary",
           "missing_license"
         ]
       },
@@ -2736,25 +2543,21 @@
         "id": "candidate-hf-model-nassimjp-da-the-pashto-empowerment-gguf",
         "relevance": "specific",
         "flags": [
-          "automated_discovery",
-          "generic_summary"
+          "automated_discovery"
         ]
       },
       {
         "id": "candidate-hf-model-nassimjp-minicpm5-pashto-native-gguf",
         "relevance": "specific",
         "flags": [
-          "automated_discovery",
-          "generic_summary"
+          "automated_discovery"
         ]
       },
       {
         "id": "candidate-hf-dataset-nassimjp-persian-pashto-cache",
         "relevance": "specific",
         "flags": [
-          "automated_discovery",
-          "generic_summary",
-          "missing_tasks"
+          "automated_discovery"
         ]
       },
       {
@@ -2762,7 +2565,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -2779,7 +2581,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -2796,7 +2597,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "generic_summary",
           "missing_tasks",
           "missing_license"
         ]
@@ -2806,7 +2606,6 @@
         "relevance": "specific",
         "flags": [
           "automated_discovery",
-          "generic_summary",
           "missing_tasks"
         ]
       },
@@ -2814,9 +2613,7 @@
         "id": "candidate-hf-dataset-nassimjp-pashto-psychology-reasoning-responses",
         "relevance": "specific",
         "flags": [
-          "automated_discovery",
-          "generic_summary",
-          "missing_tasks"
+          "automated_discovery"
         ]
       },
       {
@@ -4981,5 +4778,17 @@
       "next": "2027-01-09"
     }
   ],
-  "simulation": false
+  "simulation": false,
+  "history": {
+    "2026-10-12": 325,
+    "2026-10-15": 329,
+    "2026-10-16": 330,
+    "2026-10-20": 333,
+    "2026-10-31": 332,
+    "2026-11-14": 333,
+    "2026-12-02": 335,
+    "2026-12-26": 342,
+    "2026-12-27": 368,
+    "2026-12-28": 365
+  }
 }

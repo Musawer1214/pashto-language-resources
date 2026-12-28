@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-27T00:00:00Z",
+  "generated_on": "2026-12-28T00:00:00Z",
   "count": 179,
   "resources": [
     {
@@ -1322,6 +1322,8 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "license": "mit",
+      "license_url": "https://github.com/Fazlullahmamond/Pashto-Typing",
       "summary": "Pashto-focused interactive project discovered from github for demonstration and quick evaluation.",
       "primary_use": "Interactive Pashto demo and quick qualitative validation",
       "tasks": [
@@ -2190,8 +2192,10 @@
       "suggested_tasks": [
         "dictionary"
       ],
+      "license": "cc-by-4.0",
+      "license_url": "https://zenodo.org/records/17487678",
       "summary": "Candidate resource returned from Zenodo search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Check the language split and sampling method for possible relevance to dictionary lookup.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -2208,7 +2212,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "placeholder_primary_use",
         "missing_tasks"
       ]
     },
@@ -2224,7 +2227,7 @@
         "asr"
       ],
       "summary": "Candidate project app returned from Hugging Face Spaces Pashto search.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Inspect the project documentation and examples for possible relevance to speech recognition.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -2241,7 +2244,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "placeholder_primary_use",
         "missing_tasks"
       ]
     },
@@ -2257,7 +2259,7 @@
         "asr"
       ],
       "summary": "Candidate project app returned from Hugging Face Spaces Pashto search.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Inspect the project documentation and examples for possible relevance to speech recognition.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -2274,7 +2276,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "placeholder_primary_use",
         "missing_tasks"
       ]
     },
@@ -2321,6 +2322,8 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "license": "cc-by-4.0",
+      "license_url": "https://zenodo.org/records/15010591",
       "summary": "This paper was prepared after the Particle Workshop (Cambridge, 30-31 October 2008) for the prospective conference volume. I am grateful to the audience of the Particle Workshop in Cambrigde, October 30-31, 2008 and personally to Anders Hol",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2352,7 +2355,9 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
-      "summary": "Candidate record returned from DataCite DOI search for Pashto.",
+      "license": "cc-by-4.0",
+      "license_url": "https://zenodo.org/doi/10.5281/zenodo.18325729",
+      "summary": "Project on zenodo.org. License — cc-by-4.0.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
       "tags": [
@@ -2547,7 +2552,7 @@
         "asr"
       ],
       "summary": "Candidate project app returned from Hugging Face Spaces Pashto search.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Inspect the project documentation and examples for possible relevance to speech recognition.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -2564,7 +2569,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "placeholder_primary_use",
         "missing_tasks"
       ]
     },
@@ -2577,6 +2581,8 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "license": "gpl-3.0",
+      "license_url": "https://github.com/IhyaCommunity/Khushkhat-Extension",
       "summary": "Beautifies Arabic, Persian, Urdu, Pashto and other right-to-left (RTL) languages",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2645,6 +2651,8 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "license": "mit",
+      "license_url": "https://github.com/LGUG2Z/tashkil",
       "summary": "A lightweight Rust library for removing Arabic diacritics",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2715,7 +2723,7 @@
         "ocr"
       ],
       "summary": "Text-to-image conversion (OCR) for Pashto and Chinese, with a view towards comprehensive, multi-lingual OCR",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Inspect the implementation and dependencies for possible relevance to optical character recognition.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -2735,7 +2743,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "placeholder_primary_use",
         "missing_tasks"
       ]
     },
@@ -2751,7 +2758,7 @@
         "speech"
       ],
       "summary": "Introduction Multi-Language Conversational Telephone Speech 2011 – Central Asian was developed by the Linguistic Data Consortium (LDC) and is comprised of approximately 37 hours of telephone speech in three distinct language varieties of Ce",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Check the language split and sampling method for possible relevance to speech data.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -2768,7 +2775,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "placeholder_primary_use",
         "missing_tasks"
       ]
     },
@@ -2814,9 +2820,11 @@
       "source": "datacite",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "nlp"
+      ],
       "summary": "NAVOIY-TERRA v1.0 is the first open-access computational corpus of Alisher Navoi's (1441-1501) literary works, featuring fractal semantic annotations and a nine-language Plural-Lingual Translation (PLT) layer. Contents: 26 authentic texts i",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Check the language split and sampling method for possible relevance to text processing.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -2833,7 +2841,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "placeholder_primary_use",
         "missing_tasks"
       ]
     },
@@ -2879,9 +2886,11 @@
       "source": "dataverse",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "nlp"
+      ],
       "summary": "RATS Language Identification was developed by the Linguistic Data Consortium (LDC) and is comprised of approximately 5,400 hours of Levantine Arabic, Farsi, Dari, Pashto and Urdu conversational telephone speech with annotation of speech seg",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Check the language split and sampling method for possible relevance to text processing.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -2898,7 +2907,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "placeholder_primary_use",
         "missing_tasks"
       ]
     },
@@ -2914,7 +2922,7 @@
         "speech"
       ],
       "summary": "Abstract Introduction RATS Low Speech Density was developed by the Linguistic Data Consortium (LDC) and is comprised of approximately 87 hours of English, Levantine Arabic, Farsi, Pashto and Urdu speech and non-speech samples. The recording",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Check the language split and sampling method for possible relevance to speech data.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -2931,7 +2939,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "placeholder_primary_use",
         "missing_tasks"
       ]
     },
@@ -2978,7 +2985,7 @@
         "speech"
       ],
       "summary": "Introduction RATS Speech Activity Detection was developed by the Linguistic Data Consortium (LDC) and is comprised of approximately 3,000 hours of Levantine Arabic, English, Farsi, Pashto, and Urdu conversational telephone speech with autom",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Check the language split and sampling method for possible relevance to speech data.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -2995,7 +3002,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "placeholder_primary_use",
         "missing_tasks"
       ]
     },
@@ -3008,6 +3014,8 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "license": "mit",
+      "license_url": "https://github.com/sinaahmadi/PersoArabicLID",
       "summary": "PALI: Language identification for Perso-Arabic Scripts",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3104,6 +3112,8 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "license": "cc-by-4.0",
+      "license_url": "https://zenodo.org/records/15041544",
       "summary": "This is a draft of my conference talk prepared for the 'Typology of Morphosyntactic Parameters 2016' conference (Moscow, 12-14 October 2016). I discuss the perspectives of developing a parametric theory of endoclitics and offer empiric gene",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3171,8 +3181,8 @@
       "license": "mit",
       "license_url": "https://huggingface.co/ijazulhaq/bert-base-pashto-c/blob/01a93d2533cacf04670c7299cf82e17288e0d27f/README.md",
       "access_type": "open",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Model on huggingface.co. Tasks — text processing. License — mit.",
+      "primary_use": "Check the model card and evaluation results for text processing.",
       "tasks": [
         "nlp"
       ],
@@ -3189,9 +3199,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "placeholder_primary_use",
-        "generic_summary"
+        "automated_discovery"
       ]
     },
     {
@@ -3203,7 +3211,9 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
-      "summary": "Candidate record returned from DataCite DOI search for Pashto.",
+      "license": "cc-by-4.0",
+      "license_url": "https://zenodo.org/doi/10.5281/zenodo.18324878",
+      "summary": "Project on zenodo.org. License — cc-by-4.0.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
       "tags": [
@@ -3237,7 +3247,7 @@
         "typography"
       ],
       "summary": "Extra Arabic fonts for Slackware Linux",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Inspect the project documentation and examples for possible relevance to typography.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -3257,7 +3267,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "placeholder_primary_use",
         "missing_tasks"
       ]
     },
@@ -3307,7 +3316,7 @@
         "linguistics"
       ],
       "summary": "Abstract German and Pashto are members of the Indo-European language family, yet they belong to different branches—Germanic and Indo-Iranian, respectively. Despite their geographical separation and independent development, both languages re",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Inspect the project documentation and examples for possible relevance to linguistics.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -3324,7 +3333,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "placeholder_primary_use",
         "missing_tasks"
       ]
     },
@@ -3371,7 +3379,7 @@
         "linguistics"
       ],
       "summary": "Abstract Hindko is an important Indo-Aryan language spoken in northern Pakistan. Its relationship with neighboring languages such as Punjabi, Saraiki, Pahari, and Potohari has led to debate about whether Hindko should be considered a “mothe",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Inspect the project documentation and examples for possible relevance to linguistics.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -3388,7 +3396,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "placeholder_primary_use",
         "missing_tasks"
       ]
     },
@@ -3404,7 +3411,7 @@
         "speech"
       ],
       "summary": "We introduce the Bilingual Pashtu Speech and Text Dataset (BPSTD) for low-resource language research. BPSTD is a bilingual speech-text dataset created to facilitate research in Pashto voice processing, speech recognition, and text-to-speech",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Check the language split and sampling method for possible relevance to speech data.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -3421,7 +3428,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "placeholder_primary_use",
         "missing_tasks"
       ]
     },
@@ -3437,8 +3443,8 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/junaid008/qehwa-pashto-llm/blob/2b01ac62e1bc02cd52ba5db35d0657a6c5f12a08/README.md",
       "access_type": "open",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "summary": "Model on huggingface.co. Tasks — language modeling. License — apache-2.0.",
+      "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -3455,9 +3461,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "placeholder_primary_use",
-        "generic_summary"
+        "automated_discovery"
       ]
     },
     {
@@ -3504,7 +3508,7 @@
         "llm"
       ],
       "summary": "Recent advances in Large Language Models (LLMs) have shown remarkable capability and now sit at the center of this revolution, delivering strong performance across diverse Natural Language Processing (NLP) and multilingualism tasks. LLMs sh",
-      "primary_use": "Automated discovery entry for Pashto resource tracking.",
+      "primary_use": "Inspect the project documentation and examples for possible relevance to language modeling.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -3521,7 +3525,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "placeholder_primary_use",
         "missing_tasks"
       ]
     },
@@ -3537,8 +3540,8 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/hasnainayaz/qehwa-pashto-llm-gguf/blob/bfe96cefc3a01f6f39bfed5fc3428fa31c048adb/README.md",
       "access_type": "open",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Tasks — language modeling. License — apache-2.0.",
+      "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -3554,8 +3557,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "generic_summary"
+        "automated_discovery"
       ]
     },
     {
@@ -3570,9 +3572,12 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/datasets/tasal9/ZamAI-Pashto-Dataset-Cleaned/blob/172be3ccafca84abfcdd30db18559a7676b00668/README.md",
       "access_type": "open",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "summary": "Dataset on huggingface.co. Tasks — language modeling, text processing. License — apache-2.0.",
+      "primary_use": "Check the language split and sampling method for language modeling, text processing.",
+      "tasks": [
+        "llm",
+        "nlp"
+      ],
       "tags": [
         "pashto",
         "dataset"
@@ -3585,9 +3590,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "generic_summary",
-        "missing_tasks"
+        "automated_discovery"
       ]
     },
     {
@@ -3602,8 +3605,8 @@
       "license": "fair-noncommercial-research-license",
       "license_url": "https://huggingface.co/TBOGamer22/PakhtoVoice-Orpheus-60H/blob/5956ed31f66bc2bbd45bcd038a53644dacbab91f/README.md",
       "access_type": "open",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Tasks — speech synthesis. License — fair-noncommercial-research-license.",
+      "primary_use": "Check the model card and evaluation results for speech synthesis.",
       "tasks": [
         "tts"
       ],
@@ -3619,8 +3622,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "generic_summary"
+        "automated_discovery"
       ]
     },
     {
@@ -3637,8 +3639,8 @@
       "license": "fair-noncommercial-research-license",
       "license_url": "https://huggingface.co/mradermacher/PakhtoVoice-Orpheus-60H-GGUF/blob/dd8939cc8db13c49c2bdfa3cb580fab3128e0cb1/README.md",
       "access_type": "open",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Title suggests — language modeling. License — fair-noncommercial-research-license.",
+      "primary_use": "Check the model card and evaluation results for possible relevance to language modeling.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -3653,7 +3655,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "generic_summary",
         "missing_tasks"
       ]
     },
@@ -3665,12 +3666,14 @@
       "source": "huggingface",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "nlp"
+      ],
       "license": "mit",
       "license_url": "https://huggingface.co/datasets/junaid008/pashto-largest-corpus/blob/f2ce32258746ce67ea9e43b9d0bc2a164f4d3948/README.md",
       "access_type": "gated",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Dataset on huggingface.co. Title suggests — text processing. License — mit.",
+      "primary_use": "Check the language split and sampling method for possible relevance to text processing.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -3685,7 +3688,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "generic_summary",
         "missing_tasks"
       ]
     },
@@ -3761,9 +3763,12 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/datasets/junaid008/Pashto-100k-Pairs/blob/1fa5ea98da2faadb64784a6087c171ef055f85b7/README.md",
       "access_type": "open",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "summary": "Dataset on huggingface.co. Tasks — language modeling, machine translation. License — apache-2.0.",
+      "primary_use": "Check the language split and sampling method for language modeling, machine translation.",
+      "tasks": [
+        "llm",
+        "mt"
+      ],
       "tags": [
         "pashto",
         "dataset"
@@ -3776,9 +3781,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "generic_summary",
-        "missing_tasks"
+        "automated_discovery"
       ]
     },
     {
@@ -3795,7 +3798,7 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/spaces/junaid008/qehwa-pashto-llm/blob/93c7df99c879f8f61b26460af14469406f0d4872/README.md",
       "summary": "Candidate project app returned from Hugging Face Spaces Pashto search.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "primary_use": "Inspect the project documentation and examples for possible relevance to language modeling.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -3824,9 +3827,11 @@
       "review_state": "automated_verified",
       "suggested_tasks": [],
       "access_type": "open",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "summary": "Dataset on huggingface.co. Tasks — language modeling.",
+      "primary_use": "Check the language split and sampling method for language modeling.",
+      "tasks": [
+        "llm"
+      ],
       "tags": [
         "pashto",
         "dataset"
@@ -3839,9 +3844,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "generic_summary",
-        "missing_tasks"
+        "automated_discovery"
       ]
     },
     {
@@ -3852,12 +3855,14 @@
       "source": "huggingface",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [],
+      "suggested_tasks": [
+        "nlp"
+      ],
       "license": "mit",
       "license_url": "https://huggingface.co/datasets/Tensor-Labs/pashto-largest-corpus/blob/f2ce32258746ce67ea9e43b9d0bc2a164f4d3948/README.md",
       "access_type": "gated",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Dataset on huggingface.co. Title suggests — text processing. License — mit.",
+      "primary_use": "Check the language split and sampling method for possible relevance to text processing.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -3872,7 +3877,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "generic_summary",
         "missing_tasks"
       ]
     },
@@ -3884,15 +3888,15 @@
       "source": "huggingface",
       "status": "verified",
       "review_state": "automated_verified",
-      "suggested_tasks": [
-        "asr"
-      ],
+      "suggested_tasks": [],
       "license": "mit",
       "license_url": "https://huggingface.co/datasets/Sabtain-Dev/Pashto-ASR-Dataset/blob/d26d463b855fbb3130f8277dfbb034dd5225c511/README.md",
       "access_type": "open",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "summary": "Dataset on huggingface.co. Tasks — speech recognition. License — mit.",
+      "primary_use": "Check the language split and sampling method for speech recognition.",
+      "tasks": [
+        "asr"
+      ],
       "tags": [
         "pashto",
         "dataset"
@@ -3905,9 +3909,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "generic_summary",
-        "missing_tasks"
+        "automated_discovery"
       ]
     },
     {
@@ -3922,8 +3924,8 @@
       "license": "mit",
       "license_url": "https://huggingface.co/Sabtain-Dev/Whisper-Pashto-LORA/blob/f638e0d7ac5fc8d6fe579988bee6bf17ef76c18f/README.md",
       "access_type": "open",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Tasks — speech recognition. License — mit.",
+      "primary_use": "Check the model card and evaluation results for speech recognition.",
       "tasks": [
         "asr"
       ],
@@ -3939,8 +3941,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "generic_summary"
+        "automated_discovery"
       ]
     },
     {
@@ -3981,10 +3982,13 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [
+        "nlp",
         "speech"
       ],
+      "license": "cc-by-4.0",
+      "license_url": "https://zenodo.org/records/19323537",
       "summary": "The dataset consists of ~35,000 audio clips spanning seven major Pakistani languages: Urdu, Punjabi, Pashto, Sindhi, Saraiki, Balochi, and Kashmiri. The dataset combines publicly available sources with manually collected data to address the",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "primary_use": "Check the language split and sampling method for possible relevance to text processing, speech data.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -4015,9 +4019,11 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/datasets/tasal9/ZamAi-Pashto-Datasets-V2/blob/0a6398601118980bdbda56c9fcc6e52a47373507/README.md",
       "access_type": "open",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "summary": "Dataset on huggingface.co. Tasks — language modeling. License — apache-2.0.",
+      "primary_use": "Check the language split and sampling method for language modeling.",
+      "tasks": [
+        "llm"
+      ],
       "tags": [
         "pashto",
         "dataset"
@@ -4030,9 +4036,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "generic_summary",
-        "missing_tasks"
+        "automated_discovery"
       ]
     },
     {
@@ -4047,9 +4051,11 @@
       "license": "cc-by-4.0",
       "license_url": "https://huggingface.co/datasets/tasal9/zamai-pashto-voice2voice/blob/19e1bf48dde14bf361f4d39f0bdba5093da67743/README.md",
       "access_type": "open",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "summary": "Dataset on huggingface.co. Tasks — speech recognition. License — cc-by-4.0.",
+      "primary_use": "Check the language split and sampling method for speech recognition.",
+      "tasks": [
+        "asr"
+      ],
       "tags": [
         "pashto",
         "dataset"
@@ -4062,9 +4068,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "generic_summary",
-        "missing_tasks"
+        "automated_discovery"
       ]
     },
     {
@@ -4108,9 +4112,11 @@
       "license": "cc-by-sa-4.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/pashto-wikipedia-sft/blob/a126339341ba88d9b85679f569494069cb8dbfb3/README.md",
       "access_type": "open",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "summary": "Dataset on huggingface.co. Tasks — language modeling. License — cc-by-sa-4.0.",
+      "primary_use": "Check the language split and sampling method for language modeling.",
+      "tasks": [
+        "llm"
+      ],
       "tags": [
         "pashto",
         "dataset"
@@ -4123,9 +4129,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "generic_summary",
-        "missing_tasks"
+        "automated_discovery"
       ]
     },
     {
@@ -4140,9 +4144,12 @@
       "license": "mit",
       "license_url": "https://huggingface.co/datasets/tasal9/ZamAI-Pashto-High-Qualituly-Dataset/blob/ecd0b2dcc32e16bb987509ec02d00e64f37cece0/README.md",
       "access_type": "open",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "summary": "Dataset on huggingface.co. Tasks — language modeling, machine translation. License — mit.",
+      "primary_use": "Check the language split and sampling method for language modeling, machine translation.",
+      "tasks": [
+        "llm",
+        "mt"
+      ],
       "tags": [
         "pashto",
         "dataset"
@@ -4155,9 +4162,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "generic_summary",
-        "missing_tasks"
+        "automated_discovery"
       ]
     },
     {
@@ -4172,8 +4177,8 @@
       "license": "mit",
       "license_url": "https://huggingface.co/BuzzASR/pashto/blob/0f96a4421b88eb0ce9dca74c7d6c434665169982/README.md",
       "access_type": "open",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Tasks — speech recognition. License — mit.",
+      "primary_use": "Check the model card and evaluation results for speech recognition.",
       "tasks": [
         "asr"
       ],
@@ -4189,8 +4194,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "generic_summary"
+        "automated_discovery"
       ]
     },
     {
@@ -4205,8 +4209,8 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/tinyopsec/MiniCPM5-2B-SFT-Pashto-GGUF/blob/bc57fc67b1c0e1de3ea4f4f040bbe2b82acfd69a/README.md",
       "access_type": "open",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Tasks — language modeling. License — apache-2.0.",
+      "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -4222,8 +4226,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "generic_summary"
+        "automated_discovery"
       ]
     },
     {
@@ -4238,8 +4241,8 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/nassimjp/MiniCPM5-1B-Pashto/blob/88c7da05ac5231f32fd942aa63f69bee5a99399e/README.md",
       "access_type": "open",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Tasks — language modeling. License — apache-2.0.",
+      "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -4255,8 +4258,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "generic_summary"
+        "automated_discovery"
       ]
     },
     {
@@ -4273,8 +4275,8 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/mradermacher/LFM2.5-2.6B-Pashto-Zi-b-GGUF/blob/b2695efd75efb6a95f499c74cf7183746e997a15/README.md",
       "access_type": "open",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Title suggests — language modeling. License — apache-2.0.",
+      "primary_use": "Check the model card and evaluation results for possible relevance to language modeling.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -4289,7 +4291,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "generic_summary",
         "missing_tasks"
       ]
     },
@@ -4305,8 +4306,8 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/nassimjp/LFM2.5-2.6B-Pashto-Zi/blob/b21bf5e1f23406e286042a2dcbf221163338d8d8/README.md",
       "access_type": "open",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Tasks — language modeling. License — apache-2.0.",
+      "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -4322,8 +4323,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "generic_summary"
+        "automated_discovery"
       ]
     },
     {
@@ -4336,8 +4336,8 @@
       "review_state": "automated_verified",
       "suggested_tasks": [],
       "access_type": "open",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Tasks — speech recognition.",
+      "primary_use": "Check the model card and evaluation results for speech recognition.",
       "tasks": [
         "asr"
       ],
@@ -4353,8 +4353,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "generic_summary"
+        "automated_discovery"
       ]
     },
     {
@@ -4369,8 +4368,8 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/nassimjp/Da-The-Pashto-Empowerment-GGUF/blob/fc09febe61a41a0f92cf1f543aea2908b88b714a/README.md",
       "access_type": "open",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Tasks — language modeling. License — apache-2.0.",
+      "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -4386,8 +4385,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "generic_summary"
+        "automated_discovery"
       ]
     },
     {
@@ -4402,8 +4400,8 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/nassimjp/MiniCPM5-Pashto-Native-GGUF/blob/0935e5b0876be9d4c1e744a6b21557b9c1a6e0ce/README.md",
       "access_type": "open",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Tasks — language modeling. License — apache-2.0.",
+      "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -4419,8 +4417,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "generic_summary"
+        "automated_discovery"
       ]
     },
     {
@@ -4435,9 +4432,11 @@
       "license": "mit",
       "license_url": "https://huggingface.co/datasets/nassimjp/Persian-Pashto-Cache/blob/55ac36097cf809233aba4cd61199eb23c6aa4c99/README.md",
       "access_type": "open",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "summary": "Dataset on huggingface.co. Tasks — machine translation. License — mit.",
+      "primary_use": "Check the language split and sampling method for machine translation.",
+      "tasks": [
+        "mt"
+      ],
       "tags": [
         "pashto",
         "dataset"
@@ -4450,9 +4449,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "generic_summary",
-        "missing_tasks"
+        "automated_discovery"
       ]
     },
     {
@@ -4469,8 +4466,8 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/mradermacher/MiniCPM-V-4.7-1B-Pashto-Base-GGUF/blob/2706e2f9473f6ab681c13f5f4526d9dce3ad983f/README.md",
       "access_type": "open",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Model on huggingface.co. Title suggests — language modeling. License — apache-2.0.",
+      "primary_use": "Check the model card and evaluation results for possible relevance to language modeling.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -4485,7 +4482,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "generic_summary",
         "missing_tasks"
       ]
     },
@@ -4501,7 +4497,7 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/shafiq112145/pashto-frontier-blindspots/blob/2b375392fa00bf2919f3c9ea191f35054c0d11f0/README.md",
       "access_type": "open",
-      "summary": "Candidate model returned from Hugging Face search for Pashto.",
+      "summary": "Model on huggingface.co. License — apache-2.0.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
       "tasks": [],
       "tags": [
@@ -4517,7 +4513,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "generic_summary",
         "missing_tasks"
       ]
     },
@@ -4534,8 +4529,8 @@
         "tts"
       ],
       "access_type": "gated",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
+      "summary": "Dataset on huggingface.co. Title suggests — speech data, speech synthesis.",
+      "primary_use": "Check the language split and sampling method for possible relevance to speech data, speech synthesis.",
       "tasks": [],
       "tags": [
         "pashto",
@@ -4550,7 +4545,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "generic_summary",
         "missing_tasks"
       ]
     },
@@ -4566,7 +4560,7 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/pashto-psychology-questions/blob/dca920d907cec1a113f5f38ce0c4056f28b5609f/README.md",
       "access_type": "open",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
+      "summary": "Dataset on huggingface.co. License — apache-2.0.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
       "tasks": [],
       "tags": [
@@ -4582,7 +4576,6 @@
       "direct_pashto_signal": true,
       "quality_flags": [
         "automated_discovery",
-        "generic_summary",
         "missing_tasks"
       ]
     },
@@ -4598,9 +4591,12 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/Pashto-Psychology-Reasoning-Responses/blob/fe97159c60adea420390bf04e003f0ee1922f712/README.md",
       "access_type": "open",
-      "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
-      "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
-      "tasks": [],
+      "summary": "Dataset on huggingface.co. Tasks — language modeling, machine translation. License — apache-2.0.",
+      "primary_use": "Check the language split and sampling method for language modeling, machine translation.",
+      "tasks": [
+        "llm",
+        "mt"
+      ],
       "tags": [
         "pashto",
         "dataset"
@@ -4613,9 +4609,7 @@
       "signal_origin": "direct",
       "direct_pashto_signal": true,
       "quality_flags": [
-        "automated_discovery",
-        "generic_summary",
-        "missing_tasks"
+        "automated_discovery"
       ]
     },
     {
@@ -4659,7 +4653,7 @@
       "license": "cc-by-sa-4.0",
       "license_url": "https://huggingface.co/datasets/Noor-Khan/noor-pashto-corpus-v1.0",
       "summary": "Noor Khan’s Pashto text corpus, version 1.0.",
-      "primary_use": "Explore Pashto text data.",
+      "primary_use": "Check the language split and sampling method for text processing.",
       "tasks": [
         "nlp"
       ],
@@ -4859,7 +4853,7 @@
       "license_url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-pashto",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -4891,7 +4885,7 @@
       "license_url": "https://huggingface.co/datasets/nassimjp/aya-stf-pashto",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -4923,7 +4917,7 @@
       "license_url": "https://huggingface.co/datasets/nassimjp/classic-pashto-reasoning-jokes",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -4955,7 +4949,7 @@
       "license_url": "https://huggingface.co/datasets/nassimjp/common-voice-27-pashto-text",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto speech",
+      "primary_use": "Check the language split and sampling method for speech data.",
       "tasks": [
         "speech"
       ],
@@ -4987,7 +4981,7 @@
       "license_url": "https://huggingface.co/datasets/nassimjp/fible-pashto-reasoning",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -5019,7 +5013,7 @@
       "license_url": "https://huggingface.co/datasets/nassimjp/pashto-chat-9k",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -5051,7 +5045,7 @@
       "license_url": "https://huggingface.co/datasets/nassimjp/pashto-ethics-based-reasoning",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -5083,7 +5077,7 @@
       "license_url": "https://huggingface.co/datasets/nassimjp/pashto-humor-stf",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -5115,7 +5109,7 @@
       "license_url": "https://huggingface.co/datasets/nassimjp/PashtoAiQamus-Q",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -5147,7 +5141,7 @@
       "license_url": "https://huggingface.co/datasets/PLDA-Pashto/pashto-clean-sentences-v1",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm, nlp",
+      "primary_use": "Check the language split and sampling method for language modeling, text processing.",
       "tasks": [
         "llm",
         "nlp"
@@ -5180,7 +5174,7 @@
       "license_url": "https://huggingface.co/ihanif/pashto-kenlm-5gram",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto nlp",
+      "primary_use": "Check the model card and evaluation results for text processing.",
       "tasks": [
         "nlp"
       ],
@@ -5212,7 +5206,7 @@
       "license_url": "https://huggingface.co/ihanif/pashto-tokenizer",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto nlp",
+      "primary_use": "Check installation and supported inputs for text processing.",
       "tasks": [
         "nlp"
       ],
@@ -5244,7 +5238,7 @@
       "license_url": "https://www.kaggle.com/datasets/junaidaslam00/pakistan-roman-pashto-transliteration",
       "access_type": "open",
       "summary": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
-      "primary_use": "Explore Pashto nlp",
+      "primary_use": "Check the language split and sampling method for text processing.",
       "tasks": [
         "nlp"
       ],
@@ -5276,7 +5270,7 @@
       "license_url": "https://www.kaggle.com/datasets/karimnaimy/pashto-common-voice-26-0-preprocessed",
       "access_type": "open",
       "summary": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
-      "primary_use": "Explore Pashto speech",
+      "primary_use": "Check the language split and sampling method for speech data.",
       "tasks": [
         "speech"
       ],
@@ -5308,7 +5302,7 @@
       "license_url": "https://www.kaggle.com/datasets/karimnaimy/pashto-common-voice-26-0-preprocessed-subset",
       "access_type": "open",
       "summary": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
-      "primary_use": "Explore Pashto speech",
+      "primary_use": "Check the language split and sampling method for speech data.",
       "tasks": [
         "speech"
       ],
@@ -5340,7 +5334,7 @@
       "license_url": "https://huggingface.co/datasets/tasal9/ZamAI-Pashto-Mega-Dataset",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -5372,7 +5366,7 @@
       "license_url": "https://huggingface.co/Cptn-maazff37/whisper-small-Pashto__",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto asr",
+      "primary_use": "Check the model card and evaluation results for speech recognition.",
       "tasks": [
         "asr"
       ],
@@ -5404,7 +5398,7 @@
       "license_url": "https://huggingface.co/mibarhim/whisper-small-pashto",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto asr",
+      "primary_use": "Check the model card and evaluation results for speech recognition.",
       "tasks": [
         "asr"
       ],
@@ -5436,7 +5430,7 @@
       "license_url": "https://huggingface.co/nassimjp/MiniCPM-V-4.7-1B-Pashto-Base-GGUF",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -5468,7 +5462,7 @@
       "license_url": "https://huggingface.co/datasets/Ahmadsajid2026/pashto-engineering-dictionary",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto dictionary",
+      "primary_use": "Check the language split and sampling method for dictionary lookup.",
       "tasks": [
         "dictionary"
       ],
@@ -5500,7 +5494,7 @@
       "license_url": "https://huggingface.co/datasets/junaid008/pak_pashto_roman",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto mt",
+      "primary_use": "Check the language split and sampling method for machine translation.",
       "tasks": [
         "mt"
       ],
@@ -5532,7 +5526,7 @@
       "license_url": "https://huggingface.co/datasets/nassimjp/pashto-english-translation-showcase",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto translation",
+      "primary_use": "Check the language split and sampling method for translation.",
       "tasks": [
         "translation"
       ],
@@ -5564,7 +5558,7 @@
       "license_url": "https://huggingface.co/datasets/nassimjp/Pashto-Legal-Context-2K-Raw-Data",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
         "llm"
       ],
@@ -5596,7 +5590,7 @@
       "license_url": "https://huggingface.co/datasets/nassimjp/pashto-nepali-sft-4ways",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm, mt",
+      "primary_use": "Check the language split and sampling method for language modeling, machine translation.",
       "tasks": [
         "llm",
         "mt"
@@ -5629,7 +5623,7 @@
       "license_url": "https://huggingface.co/datasets/nassimjp/pashto-thai-parallel-corpus",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto nlp",
+      "primary_use": "Check the language split and sampling method for text processing.",
       "tasks": [
         "nlp"
       ],
@@ -5661,7 +5655,7 @@
       "license_url": "https://huggingface.co/datasets/nassimjp/spanish-pashto-parallel-reverse-corpus",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto nlp",
+      "primary_use": "Check the language split and sampling method for text processing.",
       "tasks": [
         "nlp"
       ],
@@ -5693,7 +5687,7 @@
       "license_url": "https://huggingface.co/datasets/nassimjp/turkish-pashto-parallel-corpus",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto nlp",
+      "primary_use": "Check the language split and sampling method for text processing.",
       "tasks": [
         "nlp"
       ],
@@ -5725,7 +5719,7 @@
       "license_url": "https://huggingface.co/muumair11/Qehwa-Pashto-LLM-Q4_K_M-GGUF",
       "access_type": "open",
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
-      "primary_use": "Explore Pashto llm",
+      "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
         "llm"
       ],

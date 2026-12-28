@@ -1,7 +1,7 @@
 """Persist minimal public candidate identities between scheduled runs.
 
 No prior score, license or approval is reused. All due rows pass through the
-same publisher checks and publication limits as new discoveries.
+same publisher checks as new discoveries.
 """
 from datetime import date, timedelta
 

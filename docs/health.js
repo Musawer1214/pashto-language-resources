@@ -13,6 +13,33 @@ async function showHealth() {
   let report;
   try { report=await get("health.json"); }
   catch { put(target,"p",text("Report unavailable","راپور نشته","رپورٹ دستیاب نہیں")); return; }
+  const snapshots=Object.entries(report.history || {}).sort(([a],[b])=>a.localeCompare(b));
+  if(snapshots.length>1){
+    const chart=put(target,"details","");
+    chart.className="growth";
+    const [first,last]=[snapshots[0],snapshots.at(-1)];
+    const delta=last[1]-first[1];
+    const number=new Intl.NumberFormat(document.documentElement.lang);
+    const date=new Intl.DateTimeFormat(document.documentElement.lang,{dateStyle:"medium",timeZone:"UTC"});
+    const stamp=day=>date.format(new Date(day+"T00:00:00Z"));
+    const label=put(chart,"summary",text("Catalog growth","د لړلیک وده","فہرست میں اضافہ")+" · ");
+    put(label,"bdi",
+        number.format(first[1])+" → "+number.format(last[1])+" ("+(delta>0?"+":"")+number.format(delta)+")").dir="ltr";
+    put(chart,"p",text("Resources listed on each date, including corrections.",
+        "د هرې نېټې د سرچینو شمېر، له سمونونو سره.",
+        "ہر تاریخ پر درج وسائل کی تعداد، تصحیحات سمیت۔"));
+    const max=Math.max(1,...snapshots.map(([,n])=>n));
+    const rows=put(chart,"div","");
+    rows.className="growth-rows";
+    rows.tabIndex=0;
+    for(const [day,total] of snapshots.slice().reverse()){
+      const row=put(rows,"div","");
+      put(row,"time",stamp(day)).dateTime=day;
+      const bar=put(row,"span","");
+      bar.style.width=(100*total/max)+"%";
+      put(row,"strong",number.format(total));
+    }
+  }
   const labels = {
     publish:text(report.simulation?"Eligible":"Published",report.simulation?"وړ":"خپاره شوي",report.simulation?"اہل":"شائع شدہ"), hold:text("On hold","ځنډول شوي","زیر التوا"),
     exclude:text("Excluded","لرې شوي","خارج"), retry:text("Retry","بیا هڅه","دوبارہ کوشش"),
