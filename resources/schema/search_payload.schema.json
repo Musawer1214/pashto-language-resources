@@ -234,6 +234,116 @@
             "type": "string",
             "minLength": 1
           }
+        },
+        "metadata": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "published": {
+              "type": "string",
+              "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
+            },
+            "created": {
+              "type": "string",
+              "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
+            },
+            "updated": {
+              "type": "string",
+              "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
+            },
+            "checked": {
+              "type": "string",
+              "format": "date"
+            },
+            "added": {
+              "type": "string",
+              "format": "date"
+            },
+            "provider": {
+              "type": "string",
+              "maxLength": 240
+            },
+            "owner": {
+              "type": "string",
+              "maxLength": 240
+            },
+            "library": {
+              "type": "string",
+              "maxLength": 240
+            },
+            "version": {
+              "type": "string",
+              "maxLength": 240
+            },
+            "programming": {
+              "type": "string",
+              "maxLength": 240
+            },
+            "doi": {
+              "type": "string",
+              "maxLength": 240
+            },
+            "venue": {
+              "type": "string",
+              "maxLength": 240
+            },
+            "topics": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "formats": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "activities": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "metrics": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "base_models": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "datasets": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "authors": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "archived": {
+              "type": "boolean"
+            },
+            "rows": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "splits": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          }
         }
       }
     }

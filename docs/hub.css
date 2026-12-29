@@ -139,3 +139,9 @@ footer{padding:26px 0 44px}
 .growth-rows>div{display:grid;grid-template-columns:minmax(7rem,auto) 1fr 3rem;align-items:center;gap:.75rem;padding-block:.25rem}
 .growth-rows span{background:var(--blue);height:.55rem;border-radius:2px}
 .growth-rows strong{text-align:end}
+
+.record-heading{min-width:0;grid-column:2}
+.record-date,.record-facts{font-size:.91rem;line-height:1.5;color:var(--muted);margin-top:.35rem}
+.record-date time{font-weight:600;color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums}
+.record-facts{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+@media(min-width:961px){.filters{grid-template-columns:repeat(auto-fit,minmax(154px,1fr))}}

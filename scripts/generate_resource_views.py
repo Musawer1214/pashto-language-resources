@@ -177,7 +177,7 @@ def _search_record(resource: dict[str, Any]) -> dict[str, Any]:
         "review_state": resource_review_state(resource),
         "suggested_tasks": suggested_tasks(resource),
         **{k: resource[k] for k in (
-            "license", "license_url", "review", "dialect", "domain", "script", "access_type"
+            "license", "license_url", "review", "dialect", "domain", "script", "access_type", "metadata"
         ) if k in resource},
         "summary": resource["summary"],
         "primary_use": resource["primary_use"],
@@ -223,6 +223,20 @@ def main() -> int:
     resources: list[dict[str, Any]] = catalog.get("resources", [])
     updated_on = catalog.get("updated_on", "1970-01-01")
     verified = [resource for resource in resources if resource.get("status") == "verified"]
+
+    metadata_path = Path("resources/catalog/publisher_metadata.json")
+    index = _load_catalog(metadata_path) if metadata_path.exists() else {}
+    for row in verified:
+        entry = index.get(row["id"], {})
+        details = {}
+        if entry.get("url") == row["url"]:
+            details = {**entry.get("facts", {}), **{k: entry[k] for k in ("added", "checked", "provider") if k in entry}}
+        if row.get("year"):
+            details.setdefault("published", str(row["year"]))
+        if row.get("authors"):
+            details.setdefault("authors", row["authors"])
+        if details:
+            row["metadata"] = details
 
     grouped: dict[str, list[dict[str, Any]]] = {category: [] for category in CATEGORY_CONFIG}
     for resource in verified:

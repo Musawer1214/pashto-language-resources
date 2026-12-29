@@ -1,0 +1,5763 @@
+{
+  "benchmark-belebele-pbt-arab": {
+    "url": "https://huggingface.co/datasets/facebook/belebele",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2023-09-01",
+      "updated": "2026-11-30",
+      "owner": "facebook",
+      "activities": [
+        "question-answering",
+        "zero-shot-classification",
+        "text-classification",
+        "multiple-choice"
+      ],
+      "formats": [
+        "jsonl",
+        "py",
+        "zip"
+      ]
+    },
+    "added": "2026-02-15"
+  },
+  "benchmark-fleurs-ps-af": {
+    "url": "https://huggingface.co/datasets/google/fleurs",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2022-04-19",
+      "updated": "2026-05-15",
+      "owner": "google",
+      "activities": [
+        "automatic-speech-recognition"
+      ],
+      "formats": [
+        "parquet",
+        "tsv",
+        "zip"
+      ]
+    },
+    "added": "2026-02-15"
+  },
+  "benchmark-flores-200-pbt-arab": {
+    "url": "https://github.com/facebookresearch/flores/tree/main/flores200",
+    "checked": "2026-12-29",
+    "provider": "github",
+    "facts": {
+      "created": "2019-02-01",
+      "updated": "2023-11-20",
+      "owner": "facebookresearch",
+      "programming": "Python",
+      "archived": true
+    },
+    "added": "2026-02-15"
+  },
+  "candidate-arxiv-benchmarking-multilingual-speech-models-on-pashto-zero-shot-asr-script-failure-a": {
+    "url": "http://arxiv.org/abs/2604.04598v1",
+    "checked": "2026-12-29",
+    "provider": "arxiv",
+    "facts": {
+      "published": "2026-04-06",
+      "authors": [
+        "Rahman, Hanif"
+      ],
+      "venue": "arXiv"
+    },
+    "added": "2026-04-09"
+  },
+  "candidate-arxiv-fine-tuning-whisper-for-pashto-asr-strategies-and-scale": {
+    "url": "http://arxiv.org/abs/2604.06507v1",
+    "checked": "2026-12-29",
+    "provider": "arxiv",
+    "facts": {
+      "published": "2026-04-07",
+      "authors": [
+        "Rahman, Hanif"
+      ],
+      "venue": "arXiv"
+    },
+    "added": "2026-04-09"
+  },
+  "candidate-arxiv-pashto-common-voice-building-the-first-open-speech-corpus-for-a-60-million-speak": {
+    "url": "http://arxiv.org/abs/2603.27021v1",
+    "checked": "2026-12-29",
+    "provider": "arxiv",
+    "facts": {
+      "published": "2026-03-27",
+      "authors": [
+        "Rahman, Hanif",
+        "Rehman, Shafeeq ur"
+      ],
+      "venue": "arXiv"
+    },
+    "added": "2026-03-31"
+  },
+  "candidate-arxiv-pashtocorp-a-1-25-billion-word-corpus-evaluation-suite-and-reproducible-pipeline": {
+    "url": "http://arxiv.org/abs/2603.16354v1",
+    "checked": "2026-12-29",
+    "provider": "arxiv",
+    "facts": {
+      "published": "2026-03-17",
+      "authors": [
+        "Rahman, Hanif"
+      ],
+      "venue": "arXiv"
+    },
+    "added": "2026-03-18"
+  },
+  "candidate-arxiv-pashtotts-bench-automated-screening-for-low-resource-non-latin-script-text-to-sp": {
+    "url": "http://arxiv.org/abs/2605.26978v1",
+    "checked": "2026-12-29",
+    "provider": "arxiv",
+    "facts": {
+      "published": "2026-05-26",
+      "authors": [
+        "Rahman, Hanif"
+      ],
+      "venue": "arXiv"
+    },
+    "added": "2026-05-27"
+  },
+  "candidate-arxiv-where-pashto-asr-errors-come-from-read-versus-unscripted-speech-variety-orthogra": {
+    "url": "http://arxiv.org/abs/2612.20675v1",
+    "checked": "2026-12-29",
+    "provider": "arxiv",
+    "facts": {
+      "published": "2026-12-13",
+      "authors": [
+        "Rahman, Hanif"
+      ],
+      "venue": "arXiv"
+    },
+    "added": "2026-12-26"
+  },
+  "candidate-crossref-doing-pashto": {
+    "url": "https://doi.org/10.1080/02690055.2015.1068987",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.1080/02690055.2015.1068987",
+      "published": "2015-10-02",
+      "authors": [
+        "Zeeshan Khan"
+      ],
+      "venue": "Wasafiri"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-crossref-gemination-in-pashto": {
+    "url": "https://doi.org/10.24312/ucp-jll.02.02.405",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.24312/ucp-jll.02.02.405",
+      "published": "2025-03-01",
+      "authors": [
+        "Sawera Biland",
+        "Shakir Ullah",
+        "Noor Ur Rahim"
+      ],
+      "venue": "UCP Journal of Languages & Literature"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-crossref-le-verbe-pashto": {
+    "url": "https://doi.org/10.29091/9783954907083",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.29091/9783954907083",
+      "published": "2019-01-01",
+      "authors": [
+        "Matteo de Chiara",
+        "Daniel Septfonds"
+      ],
+      "venue": "Reichert Verlag eBooks"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-crossref-pashto": {
+    "url": "https://doi.org/10.4324/9780203301524-34",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.4324/9780203301524-34",
+      "published": "2009-01-13",
+      "authors": [
+        "D. N. MacKenzie"
+      ],
+      "venue": "Routledge eBooks"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-crossref-pashto-handwritten-books": {
+    "url": "https://doi.org/10.1163/9789004737358_003",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.1163/9789004737358_003",
+      "published": "2025-07-17",
+      "authors": [
+        "Пелевин Михаил Сергеевич"
+      ],
+      "venue": "BRILL eBooks"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-crossref-pashto-language": {
+    "url": "https://doi.org/10.32388/pxbtfv",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.32388/pxbtfv",
+      "published": "2020-02-02",
+      "authors": [
+        "National Cancer Institute"
+      ],
+      "venue": "Definitions"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-crossref-pashto-preverbs-v": {
+    "url": "https://doi.org/10.1515/if-2025-0007",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.1515/if-2025-0007",
+      "published": "2025-08-01",
+      "authors": [
+        "Matteo de Chiara"
+      ],
+      "venue": "Indogermanische Forschungen"
+    },
+    "added": "2026-03-14"
+  },
+  "candidate-crossref-pashto-tappa": {
+    "url": "https://doi.org/10.4324/9781003604877-9",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.4324/9781003604877-9",
+      "published": "2025-01-29",
+      "authors": [
+        "Anoosh W. Khan"
+      ],
+      "venue": "Routledge eBooks"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-crossref-pashto-verse": {
+    "url": "https://doi.org/10.1017/s0041977x00072700",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.1017/s0041977x00072700",
+      "published": "1958-06-01",
+      "authors": [
+        "D. N. MacKenzie"
+      ],
+      "venue": "Bulletin of the School of Oriental and African Studies"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-crossref-topicalization-in-pashto": {
+    "url": "https://doi.org/10.31703/gssr.2020(v-i).17",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.31703/gssr.2020(v-i).17",
+      "published": "2020-03-30",
+      "venue": "Global Social Sciences Review"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-datacite-dataset-a-bilingual-pashto-speech-and-text-dataset-for-low-resource-language-research-bp": {
+    "url": "https://data.mendeley.com/datasets/x64drybfw4/1",
+    "added": "2026-03-10"
+  },
+  "candidate-datacite-dataset-navoiy-terra-corpus-v1-0-first-computational-corpus-of-alisher-navoi-works-with-": {
+    "url": "https://zenodo.org/doi/10.5281/zenodo.18602634",
+    "checked": "2026-12-29",
+    "provider": "datacite",
+    "facts": {
+      "doi": "10.5281/zenodo.18602634",
+      "published": "2026-03-24",
+      "authors": [
+        "Abdukarimov, Abdurashid Abdulkhamitovich"
+      ]
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-datacite-paper-abstracts-and-authors-in-pashto": {
+    "url": "https://opendata.uni-halle.de//handle/1981185920/124611",
+    "added": "2026-03-18"
+  },
+  "candidate-datacite-paper-abstracts-and-authors-of-dari-and-pashto-articles": {
+    "url": "https://opendata.uni-halle.de//handle/1981185920/124609",
+    "added": "2026-03-18"
+  },
+  "candidate-datacite-paper-cer-hv-a-cer-based-human-in-the-loop-framework-for-cleaning-datasets-applied-to-": {
+    "url": "https://arxiv.org/abs/2601.16713",
+    "added": "2026-02-21"
+  },
+  "candidate-datacite-paper-divorce-and-women-s-rights-should-women-have-equal-rights-pashto": {
+    "url": "https://opendata.uni-halle.de//handle/1981185920/123991",
+    "added": "2026-02-21"
+  },
+  "candidate-datacite-paper-dnn-acoustic-modeling-with-modular-multi-lingual-feature-extraction-networks": {
+    "url": "https://kilthub.cmu.edu/articles/journal_contribution/DNN_acoustic_modeling_with_modular_multi-lingual_feature_extraction_networks/6473330/1",
+    "added": "2026-03-10",
+    "checked": "2026-12-29",
+    "provider": "figshare",
+    "facts": {
+      "published": "2013-12-01",
+      "updated": "2026-03-09",
+      "authors": [
+        "Jonas  Gehring",
+        "Quoc Bao  Nguyen",
+        "Florian Metze",
+        "Alexander Waibel"
+      ],
+      "doi": "10.1184/R1/6473330.v1",
+      "version": "1",
+      "formats": [
+        "pdf"
+      ]
+    }
+  },
+  "candidate-datacite-paper-editorial-note-dari": {
+    "url": "https://opendata.uni-halle.de//handle/1981185920/123994",
+    "added": "2026-02-21"
+  },
+  "candidate-datacite-paper-editorial-note-english": {
+    "url": "https://opendata.uni-halle.de//handle/1981185920/123993",
+    "added": "2026-02-21"
+  },
+  "candidate-datacite-paper-editorial-note-pashto": {
+    "url": "https://opendata.uni-halle.de//handle/1981185920/123995",
+    "added": "2026-02-21"
+  },
+  "candidate-datacite-paper-exploring-gender-specific-plural-markers-in-the-pashto-language": {
+    "url": "https://zenodo.org/doi/10.5281/zenodo.18977159",
+    "checked": "2026-12-29",
+    "provider": "datacite",
+    "facts": {
+      "doi": "10.5281/zenodo.18977159",
+      "published": "2026-03-12",
+      "authors": [
+        "Saqlain Hassan,Zeeshan Ullah Swati*,Muhammad Asim,Ikram Ullah,Saqib Ahmad"
+      ]
+    },
+    "added": "2026-03-14"
+  },
+  "candidate-datacite-paper-exploring-the-phonetic-variation-of-english-loanwords-in-the-pashto-language-a-p": {
+    "url": "https://zenodo.org/doi/10.5281/zenodo.18826045",
+    "checked": "2026-12-29",
+    "provider": "datacite",
+    "facts": {
+      "doi": "10.5281/zenodo.18826045",
+      "published": "2026-03-01",
+      "authors": [
+        "1Saqlain Hassan, 2Aiman Bibi, 3Arooj Hasrat, 4Nayab Naeem"
+      ]
+    },
+    "added": "2026-03-03"
+  },
+  "candidate-datacite-paper-fairness-evaluation-and-inference-level-mitigation-in-llms": {
+    "url": "https://figshare.mq.edu.au/articles/thesis/Fairness_Evaluation_and_Inference_Level_Mitigation_in_LLMs/31093552/1",
+    "added": "2026-02-21",
+    "checked": "2026-12-29",
+    "provider": "figshare",
+    "facts": {
+      "published": "2026-01-21",
+      "updated": "2026-03-18",
+      "authors": [
+        "Afrozah Nadeem"
+      ],
+      "doi": "10.25949/31093552.v1",
+      "version": "1",
+      "formats": [
+        "pdf"
+      ]
+    }
+  },
+  "candidate-datacite-paper-framing-political-bias-in-multilingual-llms-across-pakistani-languages": {
+    "url": "https://arxiv.org/abs/2506.00068",
+    "checked": "2026-12-29",
+    "provider": "arxiv",
+    "facts": {
+      "published": "2025-05-29",
+      "authors": [
+        "Nadeem, Afrozah",
+        "Dras, Mark",
+        "Naseem, Usman"
+      ],
+      "venue": "arXiv"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-datacite-paper-from-scarcity-to-scale-a-release-level-analysis-of-the-pashto-common-voice-datas": {
+    "url": "https://arxiv.org/abs/2602.14062",
+    "checked": "2026-12-29",
+    "provider": "arxiv",
+    "facts": {
+      "published": "2026-02-15",
+      "authors": [
+        "Jahani, Jandad",
+        "Dawodi, Mursal",
+        "Baktash, Jawid Ahmad"
+      ],
+      "venue": "arXiv"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-datacite-paper-hindko-as-a-means-of-prosperity-lingua-franca-in-united-india": {
+    "url": "https://zenodo.org/doi/10.5281/zenodo.19027924",
+    "checked": "2026-12-29",
+    "provider": "datacite",
+    "facts": {
+      "doi": "10.5281/zenodo.19027924",
+      "published": "2026-03-15",
+      "authors": [
+        "Hussain, Zahid"
+      ]
+    },
+    "added": "2026-03-16"
+  },
+  "candidate-datacite-paper-language-technologies-for-humanitarian-aid": {
+    "url": "https://kilthub.cmu.edu/articles/journal_contribution/Language_Technologies_for_Humanitarian_Aid/6606755/1",
+    "added": "2026-03-09",
+    "checked": "2026-12-29",
+    "provider": "figshare",
+    "facts": {
+      "published": "1996-06-01",
+      "updated": "2026-03-08",
+      "authors": [
+        "Jaime G. Carbonell",
+        "Alon Lavie",
+        "Lorraine Levin",
+        "Alan  Black"
+      ],
+      "doi": "10.1184/R1/6606755.v1",
+      "version": "1",
+      "formats": [
+        "pdf"
+      ]
+    }
+  },
+  "candidate-datacite-paper-oasissimp-an-open-source-asian-english-sentence-simplification-dataset": {
+    "url": "https://arxiv.org/abs/2603.14111",
+    "checked": "2026-12-29",
+    "provider": "arxiv",
+    "facts": {
+      "published": "2026-03-14",
+      "authors": [
+        "Liu, Hannah",
+        "Tian, Muxin",
+        "Ali, Iqra",
+        "Gao, Haonan",
+        "Wu, Qiaoyiwen",
+        "Yang, Blair",
+        "Thayasivam, Uthayasanker",
+        "Lee, En-Shiun Annie",
+        "Nakwijit, Pakawat",
+        "Ranathunga, Surangika",
+        "Shekhar, Ravi"
+      ],
+      "venue": "arXiv"
+    },
+    "added": "2026-03-18"
+  },
+  "candidate-datacite-paper-only-2-of-141-global-languages-employ-a-labial-for-tongue-in-1st-position-challe": {
+    "url": "https://zenodo.org/doi/10.5281/zenodo.17807676",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-01-23",
+      "updated": "2026-01-27",
+      "authors": [
+        "Phillips, Michael"
+      ],
+      "doi": "10.5281/zenodo.17807676"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-datacite-paper-pashtocorp-a-1-25-billion-word-corpus-evaluation-suite-and-reproducible-pipeline": {
+    "url": "https://arxiv.org/abs/2603.16354",
+    "checked": "2026-12-29",
+    "provider": "arxiv",
+    "facts": {
+      "published": "2026-03-17",
+      "authors": [
+        "Rahman, Hanif"
+      ],
+      "venue": "arXiv"
+    },
+    "added": "2026-03-18"
+  },
+  "candidate-datacite-paper-phonological-variations-in-regional-accents-a-case-study-of-pashto-dialect": {
+    "url": "https://zenodo.org/doi/10.5281/zenodo.18831951",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-02-28",
+      "updated": "2026-03-02",
+      "authors": [
+        "Sangeen Hassan Khan"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.18831951"
+    },
+    "added": "2026-03-03"
+  },
+  "candidate-datacite-paper-psocr-benchmarking-large-multimodal-models-for-optical-character-recognition-in-": {
+    "url": "https://arxiv.org/abs/2505.10055",
+    "checked": "2026-12-29",
+    "provider": "arxiv",
+    "facts": {
+      "published": "2025-05-15",
+      "authors": [
+        "Haq, Ijazul",
+        "Zhang, Yingjie",
+        "Khan, Irfan Ali"
+      ],
+      "venue": "arXiv"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-datacite-paper-quantitative-modeling-of-saqez-yield-prediction-in-pistacia-atlantica-and-its-co": {
+    "url": "https://sanad.iau.ir/Journal/jrnr/Article/1226583",
+    "added": "2026-02-26"
+  },
+  "candidate-datacite-paper-the-regional-criminal-law-framework-for-the-combat-of-organized-crime-pashto": {
+    "url": "https://opendata.uni-halle.de//handle/1981185920/123975",
+    "added": "2026-02-21"
+  },
+  "candidate-datacite-paper-voices-of-displaced-a-vader-based-sentiment-analysis-of-afghan-repatriates-long-": {
+    "url": "https://zenodo.org/doi/10.5281/zenodo.19017470",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-02-28",
+      "updated": "2026-03-14",
+      "authors": [
+        "Kamran Zaib",
+        "Saqlain Hassan",
+        "Kiran Zahir"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.19017470"
+    },
+    "added": "2026-03-16"
+  },
+  "candidate-datacite-project-comparative-linguistic-analysis-of-german-and-pashto-exploring-structural-phonol": {
+    "url": "https://zenodo.org/doi/10.5281/zenodo.18752070",
+    "checked": "2026-12-29",
+    "provider": "datacite",
+    "facts": {
+      "doi": "10.5281/zenodo.18752070",
+      "published": "2026-02-24",
+      "authors": [
+        "Hussain, Zahid"
+      ]
+    },
+    "added": "2026-02-24"
+  },
+  "candidate-datacite-project-early-pregnancy-loss-pashto": {
+    "url": "https://zenodo.org/doi/10.5281/zenodo.18325729",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-01-21",
+      "updated": "2026-01-22",
+      "authors": [
+        "Repronet"
+      ],
+      "doi": "10.5281/zenodo.18325729"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-datacite-project-fairness-evaluation-and-inference-level-mitigation-in-llms": {
+    "url": "https://figshare.mq.edu.au/articles/thesis/Fairness_Evaluation_and_Inference_Level_Mitigation_in_LLMs/31093552",
+    "added": "2026-03-19",
+    "checked": "2026-12-29",
+    "provider": "figshare",
+    "facts": {
+      "published": "2026-01-21",
+      "updated": "2026-03-18",
+      "authors": [
+        "Afrozah Nadeem"
+      ],
+      "doi": "10.25949/31093552.v1",
+      "version": "1",
+      "formats": [
+        "pdf"
+      ]
+    }
+  },
+  "candidate-datacite-project-female-birth-control-part-i-pashto": {
+    "url": "https://zenodo.org/doi/10.5281/zenodo.18325040",
+    "checked": "2026-12-29",
+    "provider": "datacite",
+    "facts": {
+      "doi": "10.5281/zenodo.18325040",
+      "published": "2026-01-21",
+      "authors": [
+        "Repronet"
+      ]
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-datacite-project-female-birth-control-part-ii-pashto": {
+    "url": "https://zenodo.org/doi/10.5281/zenodo.18325401",
+    "checked": "2026-12-29",
+    "provider": "datacite",
+    "facts": {
+      "doi": "10.5281/zenodo.18325401",
+      "published": "2026-01-21",
+      "authors": [
+        "Repronet"
+      ]
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-datacite-project-hindko-language-a-mother-or-sister-of-local-languages-a-linguistic-perspective": {
+    "url": "https://zenodo.org/doi/10.5281/zenodo.18795440",
+    "checked": "2026-12-29",
+    "provider": "datacite",
+    "facts": {
+      "doi": "10.5281/zenodo.18795440",
+      "published": "2026-02-27",
+      "authors": [
+        "Hussain, Zahid"
+      ]
+    },
+    "added": "2026-02-27"
+  },
+  "candidate-datacite-project-introduction-to-postpartum-care-for-refugee-women-pashto": {
+    "url": "https://zenodo.org/doi/10.5281/zenodo.18324878",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-01-21",
+      "updated": "2026-01-21",
+      "authors": [
+        "repronet"
+      ],
+      "doi": "10.5281/zenodo.18324878"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-datacite-project-similarities-between-pashtun-and-german-populations-a-genetic-perspective": {
+    "url": "https://zenodo.org/doi/10.5281/zenodo.18751992",
+    "checked": "2026-12-29",
+    "provider": "datacite",
+    "facts": {
+      "doi": "10.5281/zenodo.18751992",
+      "published": "2026-02-24",
+      "authors": [
+        "Hussain, Zahid"
+      ]
+    },
+    "added": "2026-02-24"
+  },
+  "candidate-dataverse-dataset-multi-language-conversational-telephone-speech-2011-central-asian": {
+    "url": "https://hdl.handle.net/11272.1/AB2/YW9PX3",
+    "added": "2026-02-21"
+  },
+  "candidate-dataverse-dataset-rats-language-identification": {
+    "url": "https://hdl.handle.net/11272.1/AB2/UP3WJC",
+    "added": "2026-02-21"
+  },
+  "candidate-dataverse-dataset-rats-low-speech-density": {
+    "url": "https://doi.org/10.35111/4ENA-FG30",
+    "added": "2026-02-21"
+  },
+  "candidate-dataverse-dataset-rats-speaker-identification": {
+    "url": "https://doi.org/10.35111/ZQET-2102",
+    "added": "2026-02-21"
+  },
+  "candidate-dataverse-dataset-rats-speech-activity-detection": {
+    "url": "https://hdl.handle.net/11272.1/AB2/1UISJ7",
+    "added": "2026-02-21"
+  },
+  "candidate-gh-code-jawadnoori1718-pashtobench": {
+    "url": "https://github.com/Jawadnoori1718/PashtoBench",
+    "checked": "2026-12-29",
+    "provider": "github",
+    "facts": {
+      "created": "2026-07-10",
+      "updated": "2026-08-03",
+      "owner": "Jawadnoori1718",
+      "programming": "Python",
+      "topics": [
+        "ai-safety",
+        "benchmark",
+        "llm",
+        "llm-evaluation",
+        "low-resource-languages",
+        "multilingual",
+        "nlp",
+        "pashto"
+      ],
+      "archived": false
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-gh-code-lgug2z-tashkil": {
+    "url": "https://github.com/LGUG2Z/tashkil",
+    "checked": "2026-12-29",
+    "provider": "github",
+    "facts": {
+      "created": "2022-10-16",
+      "updated": "2022-10-16",
+      "owner": "LGUG2Z",
+      "programming": "Rust",
+      "topics": [
+        "arabic",
+        "dari",
+        "diacritics",
+        "diacritics-removal",
+        "pashto",
+        "persian",
+        "rust",
+        "text-processing",
+        "urdu"
+      ],
+      "archived": false
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-gh-code-mrychlik-worldly-ocr": {
+    "url": "https://github.com/mrychlik/worldly-ocr",
+    "checked": "2026-12-29",
+    "provider": "github",
+    "facts": {
+      "created": "2018-12-20",
+      "updated": "2020-06-23",
+      "owner": "mrychlik",
+      "programming": "MATLAB",
+      "topics": [
+        "multi-lingual-ocr",
+        "ocr",
+        "pashto"
+      ],
+      "archived": false
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-gh-code-sinaahmadi-persoarabiclid": {
+    "url": "https://github.com/sinaahmadi/PersoArabicLID",
+    "checked": "2026-12-29",
+    "provider": "github",
+    "facts": {
+      "created": "2023-03-25",
+      "updated": "2023-07-11",
+      "owner": "sinaahmadi",
+      "programming": "Python",
+      "topics": [
+        "arabic",
+        "balochi",
+        "brahui",
+        "gilaki",
+        "gorani",
+        "kashmiri",
+        "kurdish",
+        "kurmanji",
+        "language-identification",
+        "mazanderani",
+        "pashto",
+        "persian",
+        "punjabi",
+        "saraiki",
+        "sindhi",
+        "sorani",
+        "southern-kurdish",
+        "torwali",
+        "urdu",
+        "uyghur"
+      ],
+      "archived": false
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-gh-project-amirajorloo-jira-auto-direction-chrome-extension": {
+    "url": "https://github.com/amirajorloo/jira-auto-direction-chrome-extension",
+    "checked": "2026-12-29",
+    "provider": "github",
+    "facts": {
+      "created": "2020-11-30",
+      "updated": "2020-12-19",
+      "owner": "amirajorloo",
+      "programming": "JavaScript",
+      "topics": [
+        "arabic",
+        "chrome-extension",
+        "farsi",
+        "hebrew",
+        "jira",
+        "language",
+        "pashto",
+        "rtl"
+      ],
+      "archived": false
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-gh-project-fazlullahmamond-hadith-collection-pashto": {
+    "url": "https://github.com/Fazlullahmamond/hadith-collection-pashto",
+    "checked": "2026-12-29",
+    "provider": "github",
+    "facts": {
+      "created": "2022-03-16",
+      "updated": "2022-03-16",
+      "owner": "Fazlullahmamond",
+      "programming": "Dart",
+      "topics": [
+        "flutter",
+        "hadith",
+        "islamic",
+        "pashto"
+      ],
+      "archived": false
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-gh-project-haseebjanhamraz-pashtofonts": {
+    "url": "https://github.com/haseebjanhamraz/PashtoFonts",
+    "checked": "2026-12-29",
+    "provider": "github",
+    "facts": {
+      "created": "2023-02-05",
+      "updated": "2023-02-05",
+      "owner": "haseebjanhamraz",
+      "programming": "HTML",
+      "topics": [
+        "fonts",
+        "fontserver",
+        "pashto"
+      ],
+      "archived": false
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-gh-project-ihyacommunity-khushkhat-extension": {
+    "url": "https://github.com/IhyaCommunity/Khushkhat-Extension",
+    "checked": "2026-12-29",
+    "provider": "github",
+    "facts": {
+      "created": "2018-05-13",
+      "updated": "2018-09-19",
+      "owner": "IhyaCommunity",
+      "programming": "TypeScript",
+      "topics": [
+        "addon",
+        "arabic",
+        "beautify",
+        "firefox",
+        "language",
+        "pashto",
+        "persian",
+        "readable",
+        "right-to-left",
+        "rtl",
+        "urdu",
+        "webextension"
+      ],
+      "archived": false
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-gh-project-lecramyajiv-fonts-arabic-extra": {
+    "url": "https://github.com/lecramyajiv/fonts-arabic-extra",
+    "checked": "2026-12-29",
+    "provider": "github",
+    "facts": {
+      "created": "2023-12-18",
+      "updated": "2024-01-27",
+      "owner": "lecramyajiv",
+      "programming": "HTML",
+      "topics": [
+        "arabic",
+        "fonts",
+        "kufi",
+        "kurdish",
+        "linux",
+        "naskh",
+        "otf",
+        "pashto",
+        "sindhi",
+        "slackware",
+        "ttf",
+        "urdu",
+        "webfonts"
+      ],
+      "archived": false
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-gh-project-lecramyajiv-ttf-x2": {
+    "url": "https://github.com/lecramyajiv/ttf-x2",
+    "checked": "2026-12-29",
+    "provider": "github",
+    "facts": {
+      "created": "2024-01-28",
+      "updated": "2024-01-28",
+      "owner": "lecramyajiv",
+      "topics": [
+        "arabic",
+        "dari",
+        "farsi",
+        "fonts",
+        "kurdish",
+        "linux",
+        "modern-turkish-latin",
+        "naskh",
+        "old-turkish",
+        "pashto",
+        "persian",
+        "slackware",
+        "ttf",
+        "uighur",
+        "urdu",
+        "uzbek"
+      ],
+      "archived": false
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-gh-project-mastermoo-pashto-quran": {
+    "url": "https://github.com/mastermoo/pashto-quran",
+    "checked": "2026-12-29",
+    "provider": "github",
+    "facts": {
+      "created": "2020-09-06",
+      "updated": "2020-10-20",
+      "owner": "mastermoo",
+      "programming": "Vue",
+      "topics": [
+        "pashto",
+        "quran"
+      ],
+      "archived": false
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-gh-project-nanonulla-lorem": {
+    "url": "https://github.com/NanoNulla/lorem",
+    "added": "2026-02-21"
+  },
+  "candidate-gh-project-omid-persian-log2vis": {
+    "url": "https://github.com/omid/Persian-Log2Vis",
+    "checked": "2026-12-29",
+    "provider": "github",
+    "facts": {
+      "created": "2011-09-30",
+      "updated": "2024-05-21",
+      "owner": "omid",
+      "programming": "PHP",
+      "topics": [
+        "arabic",
+        "arabic-language",
+        "character",
+        "dari",
+        "farsi",
+        "image",
+        "image-generation",
+        "letter",
+        "logical",
+        "logical-to-visual",
+        "panjabi",
+        "pashto",
+        "pashto-language",
+        "persian",
+        "persian-language",
+        "persian-log2vis",
+        "php",
+        "urdu",
+        "visual"
+      ],
+      "archived": false
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-gh-project-sabtain-dev-stt-whisper-pashto": {
+    "url": "https://github.com/Sabtain-Dev/STT-Whisper-Pashto",
+    "checked": "2026-12-29",
+    "provider": "github",
+    "facts": {
+      "created": "2026-05-22",
+      "updated": "2026-11-21",
+      "owner": "Sabtain-Dev",
+      "programming": "Jupyter Notebook",
+      "topics": [
+        "finetune",
+        "pashto",
+        "speechtotext",
+        "whisper"
+      ],
+      "archived": false
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-gh-project-shahzamanpatan-pashto-baran": {
+    "url": "https://github.com/ShahZamanPatan/Pashto-Baran",
+    "checked": "2026-12-29",
+    "provider": "github",
+    "facts": {
+      "created": "2024-08-15",
+      "updated": "2024-09-12",
+      "owner": "ShahZamanPatan",
+      "programming": "HTML",
+      "topics": [
+        "fonts",
+        "freepashtofonts",
+        "pashto",
+        "pashtofonts",
+        "pashtofreelicense",
+        "pashtoofllesince",
+        "pashtoosllicencefont",
+        "webfonts"
+      ],
+      "archived": false
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-hf-dataset-ahmadsajid2026-pashto-engineering-dictionary": {
+    "url": "https://huggingface.co/datasets/Ahmadsajid2026/pashto-engineering-dictionary",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-11-23",
+      "updated": "2026-11-23",
+      "owner": "Ahmadsajid2026",
+      "activities": [
+        "translation"
+      ],
+      "formats": [
+        "csv"
+      ]
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-hf-dataset-arsalagrey-pashto": {
+    "url": "https://huggingface.co/datasets/arsalagrey/pashto",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2024-05-03",
+      "updated": "2024-05-03",
+      "owner": "arsalagrey"
+    },
+    "added": "2026-02-20"
+  },
+  "candidate-hf-dataset-arsalagrey-pashto-books": {
+    "url": "https://huggingface.co/datasets/arsalagrey/pashto-books",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2024-04-23",
+      "updated": "2024-04-23",
+      "owner": "arsalagrey"
+    },
+    "added": "2026-02-20"
+  },
+  "candidate-hf-dataset-arsalagrey-pashto-books-json": {
+    "url": "https://huggingface.co/datasets/arsalagrey/pashto-books-json",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2024-04-23",
+      "updated": "2024-04-23",
+      "owner": "arsalagrey"
+    },
+    "added": "2026-02-20"
+  },
+  "candidate-hf-dataset-cptn-maazff37-pushto-text-to-speech-dataset": {
+    "url": "https://huggingface.co/datasets/Cptn-maazff37/pushto-text-to-speech-dataset",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2024-07-06",
+      "updated": "2024-07-07",
+      "owner": "Cptn-maazff37",
+      "rows": 503,
+      "splits": {
+        "train": 503
+      }
+    },
+    "added": "2026-10-31"
+  },
+  "candidate-hf-dataset-devvmuhammad-pashto-printed-ocr-lines": {
+    "url": "https://huggingface.co/datasets/devvMuhammad/pashto-printed-ocr-lines",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-10-31",
+      "updated": "2026-12-12",
+      "owner": "devvMuhammad",
+      "activities": [
+        "image-to-text"
+      ],
+      "formats": [
+        "csv",
+        "jsonl",
+        "parquet",
+        "pt",
+        "py",
+        "safetensors",
+        "tsv",
+        "zip"
+      ]
+    },
+    "added": "2026-12-26"
+  },
+  "candidate-hf-dataset-ffatty-plaintext-wikipedia-full-pashto": {
+    "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-pashto",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-10-15",
+      "updated": "2026-12-20",
+      "owner": "ffatty",
+      "activities": [
+        "text-generation"
+      ],
+      "formats": [
+        "parquet"
+      ]
+    },
+    "added": "2026-12-26"
+  },
+  "candidate-hf-dataset-junaid008-pak-pashto-roman": {
+    "url": "https://huggingface.co/datasets/junaid008/pak_pashto_roman",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "owner": "junaid008",
+      "activities": [
+        "translation"
+      ],
+      "formats": [
+        "csv",
+        "parquet"
+      ]
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-hf-dataset-junaid008-pashto-100k-pairs": {
+    "url": "https://huggingface.co/datasets/junaid008/Pashto-100k-Pairs",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-05-14",
+      "updated": "2026-12-14",
+      "owner": "junaid008",
+      "activities": [
+        "text-generation",
+        "question-answering",
+        "summarization",
+        "translation"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-05-20"
+  },
+  "candidate-hf-dataset-junaid008-pashto-largest-corpus": {
+    "url": "https://huggingface.co/datasets/junaid008/pashto-largest-corpus",
+    "added": "2026-04-25"
+  },
+  "candidate-hf-dataset-junaid008-pashtoeval-150": {
+    "url": "https://huggingface.co/datasets/junaid008/PashtoEval-150",
+    "added": "2026-03-18"
+  },
+  "candidate-hf-dataset-nassimjp-aya-stf-pashto": {
+    "url": "https://huggingface.co/datasets/nassimjp/aya-stf-pashto",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "owner": "nassimjp",
+      "activities": [
+        "question-answering",
+        "text-generation"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-12-26"
+  },
+  "candidate-hf-dataset-nassimjp-classic-pashto-reasoning-jokes": {
+    "url": "https://huggingface.co/datasets/nassimjp/classic-pashto-reasoning-jokes",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-12-11",
+      "updated": "2026-12-12",
+      "owner": "nassimjp",
+      "activities": [
+        "text-generation"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-12-26"
+  },
+  "candidate-hf-dataset-nassimjp-common-voice-27-pashto-text": {
+    "url": "https://huggingface.co/datasets/nassimjp/common-voice-27-pashto-text",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "owner": "nassimjp",
+      "activities": [
+        "text-generation",
+        "fill-mask"
+      ],
+      "formats": [
+        "parquet"
+      ],
+      "rows": 1929946,
+      "splits": {
+        "train": 1929946
+      }
+    },
+    "added": "2026-12-26"
+  },
+  "candidate-hf-dataset-nassimjp-fible-pashto-reasoning": {
+    "url": "https://huggingface.co/datasets/nassimjp/fible-pashto-reasoning",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "owner": "nassimjp",
+      "activities": [
+        "text-generation",
+        "question-answering"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-12-26"
+  },
+  "candidate-hf-dataset-nassimjp-friendly-pashto-ai-assistant-reasoning-dataset": {
+    "url": "https://huggingface.co/datasets/nassimjp/Friendly-Pashto-AI-Assistant-Reasoning-Dataset",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-10-06",
+      "updated": "2026-10-08",
+      "owner": "nassimjp",
+      "activities": [
+        "text-generation"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-12-28"
+  },
+  "candidate-hf-dataset-nassimjp-garzanda-abi-pashto-reasoning": {
+    "url": "https://huggingface.co/datasets/nassimjp/garzanda-abi-pashto-reasoning",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-12-27",
+      "updated": "2026-12-28",
+      "owner": "nassimjp",
+      "activities": [
+        "text-generation",
+        "question-answering"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-12-28"
+  },
+  "candidate-hf-dataset-nassimjp-pashto-ai-gemma4-pollution-benchmark": {
+    "url": "https://huggingface.co/datasets/nassimjp/pashto-ai-gemma4-pollution-benchmark",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-10-10",
+      "updated": "2026-10-10",
+      "owner": "nassimjp",
+      "activities": [
+        "text-generation",
+        "text-classification"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-12-28"
+  },
+  "candidate-hf-dataset-nassimjp-pashto-chat-9k": {
+    "url": "https://huggingface.co/datasets/nassimjp/pashto-chat-9k",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-11-20",
+      "updated": "2026-11-20",
+      "owner": "nassimjp",
+      "activities": [
+        "text-generation"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-12-26"
+  },
+  "candidate-hf-dataset-nassimjp-pashto-english-translation-showcase": {
+    "url": "https://huggingface.co/datasets/nassimjp/pashto-english-translation-showcase",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-05-23",
+      "updated": "2026-12-05",
+      "owner": "nassimjp",
+      "activities": [
+        "translation",
+        "text-generation"
+      ],
+      "formats": [
+        "parquet"
+      ],
+      "rows": 119073,
+      "splits": {
+        "train": 116449,
+        "test": 2624
+      }
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-hf-dataset-nassimjp-pashto-ethics-based-reasoning": {
+    "url": "https://huggingface.co/datasets/nassimjp/pashto-ethics-based-reasoning",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-11-05",
+      "updated": "2026-11-05",
+      "owner": "nassimjp",
+      "activities": [
+        "text-generation"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-12-26"
+  },
+  "candidate-hf-dataset-nassimjp-pashto-humor-stf": {
+    "url": "https://huggingface.co/datasets/nassimjp/pashto-humor-stf",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-11-13",
+      "updated": "2026-11-13",
+      "owner": "nassimjp",
+      "activities": [
+        "text-generation"
+      ],
+      "formats": [
+        "jsonl"
+      ],
+      "rows": 1000,
+      "splits": {
+        "train": 1000
+      }
+    },
+    "added": "2026-12-26"
+  },
+  "candidate-hf-dataset-nassimjp-pashto-legal-context-2k-raw-data": {
+    "url": "https://huggingface.co/datasets/nassimjp/Pashto-Legal-Context-2K-Raw-Data",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-11-26",
+      "updated": "2026-11-26",
+      "owner": "nassimjp",
+      "activities": [
+        "text-generation",
+        "question-answering"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-hf-dataset-nassimjp-pashto-nepali-sft-4ways": {
+    "url": "https://huggingface.co/datasets/nassimjp/pashto-nepali-sft-4ways",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-12-12",
+      "updated": "2026-12-13",
+      "owner": "nassimjp",
+      "activities": [
+        "translation",
+        "text-generation"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-hf-dataset-nassimjp-pashto-psychology-questions": {
+    "url": "https://huggingface.co/datasets/nassimjp/pashto-psychology-questions",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-10-21",
+      "updated": "2026-10-21",
+      "owner": "nassimjp",
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-10-31"
+  },
+  "candidate-hf-dataset-nassimjp-pashto-psychology-reasoning-responses": {
+    "url": "https://huggingface.co/datasets/nassimjp/Pashto-Psychology-Reasoning-Responses",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-09-25",
+      "updated": "2026-09-26",
+      "owner": "nassimjp",
+      "activities": [
+        "text-generation",
+        "question-answering",
+        "translation"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-10-31"
+  },
+  "candidate-hf-dataset-nassimjp-pashto-reasoning-plus": {
+    "url": "https://huggingface.co/datasets/nassimjp/pashto-reasoning-plus",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-10-09",
+      "updated": "2026-10-09",
+      "owner": "nassimjp",
+      "activities": [
+        "question-answering",
+        "text-generation"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-12-28"
+  },
+  "candidate-hf-dataset-nassimjp-pashto-reasoning-rescuebench": {
+    "url": "https://huggingface.co/datasets/nassimjp/Pashto-Reasoning-RescueBench",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-05-18",
+      "updated": "2026-05-18",
+      "owner": "nassimjp",
+      "activities": [
+        "text-generation",
+        "question-answering"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-05-20"
+  },
+  "candidate-hf-dataset-nassimjp-pashto-thai-parallel-corpus": {
+    "url": "https://huggingface.co/datasets/nassimjp/pashto-thai-parallel-corpus",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "owner": "nassimjp",
+      "activities": [
+        "translation"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-hf-dataset-nassimjp-pashto-wikipedia-sft": {
+    "url": "https://huggingface.co/datasets/nassimjp/pashto-wikipedia-sft",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-06-30",
+      "updated": "2026-06-30",
+      "owner": "nassimjp",
+      "activities": [
+        "text-generation"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-08-26"
+  },
+  "candidate-hf-dataset-nassimjp-pashtoaiqamus-q": {
+    "url": "https://huggingface.co/datasets/nassimjp/PashtoAiQamus-Q",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-11-06",
+      "updated": "2026-11-23",
+      "owner": "nassimjp",
+      "activities": [
+        "text-generation",
+        "question-answering"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-12-26"
+  },
+  "candidate-hf-dataset-nassimjp-persian-pashto-cache": {
+    "url": "https://huggingface.co/datasets/nassimjp/Persian-Pashto-Cache",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-10-13",
+      "updated": "2026-10-14",
+      "owner": "nassimjp",
+      "activities": [
+        "translation"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-10-15"
+  },
+  "candidate-hf-dataset-nassimjp-spanish-pashto-parallel-reverse-corpus": {
+    "url": "https://huggingface.co/datasets/nassimjp/spanish-pashto-parallel-reverse-corpus",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-11-28",
+      "updated": "2026-11-28",
+      "owner": "nassimjp",
+      "activities": [
+        "translation"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-hf-dataset-nassimjp-turkish-pashto-parallel-corpus": {
+    "url": "https://huggingface.co/datasets/nassimjp/turkish-pashto-parallel-corpus",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-11-20",
+      "updated": "2026-11-20",
+      "owner": "nassimjp",
+      "activities": [
+        "translation"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-hf-dataset-noor-khan-noor-pashto-corpus-v1-0": {
+    "url": "https://huggingface.co/datasets/Noor-Khan/noor-pashto-corpus-v1.0",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "owner": "Noor-Khan",
+      "activities": [
+        "text-generation",
+        "fill-mask"
+      ],
+      "formats": [
+        "parquet",
+        "py"
+      ],
+      "rows": 488956,
+      "splits": {
+        "train": 440062,
+        "validation": 24447,
+        "test": 24447
+      }
+    },
+    "added": "2026-12-26"
+  },
+  "candidate-hf-dataset-plda-pashto-pashto-clean-sentences-v1": {
+    "url": "https://huggingface.co/datasets/PLDA-Pashto/pashto-clean-sentences-v1",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "owner": "PLDA-Pashto",
+      "activities": [
+        "text-generation",
+        "text-classification"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-12-26"
+  },
+  "candidate-hf-dataset-sabtain-dev-pashto-asr-dataset": {
+    "url": "https://huggingface.co/datasets/Sabtain-Dev/Pashto-ASR-Dataset",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-06-05",
+      "updated": "2026-06-24",
+      "owner": "Sabtain-Dev",
+      "activities": [
+        "automatic-speech-recognition"
+      ],
+      "formats": [
+        "mp3",
+        "wav"
+      ]
+    },
+    "added": "2026-06-09"
+  },
+  "candidate-hf-dataset-tasal9-zamai-pashto-dataset-cleaned": {
+    "url": "https://huggingface.co/datasets/tasal9/ZamAI-Pashto-Dataset-Cleaned",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2025-06-28",
+      "updated": "2026-08-02",
+      "owner": "tasal9",
+      "activities": [
+        "text-classification",
+        "text-generation",
+        "question-answering"
+      ],
+      "formats": [
+        "csv",
+        "jsonl"
+      ]
+    },
+    "added": "2026-03-31"
+  },
+  "candidate-hf-dataset-tasal9-zamai-pashto-datasets-v2": {
+    "url": "https://huggingface.co/datasets/tasal9/ZamAi-Pashto-Datasets-V2",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2025-07-12",
+      "updated": "2026-08-02",
+      "owner": "tasal9",
+      "activities": [
+        "summarization",
+        "text-generation",
+        "feature-extraction"
+      ],
+      "formats": [
+        "csv",
+        "jsonl"
+      ]
+    },
+    "added": "2026-07-07"
+  },
+  "candidate-hf-dataset-tasal9-zamai-pashto-high-qualituly-dataset": {
+    "url": "https://huggingface.co/datasets/tasal9/ZamAI-Pashto-High-Qualituly-Dataset",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2025-07-02",
+      "updated": "2026-08-02",
+      "owner": "tasal9",
+      "activities": [
+        "text-generation",
+        "question-answering",
+        "translation"
+      ],
+      "formats": [
+        "csv",
+        "jsonl"
+      ]
+    },
+    "added": "2026-09-05"
+  },
+  "candidate-hf-dataset-tasal9-zamai-pashto-mega-dataset": {
+    "url": "https://huggingface.co/datasets/tasal9/ZamAI-Pashto-Mega-Dataset",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2025-08-10",
+      "updated": "2026-12-14",
+      "owner": "tasal9",
+      "activities": [
+        "text-generation",
+        "summarization",
+        "question-answering"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-hf-dataset-tasal9-zamai-pashto-voice2voice": {
+    "url": "https://huggingface.co/datasets/tasal9/zamai-pashto-voice2voice",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-05-08",
+      "updated": "2026-08-02",
+      "owner": "tasal9",
+      "activities": [
+        "automatic-speech-recognition",
+        "audio-to-audio"
+      ],
+      "formats": [
+        "csv",
+        "wav"
+      ]
+    },
+    "added": "2026-07-07"
+  },
+  "candidate-hf-dataset-tensor-labs-pashto-largest-corpus": {
+    "url": "https://huggingface.co/datasets/Tensor-Labs/pashto-largest-corpus",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-04-24",
+      "updated": "2026-04-24",
+      "owner": "Tensor-Labs",
+      "formats": [
+        "jsonl"
+      ]
+    },
+    "added": "2026-05-20"
+  },
+  "candidate-hf-model-abdulmoizshah01-whisper-pashto": {
+    "url": "https://huggingface.co/AbdulMoizShah01/Whisper-Pashto",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2025-05-24",
+      "updated": "2025-12-10",
+      "owner": "AbdulMoizShah01",
+      "activities": [
+        "automatic-speech-recognition"
+      ],
+      "base_models": [
+        "openai/whisper-medium"
+      ],
+      "formats": [
+        "ipynb",
+        "pt",
+        "py"
+      ]
+    },
+    "added": "2026-10-12"
+  },
+  "candidate-hf-model-buzzasr-pashto": {
+    "url": "https://huggingface.co/BuzzASR/pashto",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-09-08",
+      "updated": "2026-09-22",
+      "owner": "BuzzASR",
+      "library": "transformers",
+      "activities": [
+        "automatic-speech-recognition"
+      ],
+      "base_models": [
+        "openai/whisper-large-v3"
+      ],
+      "datasets": [
+        "google/fleurs"
+      ],
+      "metrics": [
+        "cer",
+        "wer"
+      ],
+      "formats": [
+        "safetensors"
+      ]
+    },
+    "added": "2026-09-21"
+  },
+  "candidate-hf-model-cptn-maazff37-whisper-small-pashto": {
+    "url": "https://huggingface.co/Cptn-maazff37/whisper-small-Pashto__",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2024-07-15",
+      "updated": "2026-12-20",
+      "owner": "Cptn-maazff37",
+      "library": "transformers",
+      "activities": [
+        "automatic-speech-recognition"
+      ],
+      "base_models": [
+        "openai/whisper-small"
+      ],
+      "datasets": [
+        "Cptn-maazff37/pushto-speech-to-text-dataset___"
+      ],
+      "metrics": [
+        "wer"
+      ],
+      "formats": [
+        "bin",
+        "ipynb",
+        "safetensors",
+        "wav"
+      ]
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-hf-model-habibkhan1-zama-pushto-final-model": {
+    "url": "https://huggingface.co/habibkhan1/zama_pushto_final_model",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-04-30",
+      "updated": "2026-04-30",
+      "owner": "habibkhan1",
+      "formats": [
+        "safetensors"
+      ]
+    },
+    "added": "2026-05-02"
+  },
+  "candidate-hf-model-habibkhan1-zama-pushto-model1": {
+    "url": "https://huggingface.co/habibkhan1/zama_pushto_model1",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-04-27",
+      "updated": "2026-04-27",
+      "owner": "habibkhan1",
+      "formats": [
+        "safetensors"
+      ]
+    },
+    "added": "2026-05-02"
+  },
+  "candidate-hf-model-hasnainayaz-qehwa-pashto-llm-gguf": {
+    "url": "https://huggingface.co/hasnainayaz/qehwa-pashto-llm-gguf",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-03-17",
+      "updated": "2026-03-17",
+      "owner": "hasnainayaz",
+      "activities": [
+        "text-generation"
+      ],
+      "base_models": [
+        "junaid008/qehwa-pashto-llm"
+      ]
+    },
+    "added": "2026-03-24"
+  },
+  "candidate-hf-model-ihanif-pashto-kenlm-5gram": {
+    "url": "https://huggingface.co/ihanif/pashto-kenlm-5gram",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-04-24",
+      "updated": "2026-12-24",
+      "owner": "ihanif",
+      "datasets": [
+        "ihanif/pashto-corpus"
+      ],
+      "metrics": [
+        "perplexity"
+      ]
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-hf-model-ihanif-pashto-tokenizer": {
+    "url": "https://huggingface.co/ihanif/pashto-tokenizer",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-04-24",
+      "updated": "2026-12-24",
+      "owner": "ihanif",
+      "datasets": [
+        "ihanif/pashto-corpus"
+      ],
+      "formats": [
+        "model"
+      ]
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-hf-model-ijazulhaq-bert-base-pashto-c": {
+    "url": "https://huggingface.co/ijazulhaq/bert-base-pashto-c",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2023-07-29",
+      "updated": "2023-07-29",
+      "owner": "ijazulhaq",
+      "library": "transformers",
+      "activities": [
+        "fill-mask"
+      ],
+      "formats": [
+        "bin"
+      ]
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-hf-model-jawaria-wav2vec2-large-xls-r-300m-pashto-colab-final-1": {
+    "url": "https://huggingface.co/Jawaria/wav2vec2-large-xls-r-300m-pashto-colab-final-1",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2023-06-01",
+      "updated": "2023-06-01",
+      "owner": "Jawaria"
+    },
+    "added": "2026-02-20"
+  },
+  "candidate-hf-model-junaid008-qehwa-pashto-llm": {
+    "url": "https://huggingface.co/junaid008/qehwa-pashto-llm",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-03-13",
+      "updated": "2026-12-14",
+      "owner": "junaid008",
+      "library": "transformers",
+      "activities": [
+        "text-generation"
+      ],
+      "base_models": [
+        "Qwen/Qwen2.5-7B"
+      ],
+      "formats": [
+        "safetensors"
+      ]
+    },
+    "added": "2026-03-16"
+  },
+  "candidate-hf-model-mibarhim-whisper-small-pashto": {
+    "url": "https://huggingface.co/mibarhim/whisper-small-pashto",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-10-28",
+      "updated": "2026-10-30",
+      "owner": "mibarhim",
+      "library": "transformers",
+      "activities": [
+        "automatic-speech-recognition"
+      ],
+      "base_models": [
+        "openai/whisper-small"
+      ],
+      "metrics": [
+        "wer"
+      ],
+      "formats": [
+        "bin",
+        "pt",
+        "safetensors"
+      ]
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-hf-model-mradermacher-lfm2-5-2-6b-pashto-zi-b-gguf": {
+    "url": "https://huggingface.co/mradermacher/LFM2.5-2.6B-Pashto-Zi-b-GGUF",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-09-22",
+      "updated": "2026-09-22",
+      "owner": "mradermacher",
+      "library": "transformers",
+      "base_models": [
+        "nassimjp/LFM2.5-2.6B-Pashto-Zi-b"
+      ],
+      "formats": [
+        "gguf"
+      ]
+    },
+    "added": "2026-09-29"
+  },
+  "candidate-hf-model-mradermacher-minicpm-v-4-7-1b-pashto-base-gguf": {
+    "url": "https://huggingface.co/mradermacher/MiniCPM-V-4.7-1B-Pashto-Base-GGUF",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-10-15",
+      "updated": "2026-10-15",
+      "owner": "mradermacher",
+      "library": "transformers",
+      "base_models": [
+        "nassimjp/MiniCPM-V-4.7-1B-Pashto-Base"
+      ],
+      "formats": [
+        "gguf"
+      ]
+    },
+    "added": "2026-10-16"
+  },
+  "candidate-hf-model-mradermacher-pakhtovoice-orpheus-60h-gguf": {
+    "url": "https://huggingface.co/mradermacher/PakhtoVoice-Orpheus-60H-GGUF",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-04-09",
+      "updated": "2026-04-09",
+      "owner": "mradermacher",
+      "library": "transformers",
+      "base_models": [
+        "TBOGamer22/PakhtoVoice-Orpheus-60H"
+      ],
+      "formats": [
+        "gguf"
+      ]
+    },
+    "added": "2026-04-11"
+  },
+  "candidate-hf-model-muumair11-qehwa-pashto-llm-q4-k-m-gguf": {
+    "url": "https://huggingface.co/muumair11/Qehwa-Pashto-LLM-Q4_K_M-GGUF",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "owner": "muumair11",
+      "library": "gguf",
+      "activities": [
+        "text-generation"
+      ],
+      "base_models": [
+        "junaid008/qehwa-pashto-llm"
+      ],
+      "formats": [
+        "gguf"
+      ]
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-hf-model-nassimjp-da-the-pashto-empowerment-gguf": {
+    "url": "https://huggingface.co/nassimjp/Da-The-Pashto-Empowerment-GGUF",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-10-13",
+      "updated": "2026-10-13",
+      "owner": "nassimjp",
+      "library": "transformers",
+      "activities": [
+        "text-generation"
+      ],
+      "base_models": [
+        "nassimjp/MiniCPM5-1B-Pashto"
+      ],
+      "formats": [
+        "gguf"
+      ]
+    },
+    "added": "2026-10-15"
+  },
+  "candidate-hf-model-nassimjp-lfm2-5-2-6b-pashto-zi": {
+    "url": "https://huggingface.co/nassimjp/LFM2.5-2.6B-Pashto-Zi",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-08-29",
+      "updated": "2026-09-22",
+      "owner": "nassimjp",
+      "library": "transformers",
+      "activities": [
+        "text-generation"
+      ],
+      "base_models": [
+        "LiquidAI/LFM2.5-2.6B"
+      ],
+      "formats": [
+        "safetensors"
+      ]
+    },
+    "added": "2026-09-29"
+  },
+  "candidate-hf-model-nassimjp-minicpm-v-4-7-1b-pashto-base-gguf": {
+    "url": "https://huggingface.co/nassimjp/MiniCPM-V-4.7-1B-Pashto-Base-GGUF",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-10-15",
+      "updated": "2026-10-15",
+      "owner": "nassimjp",
+      "base_models": [
+        "nassimjp/MiniCPM-V-4.7-1B-Pashto-Base"
+      ],
+      "formats": [
+        "gguf"
+      ]
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-hf-model-nassimjp-minicpm5-1b-pashto": {
+    "url": "https://huggingface.co/nassimjp/MiniCPM5-1B-Pashto",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-09-09",
+      "updated": "2026-09-22",
+      "owner": "nassimjp",
+      "library": "transformers",
+      "activities": [
+        "text-generation"
+      ],
+      "base_models": [
+        "openbmb/MiniCPM5-1B"
+      ],
+      "formats": [
+        "safetensors"
+      ]
+    },
+    "added": "2026-09-22"
+  },
+  "candidate-hf-model-nassimjp-minicpm5-pashto-native-gguf": {
+    "url": "https://huggingface.co/nassimjp/MiniCPM5-Pashto-Native-GGUF",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-10-12",
+      "updated": "2026-10-12",
+      "owner": "nassimjp",
+      "library": "gguf",
+      "activities": [
+        "text-generation"
+      ],
+      "base_models": [
+        "nassimjp/MiniCPM5-2B-SFT-Pashto-Instruct"
+      ],
+      "formats": [
+        "gguf"
+      ]
+    },
+    "added": "2026-10-15"
+  },
+  "candidate-hf-model-sabtain-dev-whisper-pashto-lora": {
+    "url": "https://huggingface.co/Sabtain-Dev/Whisper-Pashto-LORA",
+    "added": "2026-06-09"
+  },
+  "candidate-hf-model-shafiq112145-pashto-frontier-blindspots": {
+    "url": "https://huggingface.co/shafiq112145/pashto-frontier-blindspots",
+    "added": "2026-10-20"
+  },
+  "candidate-hf-model-tbogamer22-pakhtovoice-orpheus-60h": {
+    "url": "https://huggingface.co/TBOGamer22/PakhtoVoice-Orpheus-60H",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-04-08",
+      "updated": "2026-04-09",
+      "owner": "TBOGamer22",
+      "library": "transformers",
+      "activities": [
+        "text-to-speech"
+      ],
+      "base_models": [
+        "canopylabs/3b-hi-pretrain-research_release"
+      ],
+      "formats": [
+        "safetensors"
+      ]
+    },
+    "added": "2026-04-09"
+  },
+  "candidate-hf-model-tinyopsec-minicpm5-2b-sft-pashto-gguf": {
+    "url": "https://huggingface.co/tinyopsec/MiniCPM5-2B-SFT-Pashto-GGUF",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-09-14",
+      "updated": "2026-11-01",
+      "owner": "tinyopsec",
+      "library": "gguf",
+      "activities": [
+        "text-generation"
+      ],
+      "base_models": [
+        "nassimjp/MiniCPM5-2B-SFT-Pashto"
+      ],
+      "formats": [
+        "gguf"
+      ]
+    },
+    "added": "2026-09-21"
+  },
+  "candidate-hf-model-uzairkhn-almas-pashto-ai": {
+    "url": "https://huggingface.co/uzairkhn/Almas-Pashto-AI",
+    "added": "2026-06-09"
+  },
+  "candidate-hf-project-adnankarim-ihanif-whisper-base-pashto": {
+    "url": "https://huggingface.co/spaces/adnankarim/ihanif-whisper-base-pashto",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2023-07-07",
+      "updated": "2023-07-07",
+      "owner": "adnankarim",
+      "library": "gradio",
+      "formats": [
+        "py"
+      ]
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-hf-project-adnankarim-ihanif-whisper-medium-pashto-3e-7": {
+    "url": "https://huggingface.co/spaces/adnankarim/ihanif-whisper-medium-pashto-3e-7",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2023-07-12",
+      "updated": "2023-07-12",
+      "owner": "adnankarim",
+      "library": "gradio",
+      "formats": [
+        "py"
+      ]
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-hf-project-haseeb-007-pashto-sekho": {
+    "url": "https://huggingface.co/spaces/Haseeb-007/Pashto-sekho",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-02-19",
+      "updated": "2026-02-19",
+      "owner": "Haseeb-007",
+      "library": "gradio",
+      "formats": [
+        "py"
+      ]
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-hf-project-hassaankabir-pashto-malgaray": {
+    "url": "https://huggingface.co/spaces/Hassaankabir/Pashto_Malgaray",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2024-12-15",
+      "updated": "2024-12-15",
+      "owner": "Hassaankabir",
+      "library": "streamlit",
+      "formats": [
+        "py"
+      ]
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-hf-project-ihanif-whisper-medium-pashto": {
+    "url": "https://huggingface.co/spaces/ihanif/whisper-medium-pashto",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2022-12-15",
+      "updated": "2025-02-15",
+      "owner": "ihanif",
+      "library": "gradio",
+      "formats": [
+        "py",
+        "wav"
+      ]
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-hf-project-junaid008-qehwa-pashto-llm": {
+    "url": "https://huggingface.co/spaces/junaid008/qehwa-pashto-llm",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-05-07",
+      "updated": "2026-05-08",
+      "owner": "junaid008",
+      "library": "gradio",
+      "formats": [
+        "py"
+      ]
+    },
+    "added": "2026-05-20"
+  },
+  "candidate-hf-project-khuramullah-pakhtonresturent": {
+    "url": "https://huggingface.co/spaces/khuramullah/pakhtonresturent",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-07-23",
+      "updated": "2026-07-24",
+      "owner": "khuramullah",
+      "library": "static"
+    },
+    "added": "2026-08-26"
+  },
+  "candidate-hf-project-tasal9-pashto-base-bloom-space": {
+    "url": "https://huggingface.co/spaces/tasal9/pashto-base-bloom-space",
+    "added": "2026-02-21"
+  },
+  "candidate-hf-project-tasal9-zamai-mt5-pashto-demo": {
+    "url": "https://huggingface.co/spaces/tasal9/ZamAI-mt5-Pashto-Demo",
+    "added": "2026-02-21"
+  },
+  "candidate-kaggle-dataset-junaidaslam00-roman-pashto-transliteration-pairs": {
+    "url": "https://www.kaggle.com/datasets/junaidaslam00/pakistan-roman-pashto-transliteration",
+    "added": "2026-12-27",
+    "checked": "2026-12-29",
+    "provider": "kaggle",
+    "facts": {
+      "updated": "2026-12-09",
+      "owner": "junaidaslam00",
+      "authors": [
+        "Junaid Aslam"
+      ]
+    }
+  },
+  "candidate-kaggle-dataset-karimnaimy-pashto-common-voice-26-0-preprocessed": {
+    "url": "https://www.kaggle.com/datasets/karimnaimy/pashto-common-voice-26-0-preprocessed",
+    "added": "2026-12-27",
+    "checked": "2026-12-29",
+    "provider": "kaggle",
+    "facts": {
+      "updated": "2026-07-11",
+      "owner": "karimnaimy",
+      "authors": [
+        "Karim Naimy"
+      ]
+    }
+  },
+  "candidate-kaggle-dataset-karimnaimy-pashto-common-voice-26-0-preprocessed-subset": {
+    "url": "https://www.kaggle.com/datasets/karimnaimy/pashto-common-voice-26-0-preprocessed-subset",
+    "added": "2026-12-27",
+    "checked": "2026-12-29",
+    "provider": "kaggle",
+    "facts": {
+      "updated": "2026-07-11",
+      "owner": "karimnaimy",
+      "authors": [
+        "Karim Naimy"
+      ]
+    }
+  },
+  "candidate-openalex-a-new-etymological-vocabulary-of-pashto": {
+    "url": "https://openalex.org/W2071464713",
+    "added": "2026-02-21",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "published": "2003-11-01",
+      "authors": [
+        "Georg Morgenstierne"
+      ],
+      "venue": "SOAS Research Online (SOAS University of London)"
+    }
+  },
+  "candidate-openalex-a-reference-grammar-of-pashto": {
+    "url": "http://wals.info/refdb/record/7189",
+    "added": "2026-02-21"
+  },
+  "candidate-openalex-descriptive-grammar-of-pashto-and-its-dialects": {
+    "url": "https://doi.org/10.1515/9781614512318",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.1515/9781614512318",
+      "published": "2013-11-26",
+      "authors": [
+        "Anne HG David"
+      ],
+      "venue": "De Gruyter eBooks"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-openalex-isolated-handwritten-pashto-character-recognition-using-a-i-k-i-nn-classificatio": {
+    "url": "https://doi.org/10.1155/2021/5558373",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.1155/2021/5558373",
+      "published": "2021-01-01",
+      "authors": [
+        "Juanjuan Huang",
+        "Ihtisham Ul Haq",
+        "Chaolan Dai",
+        "Sulaiman Khan",
+        "Shah Nazir",
+        "Muhammad Imtiaz"
+      ],
+      "venue": "Complexity"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-openalex-knn-and-ann-based-recognition-of-handwritten-pashto-letters-using-zoning-feature": {
+    "url": "https://doi.org/10.14569/ijacsa.2018.091069",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.14569/ijacsa.2018.091069",
+      "published": "2018-01-01",
+      "authors": [
+        "Sulaiman Khan",
+        "Hazrat Ali",
+        "Zahid Ullah",
+        "Nasru Minallah",
+        "Shahid Maqsood",
+        "Abdul Basit Hafeez"
+      ],
+      "venue": "International Journal of Advanced Computer Science and Applications"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-openalex-pashto-endo-clitics-in-a-parallel-architecture": {
+    "url": "http://nbn-resolving.de/urn:nbn:de:bsz:352-0-278290",
+    "added": "2026-02-21"
+  },
+  "candidate-openalex-pashto-free-relatives-and-triply-filled-comp-evidence-for-a-headed-analysis": {
+    "url": "https://doi.org/10.1016/s0024-3841(96)00032-0",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.1016/s0024-3841(96)00032-0",
+      "published": "1997-07-01",
+      "authors": [
+        "Taylor Roberts"
+      ],
+      "venue": "Lingua"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-openalex-persian-urdu-and-pashto-a-comparative-orthographic-analysis": {
+    "url": "https://doi.org/10.1093/wsr/wsq005",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.1093/wsr/wsq005",
+      "published": "2010-01-01",
+      "authors": [
+        "Mahinnaz Mirdehghan"
+      ],
+      "venue": "Writing Systems Research"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-openalex-scale-and-rotation-invariant-recognition-of-cursive-pashto-script-using-sift-fea": {
+    "url": "https://doi.org/10.1109/icet.2010.5638470",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.1109/icet.2010.5638470",
+      "published": "2010-10-01",
+      "authors": [
+        "Riaz Ahmad",
+        "Syed Hassan Amin",
+        "Mohammad A. U. Khan"
+      ],
+      "venue": "International Conference on Emerging Technologies"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-openalex-separating-phonology-from-syntax-a-reanalysis-of-pashto-cliticization": {
+    "url": "https://doi.org/10.1017/s0022226700006952",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.1017/s0022226700006952",
+      "published": "1981-09-01",
+      "authors": [
+        "Ellen M. Kaisse"
+      ],
+      "venue": "Journal of Linguistics"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-openalex-the-bbn-byblos-pashto-ocr-system": {
+    "url": "https://doi.org/10.1145/1031442.1031447",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.1145/1031442.1031447",
+      "published": "2004-11-12",
+      "authors": [
+        "Michael Decerbo",
+        "Ehry MacRostie",
+        "Prem Natarajan"
+      ]
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-openalex-the-grammar-of-clitics-evidence-from-pashto-and-other-languages": {
+    "url": "http://hdl.handle.net/11858/00-001M-0000-0012-7447-0",
+    "added": "2026-02-21"
+  },
+  "candidate-openalex-the-pashto-language-and-identity-formation-in-pakistan": {
+    "url": "https://doi.org/10.1080/09584939508719759",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.1080/09584939508719759",
+      "published": "1995-07-01",
+      "authors": [
+        "Tariq Rahman"
+      ],
+      "venue": "Contemporary South Asia"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-s2-a-comparative-analysis-of-pashto-ghazals-and-english-sonnets-in-17th-century": {
+    "url": "https://www.semanticscholar.org/paper/55b044485b2f134c69c9b9b6dfeaa7e71e704b3d",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Bilal Waziri",
+        "Kamal Din Kamal",
+        "Arifullah Haqparast"
+      ],
+      "venue": "Integrated Journal for Research in Arts and Humanities",
+      "doi": "10.55544/ijrah.5.4.6"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-a-comparative-analysis-of-phonetic-representation-pashto-script-in-contrast-with": {
+    "url": "https://doi.org/10.70436/nujah.v2i01.33",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.70436/nujah.v2i01.33",
+      "published": "2026-10-06",
+      "authors": [
+        "Mohammad Qaseem Kashaf",
+        "Abdul Jabar Sapand"
+      ],
+      "venue": "Nangarhar University Journal of Arts and Humanities"
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-s2-a-comparison-of-pashto-and-turkmen-languages-vowel": {
+    "url": "https://www.semanticscholar.org/paper/9acff7425bcd0d6fe8ebca8945dd0f450cbd1ebb",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "A. B. Abed"
+      ],
+      "venue": "National Journal of Language and Literature",
+      "doi": "10.64394/njll.v1i1.4"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-a-decision-tree-based-approach-for-pashto-coreference-resolution-the-case-of-per": {
+    "url": "https://www.semanticscholar.org/paper/9319db62208264af846610ecd874adbb43ace5f2",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Fatima Tuz Zuhra",
+        "Hina Ali",
+        "Surayya Naz"
+      ],
+      "venue": "VFAST Transactions on Software Engineering",
+      "doi": "10.21015/vtse.v13i2.2143"
+    },
+    "added": "2026-03-04"
+  },
+  "candidate-s2-a-dictionary-of-the-pukhto-pushto-or-language-of-the-afghans": {
+    "url": "https://www.semanticscholar.org/paper/777c0aa56991f55826339915363de2ceb8dd7141",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2001",
+      "authors": [
+        "H. G. Raverty"
+      ]
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-s2-a-dictionary-of-the-pukhto-pushto-or-language-of-the-afghans-with-remarks-on-the": {
+    "url": "https://www.semanticscholar.org/paper/d12502a6c245ff6f537bf68d9db4b449dca827bb",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "authors": [
+        "Digital South Asia Library"
+      ]
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-s2-a-grammar-of-the-puk-h-to-or-pus-h-to-language": {
+    "url": "https://www.semanticscholar.org/paper/99c46409a55ac0bf68e2c530a377becfcb46dd47",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "authors": [
+        "H. G. Raverty"
+      ]
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-s2-a-lexical-analysis-of-pashto-language": {
+    "url": "https://www.semanticscholar.org/paper/6a1422eaca906a6657aa667b30dcb5575d25f8f8",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Neelam Shah",
+        "Sara Qazi"
+      ],
+      "venue": "Social Sciences &amp; Humanity Research Review",
+      "doi": "10.63468/sshrr.197"
+    },
+    "added": "2026-02-25"
+  },
+  "candidate-s2-a-study-of-the-syntactic-relationship-between-subject-and-verb-in-pashto": {
+    "url": "https://doi.org/10.70436/nujah.v2i02.25",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.70436/nujah.v2i02.25",
+      "published": "2026-11-18",
+      "authors": [
+        "Fahim Bahir",
+        "Abdul Jabar Sapand"
+      ],
+      "venue": "Nangarhar University Journal of Arts and Humanities"
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-s2-abdul-ghani-khan-s-pushto-poetry-evaluation-of-themes-and-implications-for-cross": {
+    "url": "https://www.semanticscholar.org/paper/ef7cfec2968a8b06a772533cd507fea153999a10",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2024",
+      "authors": [
+        "Hasnain Khalid",
+        "Azeem Alphonce",
+        "Muhammad Aslam"
+      ],
+      "venue": "UCP Journal of Languages &amp; Literature",
+      "doi": "10.24312/ucp-jll.01.02.106"
+    },
+    "added": "2026-03-07"
+  },
+  "candidate-s2-afghan-dictionary-persian-into-persian-and-pashto-afgh-n-q-m-s-f-ris-pu-hto": {
+    "url": "https://www.semanticscholar.org/paper/987a0baee7540ca0136b2105658ce7c8c78e55d9",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "1958",
+      "authors": [
+        "Abdullah Afghani Nawees"
+      ]
+    },
+    "added": "2026-02-26"
+  },
+  "candidate-s2-an-acoustic-analysis-of-consonants-of-khattak-dialect-of-pashto": {
+    "url": "https://www.semanticscholar.org/paper/ed06d206e60a62c2bebdd487b4f8dea253a9a0a8",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Javeria Rehmat"
+      ],
+      "venue": "Journal of Applied Linguistics",
+      "doi": "10.52622/joal.v4i2.339"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-an-analysis-of-the-syntactic-and-pragmatic-effects-on-word-order-flexibility-in-": {
+    "url": "https://www.semanticscholar.org/paper/136c23f176399f7dfc45e6ae990a975aafd7da1d",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Syeda Sara Shah",
+        "Abdul Moiz Ul Hassan"
+      ],
+      "venue": "Research Journal for Social Affairs",
+      "doi": "10.71317/rjsa.003.03.0227"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-an-analytical-study-of-emotions-and-feelings-in-the-poetry-of-several-contempora": {
+    "url": "https://doi.org/10.64394/10.64394/njll.v3i1.82",
+    "added": "2026-12-27"
+  },
+  "candidate-s2-analysing-deep-meaning-of-proverbs-in-pashto-language": {
+    "url": "https://www.semanticscholar.org/paper/1a804a9701c5103ed38df3350da61abdf5df2b57",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Mohammad Mustafa Safa",
+        "Mohammad Amin Hemat"
+      ],
+      "venue": "Randwick International of Education and Linguistics Science Journal",
+      "doi": "10.47175/rielsj.v6i4.1263"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-animals-as-metaphors-an-analysis-of-gender-representation-in-pashto-proverbs": {
+    "url": "https://www.semanticscholar.org/paper/8cc1765aa09f175f567d8fd607953638391f89da",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Mashhood Ahmad",
+        "Roslina Mamat",
+        "Afida Mohamad Ali",
+        "Muslim Shah Abaseen Yousafzai"
+      ],
+      "venue": "Journal of language and communication",
+      "doi": "10.47836/jlc.12.02.05"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-between-afghanistan-and-the-caucasus-historical-linguistic-connections-and-cultu": {
+    "url": "https://doi.org/10.69040/29794595.2026.01.01.03",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.69040/29794595.2026.01.01.03",
+      "published": "2026-11-15",
+      "authors": [
+        "Zakirullah Naseri",
+        "Irina Abaeva"
+      ],
+      "venue": "Journal of Educational Theory and Philosophy"
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-s2-bibliography-of-dari-and-pushto-titles-arthur-paul-afghanistan-collection-uno-li": {
+    "url": "https://www.semanticscholar.org/paper/a4c0e19f4096eff8c17edb465ddbef60c5a1fa32",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "1992",
+      "authors": [
+        "Shaista Wahab"
+      ],
+      "doi": "10.2458/AZU_ACKU_PAMPHLET_DS351_5_U55_1992"
+    },
+    "added": "2026-02-26"
+  },
+  "candidate-s2-child-marriage-as-a-major-concern-in-pashto-poetry": {
+    "url": "https://www.semanticscholar.org/paper/87fea719c6b5e4a7c65ad552fffa6b2bffef2580",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Ahmad Gul Momand",
+        "Zabihullah Fikry",
+        "M. Kashaf"
+      ],
+      "venue": "Creative  Saplings",
+      "doi": "10.56062/gtrs.2025.4.08.1015"
+    },
+    "added": "2026-02-28"
+  },
+  "candidate-s2-cinematic-misnomers-examining-the-effects-of-pashto-movie-titles-on-the-percepti": {
+    "url": "https://www.semanticscholar.org/paper/1b4c38ce4ceb6ac7846062bb589351cc88a36617",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Ubaid Ullah",
+        "Kanwal Mukhtiar"
+      ],
+      "venue": "Journal of Arts and Linguistics Studies",
+      "doi": "10.71281/jals.v3i1.139"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-comparative-study-of-adjectives-in-pashto-and-dari-as-cognate-languages": {
+    "url": "https://www.semanticscholar.org/paper/558e9dd7d4027be391a39f5e5ef988cf05039dc7",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Khalil Ahmad Burhani",
+        "A. Rahmani",
+        "Muhammad Shafiq Haqmal"
+      ],
+      "venue": "Kunduz University International Journal of Islamic Studies and Social Sciences",
+      "doi": "10.71082/5w978a21"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-comprehensive-socio-phonetic-study-of-the-plosive-p-and-fricative-f-merger-among": {
+    "url": "https://www.semanticscholar.org/paper/4f01f2250c897dc53099f76a2455471b480f22cf",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Hashim Khan",
+        "Mushtaq Ahmad Khan"
+      ],
+      "venue": "Journal of Arts and Linguistics Studies",
+      "doi": "10.71281/jals.v3i4.515"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-cross-linguistic-influence-pashto-speakers-learning-english-phonology-grammar-an": {
+    "url": "https://www.semanticscholar.org/paper/b36e77a2c2609641b3c601a811b6abaa62a323ce",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Shehriyar Younas",
+        "Shahid Ijaz",
+        "Zeeshan Sikandar",
+        "Afaq Ali",
+        "Mohsin Ali"
+      ],
+      "venue": "Journal of Arts and Linguistics Studies",
+      "doi": "10.71281/jals.v3i1.280"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-cultural-identity-and-pragmatic-competence-a-cross-cultural-analysis-of-punjabi-": {
+    "url": "https://www.semanticscholar.org/paper/85c80a8f97b12a1e3238126cbee321a219ff87e4",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "M. Atif"
+      ],
+      "venue": "AL-ĪMĀN Research Journal",
+      "doi": "10.63283/irj.03.03/19"
+    },
+    "added": "2026-03-19"
+  },
+  "candidate-s2-deictic-field-time-of-action-in-the-semantics-of-the-pashto-language-the-time-fi": {
+    "url": "https://www.semanticscholar.org/paper/3358d828c2ff07a45d614fd1d81cf44d5c55cad8",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Elianora Zamaleeva"
+      ],
+      "venue": "INTERNATIONAL SCIENTIFIC JOURNAL OF MEDIA AND COMMUNICATIONS IN CENTRAL ASIA",
+      "doi": "10.62499/ijmcc.vi10.221"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-detection-of-hate-and-dehumanizing-speech-in-pashto-text-using-machine-learning-": {
+    "url": "https://doi.org/10.62810/jns.v9i2.580",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.62810/jns.v9i2.580",
+      "published": "2026-09-24",
+      "authors": [
+        "Shahid Nasiri",
+        "Nesar Ahmad Wasi"
+      ],
+      "venue": "Journal of Natural Sciences – Kabul University"
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-s2-english-in-contact-with-pashto-and-other-pakistani-languages-a-review-of-studies": {
+    "url": "https://www.semanticscholar.org/paper/9f96ab1e1d09d1a78874e9fa6e5a76401f4c481c",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Intikhab Alam",
+        "Farrukh Kamran",
+        "Muhammad Kamal"
+      ],
+      "venue": "Social Sciences Spectrum",
+      "doi": "10.71085/sss.04.02.279"
+    },
+    "added": "2026-02-25"
+  },
+  "candidate-s2-english-pushto-pushto-english-combined-dictionary": {
+    "url": "https://www.semanticscholar.org/paper/b1fc6fef2a2632cf0c32ab7ef7c456c6917901e8",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2010",
+      "authors": [
+        "H. Bellew"
+      ]
+    },
+    "added": "2026-03-07"
+  },
+  "candidate-s2-english-urdu-pushto-persian-conversation": {
+    "url": "https://www.semanticscholar.org/paper/678b61bda45269fd63a6afa1ad3ce6dd20179901",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "1987",
+      "authors": [
+        "M. Sabri",
+        "Abdul Bari Ghairat"
+      ]
+    },
+    "added": "2026-02-26"
+  },
+  "candidate-s2-essential-skills-for-a-lexicographer-based-on-pashto-lexicography": {
+    "url": "https://www.semanticscholar.org/paper/8fc45aa567cb78713e2fef41d5e748e8ee1d8470",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Ezatullah Noorzai",
+        "Ariana Haqpal"
+      ],
+      "venue": "Journal of Education, Learning, and Management",
+      "doi": "10.69739/jelm.v2i1.560"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-evaluating-the-message-of-pashto-landay-according-to-the-audience": {
+    "url": "https://www.semanticscholar.org/paper/4d3c8ff75f35ec9fca171a53e6bafbcc88364bd6",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Mushfiqe Osuli"
+      ],
+      "venue": "Kunduz University International Journal of Islamic Studies and Social Sciences",
+      "doi": "10.71082/fcc7rp26"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-exploring-the-impacts-of-emotion-through-language-learning-on-pashto-speakers-yo": {
+    "url": "https://www.semanticscholar.org/paper/4549649112553aabccfac8b918c7e98cdbdd0f09",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "S. Qureshi",
+        "Sohaib Khan",
+        "Habiba Amjid",
+        "Nabila Gulab"
+      ],
+      "venue": "The Critical Review of Social Sciences Studies",
+      "doi": "10.59075/caes6h46"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-fifty-lessons-to-learn-pushto-english-pashtu-by-q-a-khaliq": {
+    "url": "https://www.semanticscholar.org/paper/9942b41ce7c1bbd4b2bf42e6fd271bf4bff2c2de",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "1964",
+      "authors": [
+        "A. Khaliq"
+      ],
+      "doi": "10.2458/azu_acku_pamphlet_am79_a34_m89_1964"
+    },
+    "added": "2026-02-26"
+  },
+  "candidate-s2-fragments-of-life-in-death-world-an-analysis-of-pashto-poetry-as-a-non-violent-r": {
+    "url": "https://www.semanticscholar.org/paper/9726f372b07f677fad23e2ee27a7f50f985e8ed8",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Nabeel Ali Khan",
+        "Tasleem Malik",
+        "Faizullah Jan"
+      ],
+      "venue": "GeoJournal",
+      "doi": "10.1007/s10708-025-11466-7"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-gemination-in-pashto": {
+    "url": "https://www.semanticscholar.org/paper/ccf72dc1bcd0a0cd3a4b97cc7fe1830c37922c64",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Sawera Biland",
+        "Shakir Ullah",
+        "Noor Ur Rahim"
+      ],
+      "venue": "UCP Journal of Languages &amp; Literature",
+      "doi": "10.24312/ucp-jll.02.02.405"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-gender-classification-from-pashto-handwritten-text-images": {
+    "url": "https://www.semanticscholar.org/paper/2d70fffa9224d71f67ad3c1943b8a71b18164eeb",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Khan Sultan",
+        "Riaz Ahmad",
+        "Siraj Muhammad",
+        "S. Almutairi",
+        "M. Abohashrh",
+        "Khalil Ullah",
+        "Abdallah Namoun",
+        "Ibrar Hussain"
+      ],
+      "venue": "IEEE Access",
+      "doi": "10.1109/ACCESS.2025.3567555"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-identifying-cultural-and-semantic-translation-errors-in-pashto-english-proverbs-": {
+    "url": "https://www.semanticscholar.org/paper/dfd31f726fb5b8be2c457d4b73f904196deae0a3",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "A. Saleem",
+        "Moneeba Habib"
+      ],
+      "venue": "ACADEMIA International Journal for Social Sciences",
+      "doi": "10.63056/acad.004.04.1192"
+    },
+    "added": "2026-03-04"
+  },
+  "candidate-s2-implementation-specific-performance-evaluation-and-security-strength-interpretat": {
+    "url": "https://doi.org/10.67314/harij.v2i1.24",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.67314/harij.v2i1.24",
+      "published": "2026-12-06",
+      "authors": [
+        "Mohammad Nawid Sadat",
+        "Abdul Ahad Arian"
+      ],
+      "venue": "Helmand Academic and Research International Journal"
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-s2-introduction-to-pashto-word-s-characteristics": {
+    "url": "https://www.semanticscholar.org/paper/6eb3febbb368a7eaccc6290bcd77683ed3d624aa",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Alauddin Hossam",
+        "Waliullah Fazil",
+        "Saeedulhaq Saeed"
+      ],
+      "venue": "Nangarhar University Social Science Journal",
+      "doi": "10.70436/nussj.v2i03.59"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-language-of-resistance-in-pashto-poetry-during-the-war-on-terror": {
+    "url": "https://www.semanticscholar.org/paper/23dbf301cdadbb3e1e309ed232baf5cfb2b6414b",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Naeem Ur Rahman",
+        "M. Hamid",
+        "Najm Ullah"
+      ],
+      "venue": "Social Science Review Archives",
+      "doi": "10.70670/sra.v3i4.1455"
+    },
+    "added": "2026-02-25"
+  },
+  "candidate-s2-multilevel-deep-feature-fusion-and-dimensionality-reduction-for-handwriting-base": {
+    "url": "https://doi.org/10.17762/jidmis.v3.6528",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.17762/jidmis.v3.6528",
+      "published": "2026-09-15",
+      "authors": [
+        "Mohammad Yasir Mudasir"
+      ],
+      "venue": "Journal of Intelligent Decision Making and Information Science"
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-s2-multilingual-interplay-and-the-influence-of-the-official-languages-on-the-use-an": {
+    "url": "https://www.semanticscholar.org/paper/2b42be99fa7ad002efd3cf1d1c75834b69108a07",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Intikhab Alam",
+        "Lin-Long Yu",
+        "Farrukh Kamran",
+        "Cheng-Min Zhang"
+      ],
+      "venue": "International Journal of Multilingualism",
+      "doi": "10.1080/14790718.2025.2506476"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-negotiating-pakhto-proverbs-islam-and-the-construction-of-identity-among-pashtun": {
+    "url": "https://www.semanticscholar.org/paper/8a503f164e0c1f5be13866dad00539c7e5b1cabc",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2001",
+      "authors": [
+        "Leonard N. Bartlotti"
+      ],
+      "doi": "10.1177/026537880101800311"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-s2-on-pushto-principles-and-passion-just-what-is-an-advance-in-psychiatric-treatmen": {
+    "url": "https://www.semanticscholar.org/paper/3f73c4dbaf29bb4de8f4f7576c3d2cc54009b12d",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2003",
+      "authors": [
+        "M. Shooter"
+      ],
+      "doi": "10.1192/APT.9.4.239"
+    },
+    "added": "2026-02-26"
+  },
+  "candidate-s2-p-x-to-sindgay-nawezuna-sapi-s-center-for-pushto-research-and-developpement-pesh": {
+    "url": "https://www.semanticscholar.org/paper/1588d795eae2fd818e1ef702ab070f09dd9f6f68",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2003",
+      "authors": [
+        "D. Septfonds"
+      ],
+      "doi": "10.4000/abstractairanica.34225"
+    },
+    "added": "2026-02-26"
+  },
+  "candidate-s2-pashto-pashto-english-english-pashto-dictionary-phrasebook": {
+    "url": "https://www.semanticscholar.org/paper/8ff77d35396d17225d97772e577e472a2ab1c47a",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2002",
+      "authors": [
+        "N. Awde",
+        "Asmatullah Sarwan"
+      ]
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-s2-pashto-poetry-and-militancy-in-khyber-pakhtunkhwa-after-9-11-thematic-analysis-o": {
+    "url": "https://www.semanticscholar.org/paper/e81d4e7ac6cd7519643bf5d5c0bdfd9be554a8f2",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2021",
+      "authors": [
+        "Nadeem Ahmad",
+        "Ikram Badshah",
+        "Abdul Qayum Khan"
+      ],
+      "venue": "Pakistan Journal of Social Research",
+      "doi": "10.52567/pjsr.v3i02.203"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-s2-pashto-poetry-attribution-using-deep-learning-techniques": {
+    "url": "https://www.semanticscholar.org/paper/e08cbd095d80dea85b91e31f4d6d81e96bc556a1",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Ali Asad",
+        "Shayan Shoaib Patel",
+        "S. Mushtaq",
+        "Lyeba Abid",
+        "Abdul Samad",
+        "Sandesh Kumar"
+      ],
+      "venue": "International Symposium on High-capacity Optical Networks and Enabling Technologies",
+      "doi": "10.1109/HONET67928.2025.11318475"
+    },
+    "added": "2026-03-06"
+  },
+  "candidate-s2-pashto-preverbs-iii-compound-verbs-with-preverb": {
+    "url": "https://www.semanticscholar.org/paper/53eeae3a973d6bb72839e9304be13a0362c92242",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "M. De Chiara"
+      ],
+      "venue": "Bulletin of the School of Oriental and African Studies",
+      "doi": "10.1017/S0041977X24000624"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-pashto-preverbs-v": {
+    "url": "https://www.semanticscholar.org/paper/1f59f22ae99379106b417186f3053c00b5fe391f",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "M. De Chiara"
+      ],
+      "venue": "Indogermanische Forschungen",
+      "doi": "10.1515/if-2025-0007"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-persian-anser-farsi-der-zuban-pushto-o-humerishaha-o-waza-hai-pushto-dar-zuban-o": {
+    "url": "https://www.semanticscholar.org/paper/c8ab3ffb6fc5079a4fce77c8ab3ce1bb4e4bc187",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "1982",
+      "authors": [
+        "S. A. S. Bokhari"
+      ]
+    },
+    "added": "2026-02-26"
+  },
+  "candidate-s2-persian-loanwords-and-calques-in-pashto": {
+    "url": "https://www.semanticscholar.org/paper/ed232f1c2abd6e6f8a49f04de8ac76bf922521ea",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2008",
+      "authors": [
+        "Mateusz M. P. Kłagisz"
+      ]
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-s2-pu-hto-h-d-pashto-teacher": {
+    "url": "https://www.semanticscholar.org/paper/fae4eae3a250aa2ba35ba1f34ab78b4036edd8e1",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "1990",
+      "authors": [
+        "Guljān Wror Wardak"
+      ]
+    },
+    "added": "2026-02-26"
+  },
+  "candidate-s2-pushto-pakhto-nasar-kay-da-matbooa-tarjumo-yova-tanqeedi-mutala-jaiza": {
+    "url": "https://www.semanticscholar.org/paper/0da0e8535262d1f26f04dd6bc2f091474cab4150",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2000",
+      "authors": [
+        "S. Jehan"
+      ]
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-s2-pushtu-rozmarra-or-every-day-pushto-for-elementary-and-higher-standard-examinati": {
+    "url": "https://www.semanticscholar.org/paper/d80513a6482aa638d62be50f219a3069f7d9645d",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "authors": [
+        "Zain al-ʿAbdīn ʿAbid"
+      ]
+    },
+    "added": "2026-02-26"
+  },
+  "candidate-s2-resolution-of-ellipses-in-wh-constructions-in-pashto-language": {
+    "url": "https://www.semanticscholar.org/paper/b9d84d79be0e90e026bbd596276697eeca5d9474",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Kamal Din Kamal",
+        "Sultan Mohammad Hanafi",
+        "Mohammad Daud Mangal"
+      ],
+      "venue": "Integrated Journal for Research in Arts and Humanities",
+      "doi": "10.55544/ijrah.5.4.7"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-resolving-the-dual-y-orthographic-variation-in-pashto-an-interdisciplinary-appro": {
+    "url": "https://www.semanticscholar.org/paper/3741ccd390216a00431606d85f6c21a174244ccb",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Inamullah Malal",
+        "Sayed Sharif Ahmad Lalakhil"
+      ],
+      "venue": "Beginner: Journal of Teaching and Education Management",
+      "doi": "10.61166/bgn.v3i1.96"
+    },
+    "added": "2026-03-18"
+  },
+  "candidate-s2-sabaa-mualaqat-and-their-impact-on-pushto-poetry": {
+    "url": "https://www.semanticscholar.org/paper/7cece9c446ccd99b46d262e8518ea2c73b2f15ed",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2016",
+      "authors": [
+        "حبیب نواز",
+        "حفاظت الله الحافظ"
+      ],
+      "doi": "10.12816/0035298"
+    },
+    "added": "2026-02-26"
+  },
+  "candidate-s2-selections-from-pushto-poetry": {
+    "url": "https://www.semanticscholar.org/paper/08f12664f35eba23cfce810af6137fdc196e7acb",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "1978",
+      "authors": [
+        "H. G. Raverty"
+      ]
+    },
+    "added": "2026-03-07"
+  },
+  "candidate-s2-slovak-spanish-tigrinya-russian-pushto": {
+    "url": "https://www.semanticscholar.org/paper/7acfeeaa3b3812aae67ba1481df960aea7afda34",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2014",
+      "authors": [
+        "Kw",
+        "K. Wallace"
+      ]
+    },
+    "added": "2026-02-26"
+  },
+  "candidate-s2-stereotypical-portrayal-of-women-in-pashto-songs-ghazal-and-tappa": {
+    "url": "https://www.semanticscholar.org/paper/c98a48968fc1c8b20d44f9f625116b11f3cf8258",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Shakir Ullah"
+      ],
+      "venue": "Journal of contemporary poetics",
+      "doi": "10.54487/jcp.v8i2.7228"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-survey-of-the-contents-of-pushto-textbooks-for-primary-classes-in-peshawar-regio": {
+    "url": "https://www.semanticscholar.org/paper/9f5bebac07e1eae093183afeb62925a17f7bb689",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "1969",
+      "authors": [
+        "A. Jan"
+      ]
+    },
+    "added": "2026-03-10"
+  },
+  "candidate-s2-switching-selves-online-pashto-english-bilingualism-identity-and-expression-in-p": {
+    "url": "https://www.semanticscholar.org/paper/7a330c5fb416a1105866a895748b4336f8ef8100",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Hafsa Khan",
+        "Komal Ilyas",
+        "Haleema Mustamar"
+      ],
+      "venue": "Journal of Applied Linguistics and TESOL (JALT)",
+      "doi": "10.63878/jalt1143"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-syntax-and-morphology-of-baniswola-pashto-investigating-universal-and-dialectal-": {
+    "url": "https://www.semanticscholar.org/paper/9f725b3b282cf05f9089002d474010c6021001f9",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "A. Khan",
+        "Tahir Saleem",
+        "Summiya Azam"
+      ],
+      "venue": "Cogent Arts &amp; Humanities",
+      "doi": "10.1080/23311983.2024.2448073"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-the-development-and-evaluation-of-an-automatic-clitic-generator-for-pashto-langu": {
+    "url": "https://www.semanticscholar.org/paper/3d95449d67799fcac83f855984cb0c29cc500d7b",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Aziz Ud Din",
+        "Ihsan Rabbi",
+        "Umar Farooq",
+        "Jawad Khan",
+        "Younhyun Jung"
+      ],
+      "venue": "Humanities and Social Sciences Communications",
+      "doi": "10.1057/s41599-025-04516-5"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-the-k-lid-i-afgh-ni-being-selections-of-pushto-prose-and-poetry-for-the-use-of-s": {
+    "url": "https://www.semanticscholar.org/paper/cb67fd30e1b17f8034004f8cfb62dd33e11854e9",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "authors": [
+        "T. Hughes"
+      ]
+    },
+    "added": "2026-02-26"
+  },
+  "candidate-s2-the-role-of-early-literary-biographies-tazkiri-in-the-ancient-history-of-pashto-": {
+    "url": "https://www.semanticscholar.org/paper/4938170077d3430c2e3f9fadc161ed7b79242917",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Mohammad Israr Shinwari",
+        "Zahidullah Karimzai"
+      ],
+      "venue": "Kunduz University International Journal of Islamic Studies and Social Sciences",
+      "doi": "10.71082/5jg4b419"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-the-role-of-mashal-magazine-s-interviews-in-the-progress-of-pashto-literature": {
+    "url": "https://www.semanticscholar.org/paper/5f993fa27b406a12b4f2bb9f4a096d53eb347677",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Irfan Ullah",
+        "Shukria Qadir"
+      ],
+      "venue": "Social Sciences &amp; Humanity Research Review",
+      "doi": "10.63468/sshrr199"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-the-roshani-movement-literary-services-and-the-contribution-of-this-movement-in-": {
+    "url": "https://www.semanticscholar.org/paper/88a3cd1ec497844c5997ae1795f8e72bbb314112",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Saeyd Aref Arefi"
+      ],
+      "venue": "Kunduz University International Journal of Islamic Studies and Social Sciences",
+      "doi": "10.71082/gnzqgs33"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-the-social-structure-and-organization-of-a-pakhto-speaking-community-in-afghanis": {
+    "url": "https://www.semanticscholar.org/paper/306e9a04b8835de6e906303b5e27d43a6994cb1d",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "1977",
+      "authors": [
+        "Evans-Von Krbek",
+        "Jeffrey Hewitt Pollitt"
+      ]
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-s2-the-themes-of-insomnia-in-pashto-tappa-a-cultural-and-literary-representation": {
+    "url": "https://www.semanticscholar.org/paper/95bd6f1b23e3331f8e5faedb87b6bb9c1c574c4b",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "A. Gul",
+        "Fasih ur Rehman"
+      ],
+      "venue": "Physical Education, Health and Social Sciences",
+      "doi": "10.63163/jpehss.v3i4.985"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-s2-transformer-based-title-generation-for-pashto-texts-using-topic-modeling-techniq": {
+    "url": "https://www.semanticscholar.org/paper/1b675f8b6e3683677cfa3bf3fec40ae9649d8d8c",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Sami Uddin Shinwari",
+        "O. Khan"
+      ],
+      "venue": "International Conference on Emerging Technologies",
+      "doi": "10.1109/ICET66147.2025.11321440"
+    },
+    "added": "2026-03-04"
+  },
+  "candidate-s2-translating-metaphors-idioms-and-proverbs-from-english-into-pushto-a-cultural-li": {
+    "url": "https://www.semanticscholar.org/paper/11318c3b9bbe42d09e5a6e43156a7da68c52a2e5",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Shagufta",
+        "M. Habib"
+      ],
+      "venue": "ACADEMIA International Journal for Social Sciences",
+      "doi": "10.63056/acad.004.04.1189"
+    },
+    "added": "2026-03-07"
+  },
+  "candidate-s2-two-stage-handcrafted-feature-fusion-and-dimensionality-reduction-with-ensemble-": {
+    "url": "https://doi.org/10.17762/jidmis.v3.6068",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.17762/jidmis.v3.6068",
+      "published": "2026-09-09",
+      "authors": [
+        "Mohammad Yasir Mudasir"
+      ],
+      "venue": "Journal of Intelligent Decision Making and Information Science"
+    },
+    "added": "2026-12-27"
+  },
+  "candidate-s2-urdu-pushto-may-ilme-fiqa-ka-sarmaya": {
+    "url": "https://www.semanticscholar.org/paper/563f1aa5d55cd0223e5c1d0e3cec582ca382b410",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "1990",
+      "authors": [
+        "Said Bibi"
+      ]
+    },
+    "added": "2026-03-07"
+  },
+  "candidate-s2-urdu-pushto-may-ilme-fiqa-ka-sarmaya-vol-i-ii": {
+    "url": "https://www.semanticscholar.org/paper/6ef7073a997e01794fd2dd359b850bff7c49507e",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "1990",
+      "authors": [
+        "Said Bibi"
+      ]
+    },
+    "added": "2026-03-07"
+  },
+  "candidate-s2-validation-of-the-pashto-version-of-the-premature-ejaculation-diagnostic-tool-pe": {
+    "url": "https://www.semanticscholar.org/paper/4ecd042988e98a5fe82dce2f9c6c179bf635559b",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Hazratullah",
+        "Nasir Khan",
+        "IU Rehman",
+        "Aminuddin",
+        "Ahsan Rafi"
+      ],
+      "venue": "Medical Forum Monthly",
+      "doi": "10.60110/medforum.360210"
+    },
+    "added": "2026-03-06"
+  },
+  "candidate-s2-word-order-in-pashto-sentences": {
+    "url": "https://www.semanticscholar.org/paper/ed2025e7f944cfa86bdd4c24508e1676b788ae02",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Ismatullah Miakhil",
+        "Enayat Rahman Mayar",
+        "Safiullah Silab"
+      ],
+      "venue": "Nangarhar University Journal of Arts and Humanities",
+      "doi": "10.70436/nujah.v1i01.8"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-zenodo-code-vidya-open-free-offline-learning-app-with-verified-lessons-in-16-languages": {
+    "url": "https://zenodo.org/records/25362564",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-12-18",
+      "updated": "2026-12-17",
+      "authors": [
+        "PATEL, KEYUR SHAILESHKUMAR"
+      ],
+      "version": "v0.1.0",
+      "formats": [
+        "zip"
+      ],
+      "doi": "10.5281/zenodo.25362564"
+    },
+    "added": "2026-12-26"
+  },
+  "candidate-zenodo-dataset-clitic-particles-and-the-typology-of-2p-languages": {
+    "url": "https://zenodo.org/records/15010591",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2009-03-10",
+      "updated": "2025-03-15",
+      "authors": [
+        "Zimmerling, Anton"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.15010591"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-zenodo-dataset-oped-open-pashto-english-dictionary-preliminary-version-30-october-2025": {
+    "url": "https://zenodo.org/records/17487678",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2025-10-30",
+      "updated": "2025-10-30",
+      "authors": [
+        "Milanova, Veronika",
+        "Bradley, Jeremy Moss",
+        "Kreidl, Julian"
+      ],
+      "doi": "10.5281/zenodo.17487678"
+    },
+    "added": "2026-02-20"
+  },
+  "candidate-zenodo-dataset-pakistan-multilingual-speech-corpus": {
+    "url": "https://zenodo.org/records/19323537",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-03-29",
+      "updated": "2026-03-31",
+      "authors": [
+        "Muhammad Ibad",
+        "Eeshal Khalidnadeem Qureshi",
+        "Aina Shakeel"
+      ],
+      "formats": [
+        "zip"
+      ],
+      "doi": "10.5281/zenodo.19323537"
+    },
+    "added": "2026-07-07"
+  },
+  "candidate-zenodo-dataset-the-language-and-style-of-qiyomiddin-khodim-s-essays": {
+    "url": "https://zenodo.org/records/24220075",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-05-31",
+      "updated": "2026-11-14",
+      "authors": [
+        "Oybek Akhatovich Mamatkulov",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.24220075"
+    },
+    "added": "2026-12-26"
+  },
+  "candidate-zenodo-dataset-towards-a-typology-of-endoclitics": {
+    "url": "https://zenodo.org/records/15041544",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2016-10-12",
+      "updated": "2025-03-26",
+      "authors": [
+        "Zimmerling, Anton"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.15041544"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-zenodo-paper-a-comparative-morpho-syntactic-analysis-of-english-and-pashto-prepositions-withi": {
+    "url": "https://zenodo.org/records/22147237",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-06-14",
+      "updated": "2026-08-28",
+      "authors": [
+        "Liberal Journal of Language & Literature Review"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.22147237"
+    },
+    "added": "2026-09-05"
+  },
+  "candidate-zenodo-paper-a-study-of-metaphor-in-everyday-language": {
+    "url": "https://zenodo.org/records/21128483",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-06-30",
+      "updated": "2026-07-02",
+      "authors": [
+        "Mohammad Naeem Nazari",
+        "Pohanmal Mohammad Omar Qanoni",
+        "Professor Baryalay Saqib"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.21128483"
+    },
+    "added": "2026-07-07"
+  },
+  "candidate-zenodo-paper-an-analysis-of-freudian-concept-of-mourning-in-pashto-tappas-on-the-theme-of-mig": {
+    "url": "https://zenodo.org/records/11124039",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2024-05-07",
+      "updated": "2024-05-07",
+      "authors": [
+        "Muhammad Ali Dinakhel",
+        "Ms. Neelam, Farid"
+      ],
+      "version": "https://joreligiousthoughts.com/index.php/Home/article/view/39",
+      "doi": "10.5281/zenodo.11124039"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-zenodo-paper-challenging-gender-roles-a-feminist-analysis-of-ghani-khan-s-the-pathans": {
+    "url": "https://zenodo.org/records/11216862",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2024-05-19",
+      "updated": "2024-05-19",
+      "authors": [
+        "Alam, Syed Aftab"
+      ],
+      "doi": "10.5281/zenodo.11216862"
+    },
+    "added": "2026-02-22"
+  },
+  "candidate-zenodo-paper-comparative-linguistic-analysis-of-german-and-pashto-exploring-structural-phonol": {
+    "url": "https://zenodo.org/records/18752071",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-02-24",
+      "updated": "2026-02-24",
+      "authors": [
+        "Hussain, Zahid"
+      ],
+      "doi": "10.5281/zenodo.18752071"
+    },
+    "added": "2026-02-24"
+  },
+  "candidate-zenodo-paper-critical-study-of-the-travelogues-of-dr-altaf-yousafzai-in-the-context-of-thaila": {
+    "url": "https://zenodo.org/records/13937101",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2024-10-15",
+      "updated": "2024-10-15",
+      "authors": [
+        "Raheela, Bibi"
+      ],
+      "version": "PDF",
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.13937101"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-zenodo-paper-depiction-of-women-s-cries-in-pashto-landai-poetry": {
+    "url": "https://zenodo.org/records/15524281",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2025-05-26",
+      "updated": "2025-05-27",
+      "authors": [
+        "Professor Hosa Noori"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.15524281"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-zenodo-paper-educational-and-linguistic-aspects-of-text-preprocessing-in-pashto": {
+    "url": "https://zenodo.org/records/15917449",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2025-06-29",
+      "updated": "2025-07-15",
+      "authors": [
+        "Abdul Qadir",
+        "Ihsan Ullah"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.15917449"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-zenodo-paper-embedding-elements-from-foreign-language-into-the-native-language-through-pashto": {
+    "url": "https://zenodo.org/records/14756994",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2025-01-28",
+      "updated": "2025-01-28",
+      "authors": [
+        "Said, Dawood",
+        "Ahmad, Ramla",
+        "Rahman, Shahab ur"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.14756994"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-zenodo-paper-evaluation-of-antibacterial-activity-of-zizyphus-jujuba": {
+    "url": "https://zenodo.org/records/3595881",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2019-12-31",
+      "updated": "2024-07-22",
+      "authors": [
+        "Dr. Dhanapal Venkatachalam"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.3595881"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-zenodo-paper-evaluation-of-antipyretic-activity-of-zizyphus-jujuba-lam-leaves-on-albino-rats": {
+    "url": "https://zenodo.org/records/4269214",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2020-11-12",
+      "updated": "2024-07-19",
+      "authors": [
+        "Dr. Dhanapal Venkatachalam"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.4269214"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-zenodo-paper-exploring-hospitality-as-a-cultural-tradition-a-qualitative-study-of-pashto-and-": {
+    "url": "https://zenodo.org/records/14872725",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2025-02-14",
+      "updated": "2025-02-14",
+      "authors": [
+        "Dialogue Social Science Review"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.14872725"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-zenodo-paper-hindko-as-a-means-of-prosperity-lingua-franca-in-united-india": {
+    "url": "https://zenodo.org/records/19027925",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-03-15",
+      "updated": "2026-03-15",
+      "authors": [
+        "Hussain, Zahid"
+      ],
+      "doi": "10.5281/zenodo.19027925"
+    },
+    "added": "2026-03-16"
+  },
+  "candidate-zenodo-paper-hindko-language-historical-origin-linguistic-structure-sociolinguistic-role-and-": {
+    "url": "https://zenodo.org/records/18765319",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-02-25",
+      "updated": "2026-02-25",
+      "authors": [
+        "Hussain, Zahid"
+      ],
+      "doi": "10.5281/zenodo.18765319"
+    },
+    "added": "2026-02-25"
+  },
+  "candidate-zenodo-paper-identity-formation-language-and-migration-dynamics": {
+    "url": "https://zenodo.org/records/18433193",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-01-30",
+      "updated": "2026-03-24",
+      "authors": [
+        "Gholami, Saloumeh",
+        "Mehlem, Ulrich"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.18433193"
+    },
+    "added": "2026-03-26"
+  },
+  "candidate-zenodo-paper-indigenizing-macbeth-qalandar-momand-s-pukhto-translation-as-postcolonial-adapta": {
+    "url": "https://zenodo.org/records/23339582",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2025-06-28",
+      "updated": "2026-10-13",
+      "authors": [
+        "Sana Zahoor,Dr. Mohammad Muazzam Sharif"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.23339582"
+    },
+    "added": "2026-10-15"
+  },
+  "candidate-zenodo-paper-is-the-pushto-a-semitic-language": {
+    "url": "https://zenodo.org/records/16001185",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "1861",
+      "updated": "2025-07-16",
+      "authors": [
+        "Loewenthal, Isidor"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.16001185"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-zenodo-paper-language-barrier-and-its-effect-on-learning-at-the-public-primary-school-level-i": {
+    "url": "https://zenodo.org/records/17728944",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2025-11-26",
+      "updated": "2026-04-23",
+      "authors": [
+        "Mirza, Mobeen Tahira",
+        "Jabeen, Tahira"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.17728944"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-zenodo-paper-linguistic-challenges-faced-by-secondary-school-students-in-learning-english": {
+    "url": "https://zenodo.org/records/23940948",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-09-30",
+      "updated": "2026-11-04",
+      "authors": [
+        "Ullah, Azmat",
+        "Siraji, Muhammad Junaid",
+        "Khan, Shabnam Razaq"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.23940948"
+    },
+    "added": "2026-11-14"
+  },
+  "candidate-zenodo-paper-linguistics-imperialism-and-the-hegemonic-influence-english-on-modern-pashto-lan": {
+    "url": "https://zenodo.org/records/18809719",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-02-28",
+      "updated": "2026-02-28",
+      "authors": [
+        "Journal for Current Sign"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.18809719"
+    },
+    "added": "2026-02-28"
+  },
+  "candidate-zenodo-paper-morphology-of-pashto-adverbs-word-and-paradigm-approach": {
+    "url": "https://zenodo.org/records/16211508",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2025-07-20",
+      "updated": "2025-07-20",
+      "authors": [
+        "Liberal Journal of Language & Literature Review"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.16211508"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-zenodo-paper-negation-in-pashto": {
+    "url": "https://zenodo.org/records/18233956",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2025-12-30",
+      "updated": "2026-01-21",
+      "authors": [
+        "Muhammad Kamal Khan",
+        "Liljegren, Henrik"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.18233956"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-zenodo-paper-origins-of-the-yusufzai-tribe-a-pashtun-tribe-a-genetic-perspective": {
+    "url": "https://zenodo.org/records/19214881",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-03-25",
+      "updated": "2026-04-08",
+      "authors": [
+        "Hussain, Zahid"
+      ],
+      "doi": "10.5281/zenodo.19214881"
+    },
+    "added": "2026-03-26"
+  },
+  "candidate-zenodo-paper-pashto-poetry-in-the-twenty-first-century-voices-of-identity-resistance-and-revi": {
+    "url": "https://zenodo.org/records/23453496",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-03-30",
+      "updated": "2026-10-18",
+      "authors": [
+        "Muhammad Ali Dinakhel"
+      ],
+      "version": "https://www.ahbabtrust.org/ojs/index.php/jicc/article/view/265",
+      "doi": "10.5281/zenodo.23453496"
+    },
+    "added": "2026-10-20"
+  },
+  "candidate-zenodo-paper-perspectives-of-newly-arrived-kurdish-and-afghan-families-in-germany-on-their-he": {
+    "url": "https://zenodo.org/records/18845604",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-03-03",
+      "updated": "2026-03-24",
+      "authors": [
+        "Koca, Mejrema",
+        "Mehlem, Ulrich"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.18845604"
+    },
+    "added": "2026-03-26"
+  },
+  "candidate-zenodo-paper-portrayal-of-death-in-the-selected-poems-of-abdul-ghani-khan-and-emily-dickinson": {
+    "url": "https://zenodo.org/records/15046502",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2025-03-18",
+      "updated": "2025-03-18",
+      "authors": [
+        "Mehnaz, Kainat Zeb"
+      ],
+      "version": "11",
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.15046502"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-zenodo-paper-resource": {
+    "url": "https://zenodo.org/records/18049233",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2024-04-26",
+      "updated": "2025-12-24",
+      "authors": [
+        "Abdul Khaliq",
+        "Dr. Hafiz Sibghatullah Bhutto"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.18049233"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-zenodo-paper-similarities-between-pashtun-and-german-populations-a-genetic-perspective": {
+    "url": "https://zenodo.org/records/18751993",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-02-24",
+      "updated": "2026-02-24",
+      "authors": [
+        "Hussain, Zahid"
+      ],
+      "doi": "10.5281/zenodo.18751993"
+    },
+    "added": "2026-02-24"
+  },
+  "candidate-zenodo-paper-some-remarks-on-the-origin-of-the-afgh-n-people-and-dialect-and-on-the-connexion": {
+    "url": "https://zenodo.org/records/16191315",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "1855",
+      "updated": "2025-07-20",
+      "authors": [
+        "Raverty, Henry George"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.16191315"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-zenodo-paper-the-influence-of-the-arabic-language-on-the-pashto-language-the-abdur-rahman-bab": {
+    "url": "https://zenodo.org/records/18174368",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2025-12-25",
+      "updated": "2026-01-07",
+      "authors": [
+        "Dr. Abdul Wahab",
+        "Zalmay",
+        "Dr. Hafeezullah Khattak"
+      ],
+      "version": "https://www.ahbabtrust.org/ojs/index.php/jicc/article/view/247",
+      "doi": "10.5281/zenodo.18174368"
+    },
+    "added": "2026-02-21"
+  },
+  "candidate-zenodo-paper-tuning-traditional-language-processing-approaches-for-pashto-text-classification": {
+    "url": "https://zenodo.org/records/21373539",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-07-15",
+      "updated": "2026-07-15",
+      "authors": [
+        "TUNING TRADITIONAL LANGUAGE PROCESSING APPROACHES FOR PASHTO TEXT CLASSIFICATION"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.21373539"
+    },
+    "added": "2026-08-26"
+  },
+  "candidate-zenodo-paper-who-deforms-the-poem-human-machine-and-social-media-mediation-of-ghani-khan-s-pa": {
+    "url": "https://zenodo.org/records/23492482",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-10-19",
+      "updated": "2026-10-20",
+      "authors": [
+        "Applied Linguistics Research Review"
+      ],
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.23492482"
+    },
+    "added": "2026-10-20"
+  },
+  "code-github-ijazul-haq-nlpashto": {
+    "url": "https://github.com/ijazul-haq/nlpashto",
+    "checked": "2026-12-29",
+    "provider": "github",
+    "facts": {
+      "created": "2023-01-14",
+      "updated": "2025-05-21",
+      "owner": "ijazul-haq",
+      "topics": [
+        "arabic-nlp",
+        "bert",
+        "llms",
+        "low-resource-nlp",
+        "natural-language-processing",
+        "nlp",
+        "nltk",
+        "pashto",
+        "pashto-bert",
+        "pashto-nlp",
+        "pashto-text-classification",
+        "pashto-word-embeddings",
+        "pashto-word-segmentation",
+        "persian-nlp",
+        "pos-tagging",
+        "sjtu",
+        "tokenization",
+        "transformers",
+        "urdu-nlp"
+      ],
+      "archived": false
+    },
+    "added": "2026-02-15"
+  },
+  "dataset-belebele-pbt-arab": {
+    "url": "https://huggingface.co/datasets/facebook/belebele",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2023-09-01",
+      "updated": "2026-11-30",
+      "owner": "facebook",
+      "activities": [
+        "question-answering",
+        "zero-shot-classification",
+        "text-classification",
+        "multiple-choice"
+      ],
+      "formats": [
+        "jsonl",
+        "py",
+        "zip"
+      ]
+    },
+    "added": "2026-02-15"
+  },
+  "dataset-dataverse-iarpa-babel-pashto-language-pack-v0-4by": {
+    "url": "https://hdl.handle.net/11272.1/AB2/GLFN3X",
+    "added": "2026-02-17"
+  },
+  "dataset-google-fleurs": {
+    "url": "https://huggingface.co/datasets/google/fleurs",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2022-04-19",
+      "updated": "2026-05-15",
+      "owner": "google",
+      "activities": [
+        "automatic-speech-recognition"
+      ],
+      "formats": [
+        "parquet",
+        "tsv",
+        "zip"
+      ]
+    },
+    "added": "2026-02-15"
+  },
+  "dataset-hf-aamirhs-pashto-audio-wav2vec": {
+    "url": "https://huggingface.co/datasets/aamirhs/pashto-audio-wav2vec",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2023-01-21",
+      "updated": "2023-01-21",
+      "owner": "aamirhs",
+      "activities": [
+        "text-generation"
+      ],
+      "formats": [
+        "csv",
+        "parquet"
+      ]
+    },
+    "added": "2026-02-17"
+  },
+  "dataset-hf-adnankhan769-english-to-pashto": {
+    "url": "https://huggingface.co/datasets/adnankhan769/english_to_pashto_sentences_dataset",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2024-09-04",
+      "updated": "2024-09-04",
+      "owner": "adnankhan769",
+      "formats": [
+        "parquet"
+      ],
+      "rows": 15005,
+      "splits": {
+        "train": 12004,
+        "test": 3001
+      }
+    },
+    "added": "2026-02-16"
+  },
+  "dataset-hf-adnankhan769-proper-dataset-english-2-pashto": {
+    "url": "https://huggingface.co/datasets/adnankhan769/proper_dataset_english_2_pashto",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2024-09-08",
+      "updated": "2024-09-08",
+      "owner": "adnankhan769",
+      "formats": [
+        "parquet"
+      ],
+      "rows": 1,
+      "splits": {
+        "train": 1
+      }
+    },
+    "added": "2026-02-16"
+  },
+  "dataset-hf-alimuhammad73-pashto-poetry": {
+    "url": "https://huggingface.co/datasets/AliMuhammad73/Pashto-Poetry",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2025-05-31",
+      "updated": "2025-05-31",
+      "owner": "AliMuhammad73",
+      "activities": [
+        "text-classification",
+        "text-generation"
+      ],
+      "formats": [
+        "csv"
+      ]
+    },
+    "added": "2026-02-17"
+  },
+  "dataset-hf-ihanif-pashto-asr-wer": {
+    "url": "https://huggingface.co/datasets/ihanif/pashto_asr_wer",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2024-10-15",
+      "updated": "2024-10-15",
+      "owner": "ihanif"
+    },
+    "added": "2026-02-16"
+  },
+  "dataset-hf-ihanif-pashto-speech-20k": {
+    "url": "https://huggingface.co/datasets/ihanif/pashto_speech_20k",
+    "added": "2026-02-16"
+  },
+  "dataset-hf-ihanif-pashto-speech-2k": {
+    "url": "https://huggingface.co/datasets/ihanif/pashto_speech_2k",
+    "added": "2026-02-18"
+  },
+  "dataset-hf-ihanif-pashto-speech-3k": {
+    "url": "https://huggingface.co/datasets/ihanif/pashto_speech_3k",
+    "added": "2026-02-18"
+  },
+  "dataset-hf-ihanif-pashto-speech-5k": {
+    "url": "https://huggingface.co/datasets/ihanif/pashto_speech_5k",
+    "added": "2026-02-16"
+  },
+  "dataset-hf-ihanif-pashto-speech-ds": {
+    "url": "https://huggingface.co/datasets/ihanif/pashto_speech_ds",
+    "added": "2026-02-16"
+  },
+  "dataset-hf-ihanif-pashto-speech-parquet-10k": {
+    "url": "https://huggingface.co/datasets/ihanif/pashto_speech_parquet_10k",
+    "added": "2026-02-16"
+  },
+  "dataset-hf-koochikoo25-pashto-concatenated": {
+    "url": "https://huggingface.co/datasets/koochikoo25/Pashto-Concatenated",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2023-07-19",
+      "updated": "2023-07-21",
+      "owner": "koochikoo25",
+      "formats": [
+        "parquet"
+      ],
+      "rows": 4175,
+      "splits": {
+        "train": 3548,
+        "validation": 501,
+        "test": 126
+      }
+    },
+    "added": "2026-02-18"
+  },
+  "dataset-hf-oowais-pushto-text-to-speech-dataset": {
+    "url": "https://huggingface.co/datasets/oowais/pushto-text-to-speech-dataset",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2024-06-26",
+      "updated": "2024-07-06",
+      "owner": "oowais",
+      "formats": [
+        "parquet"
+      ],
+      "rows": 160,
+      "splits": {
+        "train": 160
+      }
+    },
+    "added": "2026-02-16"
+  },
+  "dataset-hf-saillab-alpaca-pashto-cleaned": {
+    "url": "https://huggingface.co/datasets/saillab/alpaca-pashto-cleaned",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2024-09-20",
+      "updated": "2024-09-20",
+      "owner": "saillab",
+      "formats": [
+        "parquet"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "dataset-hf-saillab-alpaca-pashto-taco": {
+    "url": "https://huggingface.co/datasets/saillab/alpaca_pashto_taco",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2024-06-04",
+      "updated": "2024-09-20",
+      "owner": "saillab",
+      "formats": [
+        "parquet"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "dataset-hf-sherwindesouza-pashto-common-voice-20": {
+    "url": "https://huggingface.co/datasets/SherwinDesouza/pashto-common-voice-20",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2025-03-13",
+      "updated": "2025-03-13",
+      "owner": "SherwinDesouza",
+      "formats": [
+        "parquet"
+      ],
+      "rows": 49906,
+      "splits": {
+        "train": 3368,
+        "validation": 46538
+      }
+    },
+    "added": "2026-02-16"
+  },
+  "dataset-hf-tasal9-pashto-dataset": {
+    "url": "https://huggingface.co/datasets/tasal9/Pashto_Dataset",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2025-06-21",
+      "updated": "2026-08-02",
+      "owner": "tasal9",
+      "activities": [
+        "text-generation"
+      ],
+      "formats": [
+        "parquet"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "dataset-hf-tasal9-zamai-pashto-dataset": {
+    "url": "https://huggingface.co/datasets/tasal9/ZamAI_Pashto_Dataset",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2025-06-23",
+      "updated": "2026-08-02",
+      "owner": "tasal9",
+      "activities": [
+        "text-generation",
+        "summarization"
+      ],
+      "formats": [
+        "csv",
+        "jsonl"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "dataset-ihanif-pashto-wikipedia-corpus": {
+    "url": "https://huggingface.co/datasets/ihanif/pashto-wikipedia-corpus",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2024-07-21",
+      "updated": "2024-07-21",
+      "owner": "ihanif",
+      "formats": [
+        "parquet"
+      ]
+    },
+    "added": "2026-02-15"
+  },
+  "dataset-nexdata-99h-pashto-dialogue": {
+    "url": "https://huggingface.co/datasets/Nexdata/99_Hours_Pashto_Spontaneous_Dialogue_Smartphone_speech_dataset",
+    "added": "2026-02-15"
+  },
+  "dataset-opus100-en-ps": {
+    "url": "https://huggingface.co/datasets/Helsinki-NLP/opus-100",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2022-03-02",
+      "updated": "2024-02-28",
+      "owner": "Helsinki-NLP",
+      "activities": [
+        "translation"
+      ],
+      "formats": [
+        "parquet"
+      ]
+    },
+    "added": "2026-02-15"
+  },
+  "dataset-oscar-ps": {
+    "url": "https://huggingface.co/datasets/oscar-corpus/oscar",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2022-03-02",
+      "updated": "2025-09-04",
+      "owner": "oscar-corpus",
+      "activities": [
+        "text-generation",
+        "fill-mask"
+      ],
+      "formats": [
+        "py"
+      ]
+    },
+    "added": "2026-02-15"
+  },
+  "dataset-wikipedia-ps": {
+    "url": "https://huggingface.co/datasets/wikimedia/wikipedia",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2022-03-02",
+      "updated": "2024-01-09",
+      "owner": "wikimedia",
+      "activities": [
+        "text-generation",
+        "fill-mask"
+      ],
+      "formats": [
+        "parquet"
+      ]
+    },
+    "added": "2026-02-15"
+  },
+  "dataset-zirak-ai-pashto-ocr": {
+    "url": "https://huggingface.co/datasets/zirak-ai/PashtoOCR",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2025-04-22",
+      "updated": "2026-10-21",
+      "owner": "zirak-ai",
+      "activities": [
+        "text-generation"
+      ],
+      "formats": [
+        "parquet"
+      ],
+      "rows": 10000,
+      "splits": {
+        "test": 10000
+      }
+    },
+    "added": "2026-02-15"
+  },
+  "model-hf-aamirhs-wav2vec2-large-xls-r-300m-pashto-colab": {
+    "url": "https://huggingface.co/aamirhs/wav2vec2-large-xls-r-300m-pashto-colab",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2023-01-23",
+      "updated": "2023-01-23",
+      "owner": "aamirhs",
+      "library": "transformers",
+      "activities": [
+        "automatic-speech-recognition"
+      ],
+      "datasets": [
+        "audiofolder"
+      ],
+      "formats": [
+        "bin"
+      ]
+    },
+    "added": "2026-02-17"
+  },
+  "model-hf-ihanif-pashto-asr-base": {
+    "url": "https://huggingface.co/ihanif/pashto-asr-base",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2023-01-19",
+      "updated": "2023-01-19",
+      "owner": "ihanif",
+      "library": "transformers",
+      "activities": [
+        "automatic-speech-recognition"
+      ],
+      "datasets": [
+        "google/fleurs"
+      ],
+      "metrics": [
+        "wer"
+      ],
+      "formats": [
+        "bin"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "model-hf-ihanif-wav2vec2-xls-r-300m-pashto-lm": {
+    "url": "https://huggingface.co/ihanif/wav2vec2-xls-r-300m-pashto-lm",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2022-12-21",
+      "updated": "2022-12-22",
+      "owner": "ihanif",
+      "library": "transformers",
+      "activities": [
+        "automatic-speech-recognition"
+      ],
+      "datasets": [
+        "fleurs"
+      ],
+      "metrics": [
+        "wer"
+      ],
+      "formats": [
+        "bin",
+        "py"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "model-hf-ihanif-whisper-base-pashto": {
+    "url": "https://huggingface.co/ihanif/whisper-base-pashto",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2022-12-18",
+      "updated": "2022-12-18",
+      "owner": "ihanif",
+      "library": "transformers",
+      "activities": [
+        "automatic-speech-recognition"
+      ],
+      "datasets": [
+        "google/fleurs"
+      ],
+      "metrics": [
+        "wer"
+      ],
+      "formats": [
+        "bin",
+        "py"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "model-hf-ihanif-whisper-large-pashto": {
+    "url": "https://huggingface.co/ihanif/whisper-large-pashto",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2022-12-14",
+      "updated": "2022-12-14",
+      "owner": "ihanif",
+      "library": "transformers",
+      "activities": [
+        "automatic-speech-recognition"
+      ],
+      "datasets": [
+        "google/fleurs"
+      ],
+      "metrics": [
+        "wer"
+      ],
+      "formats": [
+        "bin",
+        "py"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "model-hf-ihanif-whisper-medium-pashto-3e-7": {
+    "url": "https://huggingface.co/ihanif/whisper-medium-pashto-3e-7",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2022-12-13",
+      "updated": "2022-12-14",
+      "owner": "ihanif",
+      "library": "transformers",
+      "activities": [
+        "automatic-speech-recognition"
+      ],
+      "datasets": [
+        "fleurs"
+      ],
+      "metrics": [
+        "wer"
+      ],
+      "formats": [
+        "bin",
+        "py"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "model-hf-ihanif-whisper-small-pashto": {
+    "url": "https://huggingface.co/ihanif/whisper-small-pashto",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2022-12-09",
+      "updated": "2022-12-18",
+      "owner": "ihanif",
+      "library": "transformers",
+      "activities": [
+        "automatic-speech-recognition"
+      ],
+      "datasets": [
+        "google/fleurs"
+      ],
+      "metrics": [
+        "wer"
+      ],
+      "formats": [
+        "bin",
+        "pt",
+        "py"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "model-hf-ihanif-whisper-small-pashto-dropout": {
+    "url": "https://huggingface.co/ihanif/whisper-small-pashto-dropout",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2022-12-16",
+      "updated": "2022-12-18",
+      "owner": "ihanif",
+      "library": "transformers",
+      "activities": [
+        "automatic-speech-recognition"
+      ],
+      "datasets": [
+        "google/fleurs"
+      ],
+      "metrics": [
+        "wer"
+      ],
+      "formats": [
+        "bin",
+        "py"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "model-hf-ihanif-xls-r-1b-pashto": {
+    "url": "https://huggingface.co/ihanif/xls-r-1b-pashto",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2022-12-18",
+      "updated": "2022-12-18",
+      "owner": "ihanif",
+      "library": "transformers",
+      "activities": [
+        "automatic-speech-recognition"
+      ],
+      "datasets": [
+        "fleurs"
+      ],
+      "metrics": [
+        "wer"
+      ],
+      "formats": [
+        "bin",
+        "py"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "model-hf-ijazulhaq-bert-base-pashto": {
+    "url": "https://huggingface.co/ijazulhaq/bert-base-pashto",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2023-07-28",
+      "updated": "2025-02-06",
+      "owner": "ijazulhaq",
+      "library": "transformers",
+      "activities": [
+        "fill-mask"
+      ],
+      "formats": [
+        "bin"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "model-hf-ijazulhaq-bert-base-pashto-v1": {
+    "url": "https://huggingface.co/ijazulhaq/bert-base-pashto-v1",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2023-04-15",
+      "updated": "2023-05-06",
+      "owner": "ijazulhaq",
+      "library": "transformers",
+      "activities": [
+        "fill-mask"
+      ],
+      "formats": [
+        "bin"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "model-hf-koochikoo25-pashto-whisper-large": {
+    "url": "https://huggingface.co/koochikoo25/pashto-whisper-large",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2023-07-19",
+      "updated": "2023-07-19",
+      "owner": "koochikoo25"
+    },
+    "added": "2026-02-16"
+  },
+  "model-hf-koochikoo25-whisper-medium-pashto": {
+    "url": "https://huggingface.co/koochikoo25/Whisper-medium-pashto",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2023-07-20",
+      "updated": "2023-07-26",
+      "owner": "koochikoo25",
+      "library": "transformers",
+      "activities": [
+        "automatic-speech-recognition"
+      ],
+      "base_models": [
+        "openai/whisper-medium"
+      ],
+      "datasets": [
+        "mozilla-foundation/common_voice_11_0"
+      ],
+      "formats": [
+        "bin"
+      ]
+    },
+    "added": "2026-02-18"
+  },
+  "model-hf-zirak-ai-pashto-bert-v1": {
+    "url": "https://huggingface.co/zirak-ai/pashto-bert-v1",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2025-02-06",
+      "updated": "2025-02-06",
+      "owner": "zirak-ai",
+      "formats": [
+        "bin"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "model-ihanif-wav2vec2-xls-r-300m-pashto": {
+    "url": "https://huggingface.co/ihanif/wav2vec2-xls-r-300m-pashto",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2022-12-14",
+      "updated": "2024-03-28",
+      "owner": "ihanif",
+      "library": "transformers",
+      "activities": [
+        "automatic-speech-recognition"
+      ],
+      "base_models": [
+        "facebook/wav2vec2-xls-r-300m"
+      ],
+      "datasets": [
+        "fleurs"
+      ],
+      "metrics": [
+        "wer"
+      ],
+      "formats": [
+        "bin",
+        "py",
+        "safetensors"
+      ]
+    },
+    "added": "2026-02-15"
+  },
+  "model-ihanif-whisper-medium-pashto": {
+    "url": "https://huggingface.co/ihanif/whisper-medium-pashto",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2022-12-09",
+      "updated": "2024-03-28",
+      "owner": "ihanif",
+      "library": "transformers",
+      "activities": [
+        "automatic-speech-recognition"
+      ],
+      "base_models": [
+        "openai/whisper-medium"
+      ],
+      "datasets": [
+        "google/fleurs"
+      ],
+      "metrics": [
+        "wer"
+      ],
+      "formats": [
+        "bin",
+        "pt",
+        "py"
+      ]
+    },
+    "added": "2026-02-15"
+  },
+  "model-pashto-bert": {
+    "url": "https://huggingface.co/mdarhri/pashto-bert",
+    "added": "2026-02-15"
+  },
+  "paper-arxiv-enhancing-pashto-text-classification-using-language-processing-techniques-for-single-and-m": {
+    "url": "http://arxiv.org/abs/2305.03201v1",
+    "checked": "2026-12-29",
+    "provider": "arxiv",
+    "facts": {
+      "published": "2023-05-04",
+      "authors": [
+        "Dawodi, Mursal",
+        "Baktash, Jawid Ahmad"
+      ],
+      "venue": "arXiv"
+    },
+    "added": "2026-02-16"
+  },
+  "paper-arxiv-image-to-text-pashto-farsi-traditional-chinese": {
+    "url": "http://arxiv.org/abs/2005.08650v1",
+    "checked": "2026-12-29",
+    "provider": "arxiv",
+    "facts": {
+      "published": "2020-05-08",
+      "authors": [
+        "Rychlik, Marek",
+        "Nwaigwe, Dwight",
+        "Han, Yan",
+        "Murphy, Dylan"
+      ],
+      "venue": "arXiv"
+    },
+    "added": "2026-02-17"
+  },
+  "paper-arxiv-knn-and-ann-based-recognition-of-handwritten-pashto-letters-using-zoning-features": {
+    "url": "http://arxiv.org/abs/1904.03391v2",
+    "checked": "2026-12-29",
+    "provider": "arxiv",
+    "facts": {
+      "published": "2019-04-06",
+      "authors": [
+        "Khan, Sulaiman",
+        "Ali, Hazrat",
+        "Ullah, Zahid",
+        "Minallah, Nasru",
+        "Maqsood, Shahid",
+        "Hafeez, Abdul"
+      ],
+      "venue": "arXiv"
+    },
+    "added": "2026-02-16"
+  },
+  "paper-arxiv-tuning-traditional-pashto-text-classification": {
+    "url": "http://arxiv.org/abs/2305.03737v1",
+    "checked": "2026-12-29",
+    "provider": "arxiv",
+    "facts": {
+      "published": "2023-05-04",
+      "authors": [
+        "Baktash, Jawid Ahmad",
+        "Dawodi, Mursal",
+        "Joya, Mohammad Zarif",
+        "Hassanzada, Nematullah"
+      ],
+      "venue": "arXiv"
+    },
+    "added": "2026-02-17"
+  },
+  "paper-openalex-asr-isolated-pashto-spoken-digits-mfcc-knn": {
+    "url": "https://doi.org/10.1007/s10772-014-9267-z",
+    "checked": "2026-12-29",
+    "provider": "crossref",
+    "facts": {
+      "doi": "10.1007/s10772-014-9267-z",
+      "published": "2015-01-08",
+      "authors": [
+        "Zakir Ali",
+        "Arbab Waseem Abbas",
+        "T. M. Thasleema",
+        "Burhan Uddin",
+        "Tanzeela Raaz",
+        "Sahibzada Abdur Rehman Abid"
+      ],
+      "venue": "International Journal of Speech Technology"
+    },
+    "added": "2026-02-17"
+  },
+  "paper-openalex-benchmark-pashto-handwritten-character-dataset-ocr": {
+    "url": "https://doi.org/10.1155/2021/6669672",
+    "checked": "2026-12-29",
+    "provider": "crossref",
+    "facts": {
+      "doi": "10.1155/2021/6669672",
+      "published": "2021-01",
+      "authors": [
+        "Imran Uddin",
+        "Dzati A. Ramli",
+        "Abdullah Khan",
+        "Javed Iqbal Bangash",
+        "Nosheen Fayyaz",
+        "Asfandyar Khan",
+        "Mahwish Kundi"
+      ],
+      "venue": "Complexity"
+    },
+    "added": "2026-02-17"
+  },
+  "paper-openalex-kpti-katib-pashto-text-imagebase-benchmark": {
+    "url": "https://doi.org/10.1109/icfhr.2016.0090",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.1109/icfhr.2016.0090",
+      "published": "2016-10-01",
+      "authors": [
+        "Riaz Ahmad",
+        "Muhammad Zeshan Afzal",
+        "Sheikh Faisal Rashid",
+        "Marcus Liwicki",
+        "Thomas Michael Breuel",
+        "Andreas R. Dengel"
+      ],
+      "venue": "International Conference on Frontiers in Handwriting Recognition"
+    },
+    "added": "2026-02-17"
+  },
+  "paper-openalex-pashto-isolated-digits-recognition-dcnn": {
+    "url": "https://doi.org/10.1016/j.heliyon.2020.e03372",
+    "checked": "2026-12-29",
+    "provider": "crossref",
+    "facts": {
+      "doi": "10.1016/j.heliyon.2020.e03372",
+      "published": "2020-02",
+      "authors": [
+        "Bakht Zada",
+        "Rahim Ullah"
+      ],
+      "venue": "Heliyon"
+    },
+    "added": "2026-02-17"
+  },
+  "paper-openalex-pashto-offensive-language-detection-benchmark-bert": {
+    "url": "https://doi.org/10.7717/peerj-cs.1617",
+    "checked": "2026-12-29",
+    "provider": "crossref",
+    "facts": {
+      "doi": "10.7717/peerj-cs.1617",
+      "published": "2023-10-18",
+      "authors": [
+        "Ijazul Haq",
+        "Weidong Qiu",
+        "Jie Guo",
+        "Peng Tang"
+      ],
+      "venue": "PeerJ Computer Science"
+    },
+    "added": "2026-02-17"
+  },
+  "paper-openalex-phti-pashto-handwritten-text-imagebase": {
+    "url": "https://doi.org/10.1109/access.2022.3216881",
+    "checked": "2026-12-29",
+    "provider": "crossref",
+    "facts": {
+      "doi": "10.1109/access.2022.3216881",
+      "published": "2022",
+      "authors": [
+        "Ibrar Hussain",
+        "Riaz Ahmad",
+        "Siraj Muhammad",
+        "Khalil Ullah",
+        "Habib Shah",
+        "Abdallah Namoun"
+      ],
+      "venue": "IEEE Access"
+    },
+    "added": "2026-02-17"
+  },
+  "paper-openalex-pioneer-dataset-handwritten-pashto-cnn": {
+    "url": "https://doi.org/10.1177/0020294020964826",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.1177/0020294020964826",
+      "published": "2020-11-02",
+      "authors": [
+        "Sulaiman Khan",
+        "Abdul Basit Hafeez",
+        "Hazrat Ali",
+        "Shah Nazir",
+        "Anwar Hussain"
+      ],
+      "venue": "Measurement and Control"
+    },
+    "added": "2026-02-17"
+  },
+  "paper-openalex-recognition-of-pashto-handwritten-characters-deep-learning": {
+    "url": "https://doi.org/10.3390/s20205884",
+    "checked": "2026-12-29",
+    "provider": "crossref",
+    "facts": {
+      "doi": "10.3390/s20205884",
+      "published": "2020-10-17",
+      "authors": [
+        "Muhammad Sadiq Amin",
+        "Siddiqui Muhammad Yasir",
+        "Hyunsik Ahn"
+      ],
+      "venue": "Sensors"
+    },
+    "added": "2026-02-17"
+  },
+  "paper-openalex-recognizable-units-pashto-ocr": {
+    "url": "https://doi.org/10.1109/icdar.2015.7333963",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.1109/icdar.2015.7333963",
+      "published": "2015-08-01",
+      "authors": [
+        "Riaz Ahmad",
+        "Muhammad Zeshan Afzal",
+        "Sheikh Faisal Rashid",
+        "Marcus Liwicki",
+        "Andreas R. Dengel",
+        "Thomas Michael Breuel"
+      ],
+      "venue": "IAPR International Conference on Document Analysis and Recognition (ICDAR)"
+    },
+    "added": "2026-02-17"
+  },
+  "paper-openalex-scale-rotation-invariant-ocr-pashto-mdlstm": {
+    "url": "https://doi.org/10.1109/icdar.2015.7333931",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.1109/icdar.2015.7333931",
+      "published": "2015-08-01",
+      "authors": [
+        "Riaz Ahmad",
+        "Muhammad Zeshan Afzal",
+        "Sheikh Faisal Rashid",
+        "Marcus Liwicki",
+        "Thomas Michael Breuel"
+      ],
+      "venue": "IAPR International Conference on Document Analysis and Recognition (ICDAR)"
+    },
+    "added": "2026-02-17"
+  },
+  "paper-openalex-shape-analysis-pashto-script-image-database-ocr": {
+    "url": "https://doi.org/10.1109/icet.2009.5353160",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.1109/icet.2009.5353160",
+      "published": "2009-10-01",
+      "authors": [
+        "Mehreen Wahab",
+        "Syed Hassan Amin",
+        "Farooq Ahmed"
+      ],
+      "venue": "International Conference on Emerging Technologies"
+    },
+    "added": "2026-02-17"
+  },
+  "paper-openalex-speech-translation-low-resource-case-pashto": {
+    "url": "https://doi.org/10.21437/interspeech.2005-723",
+    "checked": "2026-12-29",
+    "provider": "openalex",
+    "facts": {
+      "doi": "10.21437/interspeech.2005-723",
+      "published": "2005-09-04",
+      "authors": [
+        "Andreas Kathol",
+        "Kristin Precoda",
+        "Dimitra Vergyri",
+        "Wen Wang",
+        "Susanne Z. Riehemann"
+      ],
+      "venue": "Interspeech (USB)"
+    },
+    "added": "2026-02-17"
+  },
+  "paper-s2-benchmarking-whisper-for-low-resource-speech-recognition-an-n-shot-evaluation-on-pashto-pu": {
+    "url": "https://www.semanticscholar.org/paper/13104eddc785756132a19242ac7e74442b145693",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Najm Ul Sehar",
+        "A. Khalid",
+        "Farah Adeeba",
+        "Sarmad Hussain"
+      ],
+      "venue": "COLING Workshops"
+    },
+    "added": "2026-02-16"
+  },
+  "paper-s2-deep-learning-based-detection-of-one-and-two-column-textual-blocks-in-camera-captured-pash": {
+    "url": "https://www.semanticscholar.org/paper/8c9d2628e23d5c27edc656071f11f0e78124d182",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Badshah Saeed",
+        "Siraj Muhammad",
+        "Khalil Ullah",
+        "Abdallah Namoun",
+        "Ahmad Khan",
+        "Ikram Syed",
+        "Syed Sajid Ullah",
+        "Ibrar Hussain"
+      ],
+      "venue": "IEEE Access",
+      "doi": "10.1109/ACCESS.2025.3531713"
+    },
+    "added": "2026-02-16"
+  },
+  "paper-s2-enhancing-pashto-ner-using-machine-labeled-data-and-transformer-based-models": {
+    "url": "https://www.semanticscholar.org/paper/be851ecf9197ef9bb8bf764abf4db0dda95cd9da",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Nazish Basir",
+        "G. Haider",
+        "Danish Nazir Arain",
+        "S. Nizamani"
+      ],
+      "venue": "International Conference on Emerging Technologies",
+      "doi": "10.1109/ICET66147.2025.11321232"
+    },
+    "added": "2026-02-16"
+  },
+  "paper-s2-out-of-vocabulary-pashto-spell-checker-using-morphological-operations": {
+    "url": "https://www.semanticscholar.org/paper/802aae68a6a7fdfb29d51be03fb2b09e29311fa7",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Muhammad Taimoor Khan",
+        "Nasarullah Jan Wazir",
+        "I. Khan",
+        "Muhammad Khan Afridi",
+        "O. Khan"
+      ],
+      "venue": "ComTech",
+      "doi": "10.1109/ComTech65062.2025.11034604"
+    },
+    "added": "2026-02-16"
+  },
+  "paper-s2-pashto-shallow-parsing-a-deep-learning-approach": {
+    "url": "https://www.semanticscholar.org/paper/be36455bb4eca60accb3e6866f345132f0dac1e5",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Ajmal Samadi",
+        "D. Mubarak",
+        "Noor Ahmad Emall"
+      ],
+      "venue": "2025 International Conference on Networks & Advances in Computational Technologies (NetACT)",
+      "doi": "10.1109/NetACT65906.2025.11187614"
+    },
+    "added": "2026-02-16"
+  },
+  "paper-s2-pos-tagging-of-low-resource-pashto-language-annotated-corpus-and-bert-based-model": {
+    "url": "https://www.semanticscholar.org/paper/1b2d5c896fec735483e8c8fb0a75e13125e08769",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Ijazul Haq",
+        "Yingjie Zhang",
+        "Intakhab Alam Qadri"
+      ],
+      "venue": "Language Resources and Evaluation",
+      "doi": "10.1007/s10579-025-09834-3"
+    },
+    "added": "2026-02-16"
+  },
+  "paper-s2-psocr-lmm-pashto": {
+    "url": "https://www.semanticscholar.org/paper/d2743c0dcdbc65f5b46fcec2f0ba7cb379c4134f",
+    "checked": "2026-12-29",
+    "provider": "s2",
+    "facts": {
+      "published": "2025",
+      "authors": [
+        "Ijazul Haq",
+        "Yingjie Zhang",
+        "I. A. Khan"
+      ],
+      "venue": "arXiv.org",
+      "doi": "10.48550/arXiv.2505.10055"
+    },
+    "added": "2026-02-16"
+  },
+  "project-github-fazlullahmamond-pashto-typing": {
+    "url": "https://github.com/Fazlullahmamond/Pashto-Typing",
+    "checked": "2026-12-29",
+    "provider": "github",
+    "facts": {
+      "created": "2021-09-21",
+      "updated": "2021-09-21",
+      "owner": "Fazlullahmamond",
+      "programming": "HTML",
+      "topics": [
+        "checkspeed",
+        "pashto",
+        "pashto-language",
+        "pashtotyping",
+        "typing",
+        "typingspeed"
+      ],
+      "archived": false
+    },
+    "added": "2026-02-16"
+  },
+  "project-hf-space-afaaaak-urdu-pashto-translator": {
+    "url": "https://huggingface.co/spaces/afaaaak/urdu_pashto_translator",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2025-10-04",
+      "updated": "2025-10-04",
+      "owner": "afaaaak",
+      "library": "gradio",
+      "formats": [
+        "py"
+      ]
+    },
+    "added": "2026-02-18"
+  },
+  "project-hf-space-afaqalinagra-pashto-asr-model": {
+    "url": "https://huggingface.co/spaces/afaqalinagra/PASHTO-ASR-MODEL",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-01-23",
+      "updated": "2026-01-23",
+      "owner": "afaqalinagra",
+      "library": "gradio",
+      "formats": [
+        "py"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "project-hf-space-aizazayyubi-pashto-asr": {
+    "url": "https://huggingface.co/spaces/Aizazayyubi/pashto_asr",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2025-12-05",
+      "updated": "2025-12-09",
+      "owner": "Aizazayyubi",
+      "library": "gradio",
+      "formats": [
+        "py"
+      ]
+    },
+    "added": "2026-02-17"
+  },
+  "project-hf-space-drsaqlainhassan-pashto-tokenixer": {
+    "url": "https://huggingface.co/spaces/DrSaqlainHassan/PashtoTokenixer",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-01-06",
+      "updated": "2026-01-06",
+      "owner": "DrSaqlainHassan",
+      "library": "streamlit",
+      "formats": [
+        "py"
+      ]
+    },
+    "added": "2026-02-18"
+  },
+  "project-hf-space-ihanif-pashto-asr": {
+    "url": "https://huggingface.co/spaces/ihanif/pashto-asr",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2022-11-17",
+      "updated": "2022-11-17",
+      "owner": "ihanif",
+      "library": "gradio",
+      "formats": [
+        "py"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "project-hf-space-ihanif-pashto-asr-v3": {
+    "url": "https://huggingface.co/spaces/ihanif/pashto-asr-v3",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2024-06-25",
+      "updated": "2025-01-26",
+      "owner": "ihanif",
+      "library": "gradio",
+      "formats": [
+        "py",
+        "wav"
+      ]
+    },
+    "added": "2026-02-15"
+  },
+  "project-hf-space-ihanif-wav2vec-pashto-asr": {
+    "url": "https://huggingface.co/spaces/ihanif/wav2vec-pashto-asr",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2023-02-13",
+      "updated": "2024-11-06",
+      "owner": "ihanif",
+      "library": "gradio",
+      "formats": [
+        "py",
+        "wav"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "project-hf-space-ihanif-wav2vec2-bert-pashto-asr": {
+    "url": "https://huggingface.co/spaces/ihanif/wav2vec2-bert-pashto-asr",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2024-06-01",
+      "updated": "2024-06-08",
+      "owner": "ihanif",
+      "library": "gradio",
+      "formats": [
+        "py",
+        "wav"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "project-hf-space-ilyas02828-pashto-sign-language": {
+    "url": "https://huggingface.co/spaces/ilyas02828/Pashto_Sign_Language",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2025-06-24",
+      "updated": "2025-06-24",
+      "owner": "ilyas02828",
+      "library": "gradio",
+      "formats": [
+        "csv",
+        "ipynb",
+        "pt",
+        "py",
+        "wav"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "project-hf-space-mahmudaq-pashtoasrnmt1": {
+    "url": "https://huggingface.co/spaces/mahmudaq/PashtoASRNMT1",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2025-08-11",
+      "updated": "2025-08-11",
+      "owner": "mahmudaq",
+      "library": "gradio",
+      "formats": [
+        "py"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "project-hf-space-nasirkhansayyad-pashto-whisper-demo": {
+    "url": "https://huggingface.co/spaces/nasirkhansayyad/pashto-whisper-demo",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-02-09",
+      "updated": "2026-02-11",
+      "owner": "nasirkhansayyad",
+      "library": "gradio",
+      "formats": [
+        "py"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "project-hf-space-pashto2english-dictionary": {
+    "url": "https://huggingface.co/spaces/EngrAamirBangash/Pashto2English-Dictionary",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2024-12-11",
+      "updated": "2024-12-11",
+      "owner": "EngrAamirBangash",
+      "library": "streamlit",
+      "formats": [
+        "py"
+      ]
+    },
+    "added": "2026-02-15"
+  },
+  "project-hf-space-tasal9-zamai-phi3-mini-pashto-demo": {
+    "url": "https://huggingface.co/spaces/tasal9/ZamAI-Phi3-Mini-Pashto-Demo",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2025-08-25",
+      "updated": "2026-07-14",
+      "owner": "tasal9",
+      "library": "gradio",
+      "formats": [
+        "py"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "project-hf-space-umar4321-pashto-to-english-urdu": {
+    "url": "https://huggingface.co/spaces/Umar4321/Pashto-To-English-Urdu",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2025-08-28",
+      "updated": "2025-08-28",
+      "owner": "Umar4321",
+      "library": "streamlit",
+      "formats": [
+        "py"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "project-hf-space-umar4321-pashto-translator": {
+    "url": "https://huggingface.co/spaces/Umar4321/Pashto-Translator",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2025-08-25",
+      "updated": "2025-08-25",
+      "owner": "Umar4321",
+      "library": "streamlit",
+      "formats": [
+        "py"
+      ]
+    },
+    "added": "2026-02-15"
+  },
+  "project-hf-space-zamai-mistral-7b-pashto": {
+    "url": "https://huggingface.co/spaces/tasal9/ZamAI-Mistral-7B-Pashto-space",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2025-07-10",
+      "updated": "2026-07-14",
+      "owner": "tasal9",
+      "library": "gradio",
+      "formats": [
+        "py"
+      ]
+    },
+    "added": "2026-02-16"
+  },
+  "pushto-dictionary": {
+    "url": "https://pushtodictionary.com/",
+    "added": "2026-12-02"
+  },
+  "pushto-dictionary-1000-words": {
+    "url": "https://huggingface.co/datasets/Aziz0346/pushto-dictionary-1000-words",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-11-30",
+      "updated": "2026-12-21",
+      "owner": "Aziz0346",
+      "formats": [
+        "csv",
+        "jsonl"
+      ]
+    },
+    "added": "2026-12-02"
+  }
+}

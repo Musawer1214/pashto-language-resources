@@ -14,6 +14,14 @@ Optional Actions secrets `S2_API_KEY` and `DATAVERSE_API_TOKEN` enable authentic
 
 Daily publication adds task-specific descriptions. For a separate refresh of existing records run `python -m scripts.enrich_catalog` and regenerate the views. Inspect the diff before submitting. Only explicit publisher license declarations on the supported list and known pipeline tags can fill missing fields. Topics inferred from titles in older entries remain suggestions. The refresh never sets access rights.
 
+### Search metadata and dates
+
+The daily job runs `python -m scripts.publisher_metadata` before generating views. It keeps publication decisions separate from [search metadata](../resources/catalog/publisher_metadata.json). The initial import used public Hugging Face, GitHub, Zenodo, DataCite, Crossref, OpenAlex, Semantic Scholar, arXiv, Figshare and Kaggle records. The importer checks identifiers before adding fields and does not execute repository code or download weights or datasets.
+
+- Newly added supported records are checked on intake. Each daily run also rotates through up to 24 missing records and 12 entries last checked at least 30 days ago. Temporary failures keep prior data. Unsupported sources keep the regular catalog fields.
+- The date filter uses publication date, then repository creation date. A year alone stays a year. Update dates may reflect file or code changes. Added dates come from the first catalog revision containing the ID or the initial scheduled import for new entries. They never determine publication order.
+- File types indicate listed files, including auxiliary scripts. Row counts describe reported dataset splits and may include languages other than Pashto. Configurations are never summed. Publisher tasks are searchable separately from editorial task tags and title suggestions.
+
 ### Reading the report
 
 Select a count to filter decisions or select it again to reset. The [health dashboard](./#health) shows the latest checked feed and a snapshot of catalog metadata. Download [the JSON report](health.json) to see scores, per-candidate reasons, source coverage, alternate URLs and historical flags. Candidate links are unreviewed. A flag requests investigation and does not establish that an entry is invalid. The historical pass is offline and never removes a record.

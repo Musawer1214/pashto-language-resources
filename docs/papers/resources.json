@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-28T00:00:00Z",
+  "generated_on": "2026-12-29T00:00:00Z",
   "count": 186,
   "resources": [
     {
@@ -11,6 +11,19 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Ijazul Haq",
+          "Yingjie Zhang",
+          "I. A. Khan"
+        ],
+        "venue": "arXiv.org",
+        "doi": "10.48550/arXiv.2505.10055",
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Research paper benchmarking multimodal OCR models on low-resource Pashto OCR tasks.",
       "primary_use": "Pashto OCR research baseline and evaluation reference",
       "tasks": [
@@ -42,6 +55,19 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Najm Ul Sehar",
+          "A. Khalid",
+          "Farah Adeeba",
+          "Sarmad Hussain"
+        ],
+        "venue": "COLING Workshops",
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Paper on semanticscholar.org. Tasks — speech recognition, machine translation.",
       "primary_use": "Pashto research reference for methods and benchmarking",
       "tasks": [
@@ -73,6 +99,24 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Badshah Saeed",
+          "Siraj Muhammad",
+          "Khalil Ullah",
+          "Abdallah Namoun",
+          "Ahmad Khan",
+          "Ikram Syed",
+          "Syed Sajid Ullah",
+          "Ibrar Hussain"
+        ],
+        "venue": "IEEE Access",
+        "doi": "10.1109/ACCESS.2025.3531713",
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Paper on semanticscholar.org. Tasks — optical character recognition.",
       "primary_use": "Pashto research reference for methods and benchmarking",
       "tasks": [
@@ -102,6 +146,21 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Muhammad Taimoor Khan",
+          "Nasarullah Jan Wazir",
+          "I. Khan",
+          "Muhammad Khan Afridi",
+          "O. Khan"
+        ],
+        "venue": "ComTech",
+        "doi": "10.1109/ComTech65062.2025.11034604",
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Paper on semanticscholar.org. Tasks — text processing.",
       "primary_use": "Pashto research reference for methods and benchmarking",
       "tasks": [
@@ -131,6 +190,19 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Ajmal Samadi",
+          "D. Mubarak",
+          "Noor Ahmad Emall"
+        ],
+        "venue": "2025 International Conference on Networks & Advances in Computational Technologies (NetACT)",
+        "doi": "10.1109/NetACT65906.2025.11187614",
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Paper on semanticscholar.org. Tasks — text processing.",
       "primary_use": "Pashto research reference for methods and benchmarking",
       "tasks": [
@@ -160,6 +232,19 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Ijazul Haq",
+          "Yingjie Zhang",
+          "Intakhab Alam Qadri"
+        ],
+        "venue": "Language Resources and Evaluation",
+        "doi": "10.1007/s10579-025-09834-3",
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Paper on semanticscholar.org. Tasks — text processing.",
       "primary_use": "Pashto research reference for methods and benchmarking",
       "tasks": [
@@ -189,6 +274,17 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2023-05-04",
+        "authors": [
+          "Dawodi, Mursal",
+          "Baktash, Jawid Ahmad"
+        ],
+        "venue": "arXiv",
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "arxiv"
+      },
       "summary": "Paper on arxiv.org. Tasks — text processing.",
       "primary_use": "Pashto research reference for methods and benchmarking",
       "tasks": [
@@ -218,6 +314,21 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2019-04-06",
+        "authors": [
+          "Khan, Sulaiman",
+          "Ali, Hazrat",
+          "Ullah, Zahid",
+          "Minallah, Nasru",
+          "Maqsood, Shahid",
+          "Hafeez, Abdul"
+        ],
+        "venue": "arXiv",
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "arxiv"
+      },
       "summary": "Paper on arxiv.org. Tasks — optical character recognition.",
       "primary_use": "Pashto research reference for methods and benchmarking",
       "tasks": [
@@ -247,6 +358,20 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Nazish Basir",
+          "G. Haider",
+          "Danish Nazir Arain",
+          "S. Nizamani"
+        ],
+        "venue": "International Conference on Emerging Technologies",
+        "doi": "10.1109/ICET66147.2025.11321232",
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Paper on semanticscholar.org. Tasks — text processing.",
       "primary_use": "Pashto research reference for methods and benchmarking",
       "tasks": [
@@ -276,6 +401,19 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2023-05-04",
+        "authors": [
+          "Baktash, Jawid Ahmad",
+          "Dawodi, Mursal",
+          "Joya, Mohammad Zarif",
+          "Hassanzada, Nematullah"
+        ],
+        "venue": "arXiv",
+        "added": "2026-02-17",
+        "checked": "2026-12-29",
+        "provider": "arxiv"
+      },
       "summary": "Research paper focused on Pashto text classification using traditional NLP approaches.",
       "primary_use": "Pashto text classification method reference",
       "tasks": [
@@ -306,6 +444,19 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2020-05-08",
+        "authors": [
+          "Rychlik, Marek",
+          "Nwaigwe, Dwight",
+          "Han, Yan",
+          "Murphy, Dylan"
+        ],
+        "venue": "arXiv",
+        "added": "2026-02-17",
+        "checked": "2026-12-29",
+        "provider": "arxiv"
+      },
       "summary": "Research paper on image-to-text conversion including Pashto OCR.",
       "primary_use": "Pashto OCR method reference",
       "tasks": [
@@ -336,6 +487,23 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.1155/2021/6669672",
+        "published": "2021-01",
+        "authors": [
+          "Imran Uddin",
+          "Dzati A. Ramli",
+          "Abdullah Khan",
+          "Javed Iqbal Bangash",
+          "Nosheen Fayyaz",
+          "Asfandyar Khan",
+          "Mahwish Kundi"
+        ],
+        "venue": "Complexity",
+        "added": "2026-02-17",
+        "checked": "2026-12-29",
+        "provider": "crossref"
+      },
       "summary": "Research paper introducing a benchmark dataset and OCR approach for Pashto handwritten characters.",
       "primary_use": "Pashto handwritten OCR benchmark and methodology reference",
       "tasks": [
@@ -367,6 +535,22 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.1007/s10772-014-9267-z",
+        "published": "2015-01-08",
+        "authors": [
+          "Zakir Ali",
+          "Arbab Waseem Abbas",
+          "T. M. Thasleema",
+          "Burhan Uddin",
+          "Tanzeela Raaz",
+          "Sahibzada Abdur Rehman Abid"
+        ],
+        "venue": "International Journal of Speech Technology",
+        "added": "2026-02-17",
+        "checked": "2026-12-29",
+        "provider": "crossref"
+      },
       "summary": "Research paper on isolated Pashto spoken-digit ASR with MFCC and K-NN.",
       "primary_use": "Pashto ASR baseline method reference for digit recognition",
       "tasks": [
@@ -397,6 +581,18 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.1016/j.heliyon.2020.e03372",
+        "published": "2020-02",
+        "authors": [
+          "Bakht Zada",
+          "Rahim Ullah"
+        ],
+        "venue": "Heliyon",
+        "added": "2026-02-17",
+        "checked": "2026-12-29",
+        "provider": "crossref"
+      },
       "summary": "Research paper on Pashto isolated-digit recognition using deep convolutional neural networks.",
       "primary_use": "Pashto speech recognition research reference",
       "tasks": [
@@ -427,6 +623,20 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.7717/peerj-cs.1617",
+        "published": "2023-10-18",
+        "authors": [
+          "Ijazul Haq",
+          "Weidong Qiu",
+          "Jie Guo",
+          "Peng Tang"
+        ],
+        "venue": "PeerJ Computer Science",
+        "added": "2026-02-17",
+        "checked": "2026-12-29",
+        "provider": "crossref"
+      },
       "summary": "Research paper on Pashto offensive language detection with benchmark dataset and monolingual BERT model.",
       "primary_use": "Pashto NLP toxicity detection benchmark and model reference",
       "tasks": [
@@ -459,6 +669,22 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.1109/access.2022.3216881",
+        "published": "2022",
+        "authors": [
+          "Ibrar Hussain",
+          "Riaz Ahmad",
+          "Siraj Muhammad",
+          "Khalil Ullah",
+          "Habib Shah",
+          "Abdallah Namoun"
+        ],
+        "venue": "IEEE Access",
+        "added": "2026-02-17",
+        "checked": "2026-12-29",
+        "provider": "crossref"
+      },
       "summary": "Research paper describing PHTI, a Pashto handwritten text imagebase for deep learning.",
       "primary_use": "Pashto OCR dataset and benchmark reference",
       "tasks": [
@@ -490,6 +716,19 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.3390/s20205884",
+        "published": "2020-10-17",
+        "authors": [
+          "Muhammad Sadiq Amin",
+          "Siddiqui Muhammad Yasir",
+          "Hyunsik Ahn"
+        ],
+        "venue": "Sensors",
+        "added": "2026-02-17",
+        "checked": "2026-12-29",
+        "provider": "crossref"
+      },
       "summary": "Research paper on deep-learning-based recognition of Pashto handwritten characters.",
       "primary_use": "Pashto OCR model reference for handwritten character recognition",
       "tasks": [
@@ -520,6 +759,22 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.1109/icfhr.2016.0090",
+        "published": "2016-10-01",
+        "authors": [
+          "Riaz Ahmad",
+          "Muhammad Zeshan Afzal",
+          "Sheikh Faisal Rashid",
+          "Marcus Liwicki",
+          "Thomas Michael Breuel",
+          "Andreas R. Dengel"
+        ],
+        "venue": "International Conference on Frontiers in Handwriting Recognition",
+        "added": "2026-02-17",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Research paper introducing KPTI, a Pashto text imagebase and benchmark for handwritten recognition.",
       "primary_use": "Pashto OCR dataset and benchmarking reference",
       "tasks": [
@@ -551,6 +806,21 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.1177/0020294020964826",
+        "published": "2020-11-02",
+        "authors": [
+          "Sulaiman Khan",
+          "Abdul Basit Hafeez",
+          "Hazrat Ali",
+          "Shah Nazir",
+          "Anwar Hussain"
+        ],
+        "venue": "Measurement and Control",
+        "added": "2026-02-17",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Research paper on a pioneer handwritten Pashto character dataset with CNN-based recognition.",
       "primary_use": "Pashto handwritten character recognition reference",
       "tasks": [
@@ -582,6 +852,21 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.1109/icdar.2015.7333931",
+        "published": "2015-08-01",
+        "authors": [
+          "Riaz Ahmad",
+          "Muhammad Zeshan Afzal",
+          "Sheikh Faisal Rashid",
+          "Marcus Liwicki",
+          "Thomas Michael Breuel"
+        ],
+        "venue": "IAPR International Conference on Document Analysis and Recognition (ICDAR)",
+        "added": "2026-02-17",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Research paper on scale- and rotation-invariant OCR for cursive Pashto using MDLSTM.",
       "primary_use": "Pashto OCR model architecture reference",
       "tasks": [
@@ -612,6 +897,22 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.1109/icdar.2015.7333963",
+        "published": "2015-08-01",
+        "authors": [
+          "Riaz Ahmad",
+          "Muhammad Zeshan Afzal",
+          "Sheikh Faisal Rashid",
+          "Marcus Liwicki",
+          "Andreas R. Dengel",
+          "Thomas Michael Breuel"
+        ],
+        "venue": "IAPR International Conference on Document Analysis and Recognition (ICDAR)",
+        "added": "2026-02-17",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Research paper defining recognizable units in Pashto for OCR workflows.",
       "primary_use": "Pashto OCR preprocessing and unit-design reference",
       "tasks": [
@@ -641,6 +942,19 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.1109/icet.2009.5353160",
+        "published": "2009-10-01",
+        "authors": [
+          "Mehreen Wahab",
+          "Syed Hassan Amin",
+          "Farooq Ahmed"
+        ],
+        "venue": "International Conference on Emerging Technologies",
+        "added": "2026-02-17",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Research paper on Pashto script shape analysis and image database creation for OCR.",
       "primary_use": "Pashto OCR dataset design and feature reference",
       "tasks": [
@@ -672,6 +986,21 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.21437/interspeech.2005-723",
+        "published": "2005-09-04",
+        "authors": [
+          "Andreas Kathol",
+          "Kristin Precoda",
+          "Dimitra Vergyri",
+          "Wen Wang",
+          "Susanne Z. Riehemann"
+        ],
+        "venue": "Interspeech (USB)",
+        "added": "2026-02-17",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Research paper on speech translation for low-resource languages, including Pashto.",
       "primary_use": "Pashto speech translation and low-resource MT reference",
       "tasks": [
@@ -703,6 +1032,15 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2000",
+        "authors": [
+          "S. Jehan"
+        ],
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -736,6 +1074,15 @@
       "suggested_tasks": [
         "dictionary"
       ],
+      "metadata": {
+        "published": "2001",
+        "authors": [
+          "H. G. Raverty"
+        ],
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Paper on semanticscholar.org. Title suggests — dictionary lookup.",
       "primary_use": "Consult the paper and its references for possible relevance to dictionary lookup.",
       "tasks": [],
@@ -767,6 +1114,14 @@
       "suggested_tasks": [
         "dictionary"
       ],
+      "metadata": {
+        "authors": [
+          "Digital South Asia Library"
+        ],
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Paper on semanticscholar.org. Title suggests — dictionary lookup.",
       "primary_use": "Consult the paper and its references for possible relevance to dictionary lookup.",
       "tasks": [],
@@ -798,6 +1153,14 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "authors": [
+          "H. G. Raverty"
+        ],
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Paper on semanticscholar.org. Title suggests — linguistics.",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -829,6 +1192,16 @@
       "suggested_tasks": [
         "lexicography"
       ],
+      "metadata": {
+        "published": "2003-11-01",
+        "authors": [
+          "Georg Morgenstierne"
+        ],
+        "venue": "SOAS Research Online (SOAS University of London)",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Paper on openalex.org. Title suggests — lexicography.",
       "primary_use": "Consult the paper and its references for possible relevance to lexicography.",
       "tasks": [],
@@ -861,6 +1234,9 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "added": "2026-02-21"
+      },
       "summary": "Paper on wals.info. Title suggests — linguistics.",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -891,6 +1267,9 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "added": "2026-02-21"
+      },
       "summary": "Handwritten text recognition (HTR) for Arabic-script languages still lags behind Latin-script HTR, despite recent advances in model architectures, datasets, and benchmarks. We show that data quality is a significant limiting factor in many",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -922,6 +1301,21 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2024-10-15",
+        "updated": "2024-10-15",
+        "authors": [
+          "Raheela, Bibi"
+        ],
+        "version": "PDF",
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.13937101",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Dr. Muhammad Altaf Yusufzai, is an Associate Professor in the Department of Urdu (Hazara University Mansehra). Dr Muhammad Altaf Yusufzai is a well-known Personality of Urdu literature, \"Mukhtar Masood ka Asloob\", \"Urdu Nazam or Nine Eleven",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -955,6 +1349,20 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "published": "2025-05-26",
+        "updated": "2025-05-27",
+        "authors": [
+          "Professor Hosa Noori"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.15524281",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Pashto folk literature represents various social realities through poetic expressions, with Landai being a crucial form. This article explores the representation of women’s grief and protest in Pashto Landai. Through qualitative and analyti",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -985,6 +1393,9 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "added": "2026-02-21"
+      },
       "summary": "This article looks at the fiqhi formulations of the divorce law through the lense of the Qur’anic verse (al-Baqarah, 2:228). Whereas the leading schools of fiqh have articulated a regime of divorce law that is decidedly onesided and generat",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1016,6 +1427,17 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.1080/02690055.2015.1068987",
+        "published": "2015-10-02",
+        "authors": [
+          "Zeeshan Khan"
+        ],
+        "venue": "Wasafiri",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Candidate paper returned from Crossref search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1048,6 +1470,9 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "added": "2026-02-21"
+      },
       "summary": "The Journal of Afghan Legal Studies (JALS) is the first peer-reviewed, trilingual scientific law journal in Afghanistan. It provides a unique intellectual venue for national and international scholars and researchers in the field of Afghan",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1079,6 +1504,9 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "added": "2026-02-21"
+      },
       "summary": "The Journal of Afghan Legal Studies (JALS) is the first peer-reviewed, trilingual scientific law journal in Afghanistan. It provides a unique intellectual venue for national and international scholars and researchers in the field of Afghan",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1110,6 +1538,9 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "added": "2026-02-21"
+      },
       "summary": "The Journal of Afghan Legal Studies (JALS) is the first peer-reviewed, trilingual scientific law journal in Afghanistan. It provides a unique intellectual venue for national and international scholars and researchers in the field of Afghan",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1143,6 +1574,21 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "published": "2025-06-29",
+        "updated": "2025-07-15",
+        "authors": [
+          "Abdul Qadir",
+          "Ihsan Ullah"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.15917449",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Abstract : This paper introduces foundational text preprocessing strategies designed for the Pashto language, focusing on linguistic structure, educational adaptation, and syntactic modeling. Given Pashto's complex morphology, diverse diale",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -1175,6 +1621,22 @@
       "suggested_tasks": [
         "speech"
       ],
+      "metadata": {
+        "published": "2025-01-28",
+        "updated": "2025-01-28",
+        "authors": [
+          "Said, Dawood",
+          "Ahmad, Ramla",
+          "Rahman, Shahab ur"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.14756994",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "An individual's language style may undergo changes based on factors such as the topic of conversation, the passage of time, the interlocutors involved, and the social context or setting of the conversation. During this shift in speech style",
       "primary_use": "Consult the paper and its references for possible relevance to speech data.",
       "tasks": [],
@@ -1205,6 +1667,20 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2019-12-31",
+        "updated": "2024-07-22",
+        "authors": [
+          "Dr. Dhanapal Venkatachalam"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.3595881",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Objective: The objective of the study was to evaluate in-vitro efficacy of antibacterial activity of crude methanol, n-hexane, chloroform, ethyl acetate and aqueous extracts of Zizyphus jujuba against some human pathogenic bacterial strains",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1236,6 +1712,20 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2020-11-12",
+        "updated": "2024-07-19",
+        "authors": [
+          "Dr. Dhanapal Venkatachalam"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.4269214",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Objective : The objective of the study was to evaluate antipyretic activity of crude methanol extract of Zizyphus jujuba leaves. Z.jujuba commonly called, Red date or Chinese date or Bera (Pushto), belonging to family Rhamnaceae, is used pr",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1267,6 +1757,20 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025-02-14",
+        "updated": "2025-02-14",
+        "authors": [
+          "Dialogue Social Science Review"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.14872725",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Candidate resource returned from Zenodo search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1300,6 +1804,21 @@
       "suggested_tasks": [
         "llm"
       ],
+      "metadata": {
+        "published": "2026-01-21",
+        "updated": "2026-03-18",
+        "authors": [
+          "Afrozah Nadeem"
+        ],
+        "doi": "10.25949/31093552.v1",
+        "version": "1",
+        "formats": [
+          "pdf"
+        ],
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "figshare"
+      },
       "summary": "Recent advances in Large Language Models (LLMs) have shown remarkable capability and now sit at the center of this revolution, delivering strong performance across diverse Natural Language Processing (NLP) and multilingualism tasks. LLMs sh",
       "primary_use": "Consult the paper and its references for possible relevance to language modeling.",
       "tasks": [],
@@ -1332,6 +1851,18 @@
       "suggested_tasks": [
         "llm"
       ],
+      "metadata": {
+        "published": "2025-05-29",
+        "authors": [
+          "Nadeem, Afrozah",
+          "Dras, Mark",
+          "Naseem, Usman"
+        ],
+        "venue": "arXiv",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "arxiv"
+      },
       "summary": "Large Language Models (LLMs) increasingly shape public discourse, yet most evaluations of political and economic bias have focused on high-resource, Western languages and contexts. This leaves critical blind spots in low-resource, multiling",
       "primary_use": "Consult the paper and its references for possible relevance to language modeling.",
       "tasks": [],
@@ -1364,6 +1895,18 @@
       "suggested_tasks": [
         "speech"
       ],
+      "metadata": {
+        "published": "2026-02-15",
+        "authors": [
+          "Jahani, Jandad",
+          "Dawodi, Mursal",
+          "Baktash, Jawid Ahmad"
+        ],
+        "venue": "arXiv",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "arxiv"
+      },
       "summary": "Large, openly licensed speech datasets are essential for building automatic speech recognition (ASR) systems, yet many widely spoken languages remain underrepresented in public resources. Pashto, spoken by more than 60 million people, has h",
       "primary_use": "Consult the paper and its references for possible relevance to speech data.",
       "tasks": [],
@@ -1396,6 +1939,19 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "doi": "10.24312/ucp-jll.02.02.405",
+        "published": "2025-03-01",
+        "authors": [
+          "Sawera Biland",
+          "Shakir Ullah",
+          "Noor Ur Rahim"
+        ],
+        "venue": "UCP Journal of Languages & Literature",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "The purpose of the present study was to analyze gemination in Pashto. For this purpose, first, data was collected generally from elder native speakers who speak the Yousafzai dialect. The collected data then was verified and discussed sever",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -1426,6 +1982,20 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "1861",
+        "updated": "2025-07-16",
+        "authors": [
+          "Loewenthal, Isidor"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.16001185",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "(Uploaded by Plazi from the Biodiversity Heritage Library) No abstract provided.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1459,6 +2029,22 @@
       "suggested_tasks": [
         "recognition"
       ],
+      "metadata": {
+        "doi": "10.14569/ijacsa.2018.091069",
+        "published": "2018-01-01",
+        "authors": [
+          "Sulaiman Khan",
+          "Hazrat Ali",
+          "Zahid Ullah",
+          "Nasru Minallah",
+          "Shahid Maqsood",
+          "Abdul Basit Hafeez"
+        ],
+        "venue": "International Journal of Advanced Computer Science and Applications",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Paper on doi.org. Title suggests — handwriting recognition.",
       "primary_use": "Consult the paper and its references for possible relevance to handwriting recognition.",
       "tasks": [],
@@ -1489,6 +2075,21 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025-11-26",
+        "updated": "2026-04-23",
+        "authors": [
+          "Mirza, Mobeen Tahira",
+          "Jabeen, Tahira"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.17728944",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Context and Purpose: Linguistic shift in general education and the use of English as a medium of instruction (EMI) at the primary level poses a large language barrier to the learners of other languages. This paper particularly examined the",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1522,6 +2123,20 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "published": "2025-07-20",
+        "updated": "2025-07-20",
+        "authors": [
+          "Liberal Journal of Language & Literature Review"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.16211508",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Candidate resource returned from Zenodo search for Pashto.",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -1554,6 +2169,21 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "published": "2025-12-30",
+        "updated": "2026-01-21",
+        "authors": [
+          "Muhammad Kamal Khan",
+          "Liljegren, Henrik"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.18233956",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "In this paper, we explore negation in Pashto – an Eastern Iranian language spoken mainly in Pakistan and Afghanistan. Based on the Yousafzai dialect of Pashto, with the questionnaire provided by the editors as our main instrument, we invest",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -1586,6 +2216,16 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "published": "2001",
+        "authors": [
+          "Leonard N. Bartlotti"
+        ],
+        "doi": "10.1177/026537880101800311",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Paper on semanticscholar.org. Title suggests — literature.",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -1615,6 +2255,17 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2026-01-23",
+        "updated": "2026-01-27",
+        "authors": [
+          "Phillips, Michael"
+        ],
+        "doi": "10.5281/zenodo.17807676",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "141 (now 154) of most spoken languages - the word \"Tongue\" provides statistical significant evidence for \"Embodied Iconicity\" Please note that the list was expanded to 154 languages, the additional 13 languages - all with more than 1 millio",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1648,6 +2299,9 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "added": "2026-02-21"
+      },
       "summary": "Paper on nbn-resolving.de. Title suggests — linguistics.",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -1680,6 +2334,16 @@
       "suggested_tasks": [
         "dictionary"
       ],
+      "metadata": {
+        "published": "2002",
+        "authors": [
+          "N. Awde",
+          "Asmatullah Sarwan"
+        ],
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Paper on semanticscholar.org. Title suggests — dictionary lookup.",
       "primary_use": "Consult the paper and its references for possible relevance to dictionary lookup.",
       "tasks": [],
@@ -1711,6 +2375,17 @@
       "suggested_tasks": [
         "recognition"
       ],
+      "metadata": {
+        "doi": "10.1163/9789004737358_003",
+        "published": "2025-07-17",
+        "authors": [
+          "Пелевин Михаил Сергеевич"
+        ],
+        "venue": "BRILL eBooks",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Paper on doi.org. Title suggests — handwriting recognition.",
       "primary_use": "Consult the paper and its references for possible relevance to handwriting recognition.",
       "tasks": [],
@@ -1741,6 +2416,17 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.32388/pxbtfv",
+        "published": "2020-02-02",
+        "authors": [
+          "National Cancer Institute"
+        ],
+        "venue": "Definitions",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Candidate paper returned from Crossref search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1775,6 +2461,19 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "published": "2021",
+        "authors": [
+          "Nadeem Ahmad",
+          "Ikram Badshah",
+          "Abdul Qayum Khan"
+        ],
+        "venue": "Pakistan Journal of Social Research",
+        "doi": "10.52567/pjsr.v3i02.203",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "The present study sheds light on Pashto or Pakhto Poetry and Militancy in Khyber Pakhtunkhwa after 9/11. The fieldwork for this study was conducted in the Peshawar district of Khyber Pakhtunkhwa, Pakistan, from December 2020 to April 2021.",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -1806,6 +2505,17 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "doi": "10.4324/9781003604877-9",
+        "published": "2025-01-29",
+        "authors": [
+          "Anoosh W. Khan"
+        ],
+        "venue": "Routledge eBooks",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Paper on doi.org. Title suggests — literature.",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -1838,6 +2548,17 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "doi": "10.1017/s0041977x00072700",
+        "published": "1958-06-01",
+        "authors": [
+          "D. N. MacKenzie"
+        ],
+        "venue": "Bulletin of the School of Oriental and African Studies",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "In , and since, the nineteenth century a more than passing interest inPashto verse, both literary and popular, has been shown in Europe, as thefollowing titles (not to mention a number of chrestomathies) testify:",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -1868,6 +2589,15 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2008",
+        "authors": [
+          "Mateusz M. P. Kłagisz"
+        ],
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1899,6 +2629,17 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.1093/wsr/wsq005",
+        "published": "2010-01-01",
+        "authors": [
+          "Mahinnaz Mirdehghan"
+        ],
+        "venue": "Writing Systems Research",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -1933,6 +2674,21 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "published": "2025-03-18",
+        "updated": "2025-03-18",
+        "authors": [
+          "Mehnaz, Kainat Zeb"
+        ],
+        "version": "11",
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.15046502",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "This article studies the theme of death in the works of two poets for whom death is the most resonant, mysterious, moving and fascinating of all possible poetic themes that is connected to an awareness of human finitude: Ghani khan and Emil",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -1965,6 +2721,17 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "doi": "10.1017/s0022226700006952",
+        "published": "1981-09-01",
+        "authors": [
+          "Ellen M. Kaisse"
+        ],
+        "venue": "Journal of Linguistics",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Paper on doi.org. Title suggests — linguistics.",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -1997,6 +2764,20 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "published": "1855",
+        "updated": "2025-07-20",
+        "authors": [
+          "Raverty, Henry George"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.16191315",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "(Uploaded by Plazi from the Biodiversity Heritage Library) No abstract provided.",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -2029,6 +2810,18 @@
       "suggested_tasks": [
         "ocr"
       ],
+      "metadata": {
+        "doi": "10.1145/1031442.1031447",
+        "published": "2004-11-12",
+        "authors": [
+          "Michael Decerbo",
+          "Ehry MacRostie",
+          "Prem Natarajan"
+        ],
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Paper on doi.org. Title suggests — optical character recognition.",
       "primary_use": "Consult the paper and its references for possible relevance to optical character recognition.",
       "tasks": [],
@@ -2061,6 +2854,9 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "added": "2026-02-21"
+      },
       "summary": "Paper on hdl.handle.net. Title suggests — linguistics.",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -2091,6 +2887,20 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025-12-25",
+        "updated": "2026-01-07",
+        "authors": [
+          "Dr. Abdul Wahab",
+          "Zalmay",
+          "Dr. Hafeezullah Khattak"
+        ],
+        "version": "https://www.ahbabtrust.org/ojs/index.php/jicc/article/view/247",
+        "doi": "10.5281/zenodo.18174368",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "The mixing of languages shows how deeply they are connected and how they influence each other,s culture and language. Many Urdu and Persian words have been absorbed into the Pashto language. Likewise, Arabic words entered Pashto through Isl",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2122,6 +2932,17 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.1080/09584939508719759",
+        "published": "1995-07-01",
+        "authors": [
+          "Tariq Rahman"
+        ],
+        "venue": "Contemporary South Asia",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2154,6 +2975,9 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "added": "2026-02-21"
+      },
       "summary": "Today, powerful networks of criminal organizations with a range of coordinated activities in the form of organized crimes around the world with a great deal of impact in different fields are considered one of the most significant concerns i",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2185,6 +3009,16 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "1977",
+        "authors": [
+          "Evans-Von Krbek",
+          "Jeffrey Hewitt Pollitt"
+        ],
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2216,6 +3050,21 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2024-04-26",
+        "updated": "2025-12-24",
+        "authors": [
+          "Abdul Khaliq",
+          "Dr. Hafiz Sibghatullah Bhutto"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.18049233",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "ABSTRACT Research-based review of the development and promotion of Islamic jurisprudence (Ilm al-Fiqh) in Balochistan during the twentieth century reveals that this century was truly a golden era for the growth and advancement of Islamic Fi",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2249,6 +3098,19 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Bilal Waziri",
+          "Kamal Din Kamal",
+          "Arifullah Haqparast"
+        ],
+        "venue": "Integrated Journal for Research in Arts and Humanities",
+        "doi": "10.55544/ijrah.5.4.6",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "This study conducts a comparative analysis of Pashto ghazals and English sonnets in 17th century  to explore their unique structures, themes, and cultural significance. Utilizing descriptive and comparative methods, the study examines how t",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -2280,6 +3142,17 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Javeria Rehmat"
+        ],
+        "venue": "Journal of Applied Linguistics",
+        "doi": "10.52622/joal.v4i2.339",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Pashto, an ancient language written in Perso-Arabic script, is predominantly spoken in Pakistan's Khyber Pakhtunkhwa Province and Afghanistan. Despite its wide usage, more research is needed on the consonantal sounds of the Khattak dialect.",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -2309,6 +3182,19 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2024-05-07",
+        "updated": "2024-05-07",
+        "authors": [
+          "Muhammad Ali Dinakhel",
+          "Ms. Neelam, Farid"
+        ],
+        "version": "https://joreligiousthoughts.com/index.php/Home/article/view/39",
+        "doi": "10.5281/zenodo.11124039",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Folk literature of any nation is its collective asset and is the preserver of its social history and culture. The most important genre of Pashto folk poetry is tappa. Tappa is composed of a couplet. It covers all aspects of the Pashtuns’ wa",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2342,6 +3228,18 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Syeda Sara Shah",
+          "Abdul Moiz Ul Hassan"
+        ],
+        "venue": "Research Journal for Social Affairs",
+        "doi": "10.71317/rjsa.003.03.0227",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "This research explores the syntactic and pragmatic aspects that condition word order flexibility in Pashto and English, comparing how the two languages communicate emphasis, focus, and topicalization. This paper compares the flexibility of",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -2373,6 +3271,18 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Mohammad Mustafa Safa",
+          "Mohammad Amin Hemat"
+        ],
+        "venue": "Randwick International of Education and Linguistics Science Journal",
+        "doi": "10.47175/rielsj.v6i4.1263",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "As other ancient languages of the world, Pashto is one of them having  rich folkloric literature. One of the most important part of this literature is proverbs, which makes a special part of history of this language. These proverbs shows  d",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -2402,6 +3312,17 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2024-05-19",
+        "updated": "2024-05-19",
+        "authors": [
+          "Alam, Syed Aftab"
+        ],
+        "doi": "10.5281/zenodo.11216862",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "The present research aims to analyse the representation of gender dynamics in Ghani Khan’s The Pathans who is also known as Lewanai Phalsafi (The Lunatic Philosopher), is a towering literary figure in Pashto literature. He is commonly known",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2433,6 +3354,18 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Ubaid Ullah",
+          "Kanwal Mukhtiar"
+        ],
+        "venue": "Journal of Arts and Linguistics Studies",
+        "doi": "10.71281/jals.v3i1.139",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "The current research is a critical study of the impacts of inappropriate and misleading titles of Pashtu movies on the perception of Pashtun identity. Because most of the titles are abusive and immoral in nature and do not conform to the st",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2465,6 +3398,19 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Khalil Ahmad Burhani",
+          "A. Rahmani",
+          "Muhammad Shafiq Haqmal"
+        ],
+        "venue": "Kunduz University International Journal of Islamic Studies and Social Sciences",
+        "doi": "10.71082/5w978a21",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "In Pashto, adjectives align with nouns in terms of number, gender, and case, which distinguishthem from adjectives in Modern Persian-Dari. In both Old and Modern Persian, unlike in Pashto, adjectives are divided into two categories: attribu",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -2496,6 +3442,18 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Hashim Khan",
+          "Mushtaq Ahmad Khan"
+        ],
+        "venue": "Journal of Arts and Linguistics Studies",
+        "doi": "10.71281/jals.v3i4.515",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Introduction: The phonological systems of a first language (L1) can fundamentally constrain the acquisition of a second language (L2), particularly in speech sound perception and production. In Pashto-English bilinguals, the absence of the",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -2525,6 +3483,18 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Ezatullah Noorzai",
+          "Ariana Haqpal"
+        ],
+        "venue": "Journal of Education, Learning, and Management",
+        "doi": "10.69739/jelm.v2i1.560",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Study of Pashto dictionaries and the skills involved in compiling them.",
       "primary_use": "Compare lexicographic methods.",
       "tasks": [
@@ -2556,6 +3526,20 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "S. Qureshi",
+          "Sohaib Khan",
+          "Habiba Amjid",
+          "Nabila Gulab"
+        ],
+        "venue": "The Critical Review of Social Sciences Studies",
+        "doi": "10.59075/caes6h46",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "The current study explores the emotional experiences of Pashto speakers learning a second language, with a focus on how emotions are expressed, understood, and influenced by cultural and linguistic factors. While language learning is often",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2588,6 +3572,19 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Nabeel Ali Khan",
+          "Tasleem Malik",
+          "Faizullah Jan"
+        ],
+        "venue": "GeoJournal",
+        "doi": "10.1007/s10708-025-11466-7",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Paper on semanticscholar.org. Title suggests — literature.",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -2619,6 +3616,24 @@
       "suggested_tasks": [
         "recognition"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Khan Sultan",
+          "Riaz Ahmad",
+          "Siraj Muhammad",
+          "S. Almutairi",
+          "M. Abohashrh",
+          "Khalil Ullah",
+          "Abdallah Namoun",
+          "Ibrar Hussain"
+        ],
+        "venue": "IEEE Access",
+        "doi": "10.1109/ACCESS.2025.3567555",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Computer vision (CV) is a subfield of computer science that enables machines to perceive, interpret, and understand visual data. It combines image processing, analysis, and machine learning to extract meaningful insights from images and vid",
       "primary_use": "Consult the paper and its references for possible relevance to handwriting recognition.",
       "tasks": [],
@@ -2648,6 +3663,19 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Alauddin Hossam",
+          "Waliullah Fazil",
+          "Saeedulhaq Saeed"
+        ],
+        "venue": "Nangarhar University Social Science Journal",
+        "doi": "10.70436/nussj.v2i03.59",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "This study investigates the distinctive characteristics of Pashto words, focusing on their phonological, morphological, and semantic features. Pashto, an Eastern Iranian language spoken primarily in Afghanistan and Pakistan, exhibits a rich",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2680,6 +3708,22 @@
       "suggested_tasks": [
         "recognition"
       ],
+      "metadata": {
+        "doi": "10.1155/2021/5558373",
+        "published": "2021-01-01",
+        "authors": [
+          "Juanjuan Huang",
+          "Ihtisham Ul Haq",
+          "Chaolan Dai",
+          "Sulaiman Khan",
+          "Shah Nazir",
+          "Muhammad Imtiaz"
+        ],
+        "venue": "Complexity",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Paper on doi.org. Title suggests — handwriting recognition.",
       "primary_use": "Consult the paper and its references for possible relevance to handwriting recognition.",
       "tasks": [],
@@ -2710,6 +3754,18 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.29091/9783954907083",
+        "published": "2019-01-01",
+        "authors": [
+          "Matteo de Chiara",
+          "Daniel Septfonds"
+        ],
+        "venue": "Reichert Verlag eBooks",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Candidate paper returned from Crossref search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2742,6 +3798,17 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.1016/s0024-3841(96)00032-0",
+        "published": "1997-07-01",
+        "authors": [
+          "Taylor Roberts"
+        ],
+        "venue": "Lingua",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2774,6 +3841,17 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "M. De Chiara"
+        ],
+        "venue": "Indogermanische Forschungen",
+        "doi": "10.1515/if-2025-0007",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Abstract This article deals with the perfective preverb wə́-. Pashto wə́- cannot be studied separately from aspectual oppositions: in fact, wə́- characterizes the “perfective” of simple verbs. Therefore, a quick review of aspect in Pashto w",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2804,6 +3882,17 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "M. De Chiara"
+        ],
+        "venue": "Bulletin of the School of Oriental and African Studies",
+        "doi": "10.1017/S0041977X24000624",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Abstract This article, the third in a series, focuses on the “living” preverbs used in the verbal system of contemporary Pashto. The verbs treated here belong to the “compound verbs with preverb” class or to the “mixed verbs with preverb” c",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2834,6 +3923,18 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025-05-15",
+        "authors": [
+          "Haq, Ijazul",
+          "Zhang, Yingjie",
+          "Khan, Irfan Ali"
+        ],
+        "venue": "arXiv",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "arxiv"
+      },
       "summary": "A synthetic Pashto OCR dataset and an evaluation of vision-language models on 10,000 images.",
       "primary_use": "Compare printed Pashto OCR systems.",
       "tasks": [
@@ -2866,6 +3967,19 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.1109/icet.2010.5638470",
+        "published": "2010-10-01",
+        "authors": [
+          "Riaz Ahmad",
+          "Syed Hassan Amin",
+          "Mohammad A. U. Khan"
+        ],
+        "venue": "International Conference on Emerging Technologies",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Candidate paper returned from OpenAlex works search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2898,6 +4012,19 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Hafsa Khan",
+          "Komal Ilyas",
+          "Haleema Mustamar"
+        ],
+        "venue": "Journal of Applied Linguistics and TESOL (JALT)",
+        "doi": "10.63878/jalt1143",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "The language in modern digital realms goes beyond its message carrying center; it serves as a mirror of itself in identity, emotion, and cultural location. The current paper examines what happens when Pashto-English bilinguals in Pakistan n",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2930,6 +4057,19 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "A. Khan",
+          "Tahir Saleem",
+          "Summiya Azam"
+        ],
+        "venue": "Cogent Arts &amp; Humanities",
+        "doi": "10.1080/23311983.2024.2448073",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Paper on semanticscholar.org. Title suggests — linguistics.",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -2959,6 +4099,21 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Aziz Ud Din",
+          "Ihsan Rabbi",
+          "Umar Farooq",
+          "Jawad Khan",
+          "Younhyun Jung"
+        ],
+        "venue": "Humanities and Social Sciences Communications",
+        "doi": "10.1057/s41599-025-04516-5",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2992,6 +4147,18 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Mohammad Israr Shinwari",
+          "Zahidullah Karimzai"
+        ],
+        "venue": "Kunduz University International Journal of Islamic Studies and Social Sciences",
+        "doi": "10.71082/5jg4b419",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "The role of early literary biographies in the ancient history of Pashto literature is a significant and fundamental subject, as these biographies have transmitted to us the thoughts, styles, and contributions of early poets, writers, and Su",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -3023,6 +4190,17 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Saeyd Aref Arefi"
+        ],
+        "venue": "Kunduz University International Journal of Islamic Studies and Social Sciences",
+        "doi": "10.71082/gnzqgs33",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Literature is the mirror of society. The purpose of this article was to review the achievements and literary services of the Roshani Movement, in order to use their positive points in the development of Pashto language and literature. The r",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -3052,6 +4230,14 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.31703/gssr.2020(v-i).17",
+        "published": "2020-03-30",
+        "venue": "Global Social Sciences Review",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Candidate paper returned from Crossref search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3084,6 +4270,17 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "A. B. Abed"
+        ],
+        "venue": "National Journal of Language and Literature",
+        "doi": "10.64394/njll.v1i1.4",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Vowel sounds, which do not obstruct the vocal tract when articulated, are fundamental to language's movement, sound, and rhythm. They form the core of syllables, and the interplay between these syllables and sounds constructs words, phrases",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3116,6 +4313,20 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Mashhood Ahmad",
+          "Roslina Mamat",
+          "Afida Mohamad Ali",
+          "Muslim Shah Abaseen Yousafzai"
+        ],
+        "venue": "Journal of language and communication",
+        "doi": "10.47836/jlc.12.02.05",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Pashto proverbs are a significant genre in the Pashto folklore and communication. The proverbs play an important role in framing the social cognition of the Pashtun community. Few past studies have been carried out on the various social asp",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -3148,6 +4359,21 @@
         "linguistics",
         "lexicography"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Shehriyar Younas",
+          "Shahid Ijaz",
+          "Zeeshan Sikandar",
+          "Afaq Ali",
+          "Mohsin Ali"
+        ],
+        "venue": "Journal of Arts and Linguistics Studies",
+        "doi": "10.71281/jals.v3i1.280",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "This research investigates the influence of Pashto as a mother tongue on the acquisition of English as a second language among Pashto-speaking learners. A wide-scale investigation of several dimensions across phonology grammar and lexicon d",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics, lexicography.",
       "tasks": [],
@@ -3177,6 +4403,17 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Elianora Zamaleeva"
+        ],
+        "venue": "INTERNATIONAL SCIENTIFIC JOURNAL OF MEDIA AND COMMUNICATIONS IN CENTRAL ASIA",
+        "doi": "10.62499/ijmcc.vi10.221",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "The article examines the semantic modeling of the category of time in language through the lens of deictic field theory, with a focus on Pashto adverbs. It outlines four major approaches to modeling semantic fields - phenomenological, lexic",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3207,6 +4444,17 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Mushfiqe Osuli"
+        ],
+        "venue": "Kunduz University International Journal of Islamic Studies and Social Sciences",
+        "doi": "10.71082/fcc7rp26",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "This research examines the message of folk poetry and folktales (Landay), which are the content of the (Landay) and are performed and recited by people and nations for their own purposes in their daily lives. Landay reveals why people are i",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3239,6 +4487,19 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Sawera Biland",
+          "Shakir Ullah",
+          "Noor Ur Rahim"
+        ],
+        "venue": "UCP Journal of Languages &amp; Literature",
+        "doi": "10.24312/ucp-jll.02.02.405",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "The purpose of the present study was to analyze gemination in Pashto. For this purpose, first, data was collected generally from elder native speakers who speak the Yousafzai dialect. The collected data then was verified and discussed sever",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -3268,6 +4529,20 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Intikhab Alam",
+          "Lin-Long Yu",
+          "Farrukh Kamran",
+          "Cheng-Min Zhang"
+        ],
+        "venue": "International Journal of Multilingualism",
+        "doi": "10.1080/14790718.2025.2506476",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "ABSTRACT The impact of English and Urdu in Pakistan on the intergenerational transmission and use of the regional language, Pashto, in the family domain is not well known. This paper, therefore, examines language use patterns in a middle-cl",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3298,6 +4573,19 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Kamal Din Kamal",
+          "Sultan Mohammad Hanafi",
+          "Mohammad Daud Mangal"
+        ],
+        "venue": "Integrated Journal for Research in Arts and Humanities",
+        "doi": "10.55544/ijrah.5.4.7",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "The Pashto language has a question structure consisting of a WH-word and an answer to the question, this is called WH-structure. The resolution of ellipsis occurs in most cases in both written and spoken language in its WH construction. In",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3330,6 +4618,17 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Shakir Ullah"
+        ],
+        "venue": "Journal of contemporary poetics",
+        "doi": "10.54487/jcp.v8i2.7228",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "This study examines the portrayal of women in Pashto songs, with a specific focus on how it reflects and reinforces the gender roles within Pashtun society. Recognising the cultural importance of Pashto music, the research explores how lyri",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -3361,6 +4660,18 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Irfan Ullah",
+          "Shukria Qadir"
+        ],
+        "venue": "Social Sciences &amp; Humanity Research Review",
+        "doi": "10.63468/sshrr199",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Mashal is an important figure in Pashto journalistic literature . This article sheds light on the field of interviews of  mashal magazine . An interview is a process of sitting with a personality and asking them questions directly, related",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -3392,6 +4703,18 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "A. Gul",
+          "Fasih ur Rehman"
+        ],
+        "venue": "Physical Education, Health and Social Sciences",
+        "doi": "10.63163/jpehss.v3i4.985",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "This study explores the motif of insomnia in Pashto tappa as a culturally embedded literary symptom that reflects emotional, social, and existential tensions in Pashtun life. Drawing on a qualitative content analysis of a purposive corpus o",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -3421,6 +4744,19 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Ismatullah Miakhil",
+          "Enayat Rahman Mayar",
+          "Safiullah Silab"
+        ],
+        "venue": "Nangarhar University Journal of Arts and Humanities",
+        "doi": "10.70436/nujah.v1i01.8",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "This article attempts to show the order of words in Pashto phrases and sentences. Their original position is explained, and if the same structure or word changes its position, it is also explained. No specific article or book has been publi",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3453,6 +4789,17 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "published": "2026-02-24",
+        "updated": "2026-02-24",
+        "authors": [
+          "Hussain, Zahid"
+        ],
+        "doi": "10.5281/zenodo.18752071",
+        "added": "2026-02-24",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Abstract German and Pashto are members of the Indo-European language family, yet they belong to different branches—Germanic and Indo-Iranian, respectively. Despite their geographical separation and independent development, both languages re",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -3483,6 +4830,17 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2026-02-24",
+        "updated": "2026-02-24",
+        "authors": [
+          "Hussain, Zahid"
+        ],
+        "doi": "10.5281/zenodo.18751993",
+        "added": "2026-02-24",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Similarities Between Pashtun and German Populations: A genetic Perspective A Comparative Population Study Abstract The Pashtun people of Afghanistan and Pakistan and the German population of Central Europe belong to geographically distant a",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3514,6 +4872,18 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Neelam Shah",
+          "Sara Qazi"
+        ],
+        "venue": "Social Sciences &amp; Humanity Research Review",
+        "doi": "10.63468/sshrr.197",
+        "added": "2026-02-25",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Language changes over time. Apart from many other reasons, some words become dormant and remain no more in use. In this research, an attempt has been made to show language change in Pashto language. For this purpose, images of different cul",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3544,6 +4914,19 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Intikhab Alam",
+          "Farrukh Kamran",
+          "Muhammad Kamal"
+        ],
+        "venue": "Social Sciences Spectrum",
+        "doi": "10.71085/sss.04.02.279",
+        "added": "2026-02-25",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Languages in contact impact each other in multiple ways. Various studies have been conducted to report how the official and the regional languages in Pakistan affect each other. However, they are too scarce to cover the multitude of the lan",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3576,6 +4959,17 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "published": "2026-02-25",
+        "updated": "2026-02-25",
+        "authors": [
+          "Hussain, Zahid"
+        ],
+        "doi": "10.5281/zenodo.18765319",
+        "added": "2026-02-25",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Abstract Hindko is a northwestern Indo-Aryan language spoken primarily in Pakistan, especially in Khyber Pakhtunkhwa, northern Punjab, and Azad Jammu and Kashmir. It belongs to the Lahnda subgroup and shares linguistic similarities with Pun",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -3608,6 +5002,19 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Naeem Ur Rahman",
+          "M. Hamid",
+          "Najm Ullah"
+        ],
+        "venue": "Social Science Review Archives",
+        "doi": "10.70670/sra.v3i4.1455",
+        "added": "2026-02-25",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "The paper explores the compelling nature of Pashto poetry as a weapon of resistance in the War on Terror, how it has been used to reveal Pashtun identity, political protest, and cultural strength. With military activities dismantling the Pa",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -3639,6 +5046,15 @@
       "suggested_tasks": [
         "dictionary"
       ],
+      "metadata": {
+        "published": "1958",
+        "authors": [
+          "Abdullah Afghani Nawees"
+        ],
+        "added": "2026-02-26",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Paper on semanticscholar.org. Title suggests — dictionary lookup.",
       "primary_use": "Consult the paper and its references for possible relevance to dictionary lookup.",
       "tasks": [],
@@ -3668,6 +5084,16 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "1992",
+        "authors": [
+          "Shaista Wahab"
+        ],
+        "doi": "10.2458/AZU_ACKU_PAMPHLET_DS351_5_U55_1992",
+        "added": "2026-02-26",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3699,6 +5125,16 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "1987",
+        "authors": [
+          "M. Sabri",
+          "Abdul Bari Ghairat"
+        ],
+        "added": "2026-02-26",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3730,6 +5166,16 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "1964",
+        "authors": [
+          "A. Khaliq"
+        ],
+        "doi": "10.2458/azu_acku_pamphlet_am79_a34_m89_1964",
+        "added": "2026-02-26",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3761,6 +5207,16 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2003",
+        "authors": [
+          "M. Shooter"
+        ],
+        "doi": "10.1192/APT.9.4.239",
+        "added": "2026-02-26",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3792,6 +5248,15 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "1982",
+        "authors": [
+          "S. A. S. Bokhari"
+        ],
+        "added": "2026-02-26",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3823,6 +5288,14 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "authors": [
+          "Zain al-ʿAbdīn ʿAbid"
+        ],
+        "added": "2026-02-26",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3854,6 +5327,15 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "1990",
+        "authors": [
+          "Guljān Wror Wardak"
+        ],
+        "added": "2026-02-26",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3885,6 +5367,16 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2003",
+        "authors": [
+          "D. Septfonds"
+        ],
+        "doi": "10.4000/abstractairanica.34225",
+        "added": "2026-02-26",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3916,6 +5408,9 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "added": "2026-02-26"
+      },
       "summary": "Journal of Renewable Natural Resources Research,16(1), این پژوهش با هدف مدل‌سازی کمّی تولید سقز در درختان بنه و ارزیابی سهم آن در معیشت جوامع جنگل‌نشین در سال ۱۴۰۳ بر روی پنج رویشگاه در جنگل‌های شهرستان سردشت (زاگرس شمالی) اجرا شد. برای این",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3947,6 +5442,16 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2014",
+        "authors": [
+          "Kw",
+          "K. Wallace"
+        ],
+        "added": "2026-02-26",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3980,6 +5485,14 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "authors": [
+          "T. Hughes"
+        ],
+        "added": "2026-02-26",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Paper on semanticscholar.org. Title suggests — literature.",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -4011,6 +5524,17 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "published": "2016",
+        "authors": [
+          "حبیب نواز",
+          "حفاظت الله الحافظ"
+        ],
+        "doi": "10.12816/0035298",
+        "added": "2026-02-26",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Paper on semanticscholar.org. Title suggests — literature.",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -4042,6 +5566,19 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Ahmad Gul Momand",
+          "Zabihullah Fikry",
+          "M. Kashaf"
+        ],
+        "venue": "Creative  Saplings",
+        "doi": "10.56062/gtrs.2025.4.08.1015",
+        "added": "2026-02-28",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Child marriage is a major concern we read in Pashto poetry. They believe fewer financial resources left people in desperate need to survive, and it has caused both girls and boys to pay the price. Poor parents give away their girls to wealt",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -4073,6 +5610,20 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "published": "2026-02-28",
+        "updated": "2026-02-28",
+        "authors": [
+          "Journal for Current Sign"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.18809719",
+        "added": "2026-02-28",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Candidate resource returned from Zenodo search for Pashto.",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -4105,6 +5656,16 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "doi": "10.5281/zenodo.18826045",
+        "published": "2026-03-01",
+        "authors": [
+          "1Saqlain Hassan, 2Aiman Bibi, 3Arooj Hasrat, 4Nayab Naeem"
+        ],
+        "added": "2026-03-03",
+        "checked": "2026-12-29",
+        "provider": "datacite"
+      },
       "summary": "Paper on zenodo.org. Title suggests — linguistics.",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -4137,6 +5698,20 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "published": "2026-02-28",
+        "updated": "2026-03-02",
+        "authors": [
+          "Sangeen Hassan Khan"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.18831951",
+        "added": "2026-03-03",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Paper on zenodo.org. Title suggests — linguistics.",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -4169,6 +5744,19 @@
       "suggested_tasks": [
         "nlp"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Fatima Tuz Zuhra",
+          "Hina Ali",
+          "Surayya Naz"
+        ],
+        "venue": "VFAST Transactions on Software Engineering",
+        "doi": "10.21015/vtse.v13i2.2143",
+        "added": "2026-03-04",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Coreference resolution is an important problem in fields such as natural language understanding, natural language generation, named entity recognition, text summarization, and anaphora resolution. Determining whether or not two proper nouns",
       "primary_use": "Consult the paper and its references for possible relevance to text processing.",
       "tasks": [],
@@ -4201,6 +5789,18 @@
         "literature",
         "translation"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "A. Saleem",
+          "Moneeba Habib"
+        ],
+        "venue": "ACADEMIA International Journal for Social Sciences",
+        "doi": "10.63056/acad.004.04.1192",
+        "added": "2026-03-04",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Machine Translation (MT) has advanced rapidly with the emergence of neural and AI- powered systems, yet translating culturally embedded figurative language particularly proverbs continue to pose significant challenges, especially in low-res",
       "primary_use": "Consult the paper and its references for possible relevance to literature, translation.",
       "tasks": [],
@@ -4230,6 +5830,18 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Sami Uddin Shinwari",
+          "O. Khan"
+        ],
+        "venue": "International Conference on Emerging Technologies",
+        "doi": "10.1109/ICET66147.2025.11321440",
+        "added": "2026-03-04",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "This study proposes a transformer-assisted framework for automatic title generation in Pashto, a low-resource language with limited NLP resources. The approach combines topic modeling techniques with a generative transformer to produce cohe",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4262,6 +5874,22 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Ali Asad",
+          "Shayan Shoaib Patel",
+          "S. Mushtaq",
+          "Lyeba Abid",
+          "Abdul Samad",
+          "Sandesh Kumar"
+        ],
+        "venue": "International Symposium on High-capacity Optical Networks and Enabling Technologies",
+        "doi": "10.1109/HONET67928.2025.11318475",
+        "added": "2026-03-06",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Pashto poetry, a rich tradition dating back to the 8th century, has been a cornerstone of cultural and literary heritage in the region. However, Pashto remains a low-resource language in computational linguistics, with limited annotated dat",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -4291,6 +5919,21 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Hazratullah",
+          "Nasir Khan",
+          "IU Rehman",
+          "Aminuddin",
+          "Ahsan Rafi"
+        ],
+        "venue": "Medical Forum Monthly",
+        "doi": "10.60110/medforum.360210",
+        "added": "2026-03-06",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Objective: The research goal involved evaluating the validity of the Pashto version of the Premature Ejaculation Diagnostic Tool (PEDT) by assessing its relationship with clinical premature ejaculation (PE) diagnosis and intravaginal ejacul",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4321,6 +5964,15 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "1990",
+        "authors": [
+          "Said Bibi"
+        ],
+        "added": "2026-03-07",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4355,6 +6007,19 @@
         "linguistics",
         "literature"
       ],
+      "metadata": {
+        "published": "2024",
+        "authors": [
+          "Hasnain Khalid",
+          "Azeem Alphonce",
+          "Muhammad Aslam"
+        ],
+        "venue": "UCP Journal of Languages &amp; Literature",
+        "doi": "10.24312/ucp-jll.01.02.106",
+        "added": "2026-03-07",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Abdul Ghani Khan is a revered poet of Pashto, but he is widely unknown to both Pashto and non-Pashto readers in Pakistan. This study is an attempt to introduce Ghani Khan as a poet to Pashto and non-Pashto readers both nationally and intern",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics, literature.",
       "tasks": [],
@@ -4386,6 +6051,15 @@
       "suggested_tasks": [
         "dictionary"
       ],
+      "metadata": {
+        "published": "2010",
+        "authors": [
+          "H. Bellew"
+        ],
+        "added": "2026-03-07",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Paper on semanticscholar.org. Title suggests — dictionary lookup.",
       "primary_use": "Consult the paper and its references for possible relevance to dictionary lookup.",
       "tasks": [],
@@ -4417,6 +6091,15 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "published": "1978",
+        "authors": [
+          "H. G. Raverty"
+        ],
+        "added": "2026-03-07",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Paper on semanticscholar.org. Title suggests — literature.",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -4450,6 +6133,18 @@
         "literature",
         "translation"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Shagufta",
+          "M. Habib"
+        ],
+        "venue": "ACADEMIA International Journal for Social Sciences",
+        "doi": "10.63056/acad.004.04.1189",
+        "added": "2026-03-07",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "The translation of figurative language especially metaphors, idioms, and proverbs poses significant challenges for translators working between culturally distant languages such as English and Pashto. This study investigates the linguistic a",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics, literature, translation.",
       "tasks": [],
@@ -4479,6 +6174,15 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "1990",
+        "authors": [
+          "Said Bibi"
+        ],
+        "added": "2026-03-07",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4510,6 +6214,24 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "1996-06-01",
+        "updated": "2026-03-08",
+        "authors": [
+          "Jaime G. Carbonell",
+          "Alon Lavie",
+          "Lorraine Levin",
+          "Alan  Black"
+        ],
+        "doi": "10.1184/R1/6606755.v1",
+        "version": "1",
+        "formats": [
+          "pdf"
+        ],
+        "added": "2026-03-09",
+        "checked": "2026-12-29",
+        "provider": "figshare"
+      },
       "summary": "Humanitarian aid missions, whether emergency famine relief, establishment of medical clinics, or missions in conjunction with peace-keeping operations, require on-demand communication with the indigenous population. If such operations take",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4541,6 +6263,24 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2013-12-01",
+        "updated": "2026-03-09",
+        "authors": [
+          "Jonas  Gehring",
+          "Quoc Bao  Nguyen",
+          "Florian Metze",
+          "Alexander Waibel"
+        ],
+        "doi": "10.1184/R1/6473330.v1",
+        "version": "1",
+        "formats": [
+          "pdf"
+        ],
+        "added": "2026-03-10",
+        "checked": "2026-12-29",
+        "provider": "figshare"
+      },
       "summary": "In this work, we propose several deep neural network architectures that are able to leverage data from multiple languages. Modularity is achieved by training networks for extracting high-level features and for estimating phoneme state poste",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4572,6 +6312,15 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "1969",
+        "authors": [
+          "A. Jan"
+        ],
+        "added": "2026-03-10",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Candidate paper returned from Semantic Scholar search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4603,6 +6352,16 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.5281/zenodo.18977159",
+        "published": "2026-03-12",
+        "authors": [
+          "Saqlain Hassan,Zeeshan Ullah Swati*,Muhammad Asim,Ikram Ullah,Saqib Ahmad"
+        ],
+        "added": "2026-03-14",
+        "checked": "2026-12-29",
+        "provider": "datacite"
+      },
       "summary": "Candidate record returned from DataCite DOI search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4634,6 +6393,17 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.1515/if-2025-0007",
+        "published": "2025-08-01",
+        "authors": [
+          "Matteo de Chiara"
+        ],
+        "venue": "Indogermanische Forschungen",
+        "added": "2026-03-14",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Abstract This article deals with the perfective preverb wə́-. Pashto wə́- cannot be studied separately from aspectual oppositions: in fact, wə́- characterizes the “perfective” of simple verbs. Therefore, a quick review of aspect in Pashto w",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4667,6 +6437,17 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "doi": "10.1515/9781614512318",
+        "published": "2013-11-26",
+        "authors": [
+          "Anne HG David"
+        ],
+        "venue": "De Gruyter eBooks",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Paper on doi.org. Title suggests — linguistics.",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -4697,6 +6478,17 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2026-03-15",
+        "updated": "2026-03-15",
+        "authors": [
+          "Hussain, Zahid"
+        ],
+        "doi": "10.5281/zenodo.19027925",
+        "added": "2026-03-16",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Abstract Language has historically played a central role in shaping economic integration, cultural exchange, and social cohesion. Hindko, an Indo-Aryan language spoken in northwestern regions of the Indian subcontinent, served as an importa",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4728,6 +6520,16 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.5281/zenodo.19027924",
+        "published": "2026-03-15",
+        "authors": [
+          "Hussain, Zahid"
+        ],
+        "added": "2026-03-16",
+        "checked": "2026-12-29",
+        "provider": "datacite"
+      },
       "summary": "Abstract Language has historically played a central role in shaping economic integration, cultural exchange, and social cohesion. Hindko, an Indo-Aryan language spoken in northwestern regions of the Indian subcontinent, served as an importa",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4761,6 +6563,22 @@
       "suggested_tasks": [
         "sentiment"
       ],
+      "metadata": {
+        "published": "2026-02-28",
+        "updated": "2026-03-14",
+        "authors": [
+          "Kamran Zaib",
+          "Saqlain Hassan",
+          "Kiran Zahir"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.19017470",
+        "added": "2026-03-16",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Afghanistan's protracted displacement crisis has produced millions of long-term refugees in Pakistan, many of whom now face forced repatriation under the government's Illegal Foreigners' Repatriation Plan announced in October 2023. While ex",
       "primary_use": "Consult the paper and its references for possible relevance to sentiment analysis.",
       "tasks": [],
@@ -4791,6 +6609,9 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "added": "2026-03-18"
+      },
       "summary": "Candidate record returned from DataCite DOI search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4822,6 +6643,9 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "added": "2026-03-18"
+      },
       "summary": "Candidate record returned from DataCite DOI search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4853,6 +6677,26 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2026-03-14",
+        "authors": [
+          "Liu, Hannah",
+          "Tian, Muxin",
+          "Ali, Iqra",
+          "Gao, Haonan",
+          "Wu, Qiaoyiwen",
+          "Yang, Blair",
+          "Thayasivam, Uthayasanker",
+          "Lee, En-Shiun Annie",
+          "Nakwijit, Pakawat",
+          "Ranathunga, Surangika",
+          "Shekhar, Ravi"
+        ],
+        "venue": "arXiv",
+        "added": "2026-03-18",
+        "checked": "2026-12-29",
+        "provider": "arxiv"
+      },
       "summary": "Sentence simplification aims to make complex text more accessible by reducing linguistic complexity while preserving the original meaning. However, progress in this area remains limited for mid-resource and low-resource languages due to the",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4884,6 +6728,17 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.4324/9780203301524-34",
+        "published": "2009-01-13",
+        "authors": [
+          "D. N. MacKenzie"
+        ],
+        "venue": "Routledge eBooks",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "Candidate paper returned from Crossref search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -4918,6 +6773,16 @@
       "suggested_tasks": [
         "nlp"
       ],
+      "metadata": {
+        "published": "2026-03-17",
+        "authors": [
+          "Rahman, Hanif"
+        ],
+        "venue": "arXiv",
+        "added": "2026-03-18",
+        "checked": "2026-12-29",
+        "provider": "arxiv"
+      },
       "summary": "We present PashtoCorp, a 1.25-billion-word corpus for Pashto, a language spoken by 60 million people that remains severely underrepresented in NLP. The corpus is assembled from 39 sources spanning seven HuggingFace datasets and 32 purpose-b",
       "primary_use": "Consult the paper and its references for possible relevance to text processing.",
       "tasks": [],
@@ -4950,6 +6815,16 @@
       "suggested_tasks": [
         "nlp"
       ],
+      "metadata": {
+        "published": "2026-03-17",
+        "authors": [
+          "Rahman, Hanif"
+        ],
+        "venue": "arXiv",
+        "added": "2026-03-18",
+        "checked": "2026-12-29",
+        "provider": "arxiv"
+      },
       "summary": "We present PashtoCorp, a 1.25-billion-word corpus for Pashto, a language spoken by 60 million people that remains severely underrepresented in NLP. The corpus is assembled from 39 sources spanning seven HuggingFace datasets and 32 purpose-b",
       "primary_use": "Consult the paper and its references for possible relevance to text processing.",
       "tasks": [],
@@ -4981,6 +6856,18 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "Inamullah Malal",
+          "Sayed Sharif Ahmad Lalakhil"
+        ],
+        "venue": "Beginner: Journal of Teaching and Education Management",
+        "doi": "10.61166/bgn.v3i1.96",
+        "added": "2026-03-18",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "Pashto, a major language in Afghanistan and Pakistan, faces persistent orthographic inconsistencies regarding the dual graphemes Yā (\"ی\", U+06CC and \"ې\", U+06D0). These graphemes represent distinct phonological and morphological functions b",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -5010,6 +6897,17 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2025",
+        "authors": [
+          "M. Atif"
+        ],
+        "venue": "AL-ĪMĀN Research Journal",
+        "doi": "10.63283/irj.03.03/19",
+        "added": "2026-03-19",
+        "checked": "2026-12-29",
+        "provider": "s2"
+      },
       "summary": "This study examines the influence of cultural identity on pragmatic competence among Punjabi and Pashto speakers learning English in Pakistan. It explores how learners perform speech acts such as requests, refusals, and apologies, focusing",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -5040,6 +6938,21 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2026-01-30",
+        "updated": "2026-03-24",
+        "authors": [
+          "Gholami, Saloumeh",
+          "Mehlem, Ulrich"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.18433193",
+        "added": "2026-03-26",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "The volume examines migration from the Middle East and North Africa (MENA) region to the German diaspora, offering a multifaceted perspective that combines historical and contemporary insights. It moves beyond viewing migration as a momenta",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
       "tasks": [],
@@ -5069,6 +6982,17 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2026-03-25",
+        "updated": "2026-04-08",
+        "authors": [
+          "Hussain, Zahid"
+        ],
+        "doi": "10.5281/zenodo.19214881",
+        "added": "2026-03-26",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Abstract The Yusufzai (Yousafzai) are one of the largest Pashtun tribes, historically concentrated in northern Khyber Pakhtunkhwa and parts of Afghanistan and India. Their origins have been debated using historical, linguistic, and—more rec",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
       "tasks": [],
@@ -5100,6 +7024,21 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "published": "2026-03-03",
+        "updated": "2026-03-24",
+        "authors": [
+          "Koca, Mejrema",
+          "Mehlem, Ulrich"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.18845604",
+        "added": "2026-03-26",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "The linguistic situation of newly arrived families threatened by forced migration in Germany after 2015 is characterised by attempts to learn German as the new official language and an unclear status of other languages, which played a role",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -5132,6 +7071,17 @@
         "nlp",
         "speech"
       ],
+      "metadata": {
+        "published": "2026-03-27",
+        "authors": [
+          "Rahman, Hanif",
+          "Rehman, Shafeeq ur"
+        ],
+        "venue": "arXiv",
+        "added": "2026-03-31",
+        "checked": "2026-12-29",
+        "provider": "arxiv"
+      },
       "summary": "We present the Pashto Common Voice corpus -- the first large-scale, openly licensed speech resource for Pashto, a language with over 60 million native speakers largely absent from open speech technology. Through a community effort spanning",
       "primary_use": "Consult the paper and its references for possible relevance to text processing, speech data.",
       "tasks": [],
@@ -5163,6 +7113,16 @@
         "speech",
         "asr"
       ],
+      "metadata": {
+        "published": "2026-04-06",
+        "authors": [
+          "Rahman, Hanif"
+        ],
+        "venue": "arXiv",
+        "added": "2026-04-09",
+        "checked": "2026-12-29",
+        "provider": "arxiv"
+      },
       "summary": "Pashto is spoken by approximately 60--80 million people but has no published benchmarks for multilingual automatic speech recognition (ASR) on any shared public test set. This paper reports the first reproducible multi-model evaluation on p",
       "primary_use": "Consult the paper and its references for possible relevance to speech data, speech recognition.",
       "tasks": [],
@@ -5193,6 +7153,16 @@
       "suggested_tasks": [
         "asr"
       ],
+      "metadata": {
+        "published": "2026-04-07",
+        "authors": [
+          "Rahman, Hanif"
+        ],
+        "venue": "arXiv",
+        "added": "2026-04-09",
+        "checked": "2026-12-29",
+        "provider": "arxiv"
+      },
       "summary": "Pashto is absent from Whisper's pre-training corpus despite being one of CommonVoice's largest language collections, leaving off-the-shelf models unusable: all Whisper sizes output Arabic, Dari, or Urdu script on Pashto audio, achieving wor",
       "primary_use": "Consult the paper and its references for possible relevance to speech recognition.",
       "tasks": [],
@@ -5224,6 +7194,16 @@
         "speech",
         "tts"
       ],
+      "metadata": {
+        "published": "2026-05-26",
+        "authors": [
+          "Rahman, Hanif"
+        ],
+        "venue": "arXiv",
+        "added": "2026-05-27",
+        "checked": "2026-12-29",
+        "provider": "arxiv"
+      },
       "summary": "Text-to-speech (TTS) evaluation for low-resource non-Latin-script languages can fail when it relies on a single ASR round-trip word error rate (WER). A system may produce no audio, speak a neighbouring language, preserve target script text",
       "primary_use": "Consult the paper and its references for possible relevance to speech data, speech synthesis.",
       "tasks": [],
@@ -5252,6 +7232,22 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2026-06-30",
+        "updated": "2026-07-02",
+        "authors": [
+          "Mohammad Naeem Nazari",
+          "Pohanmal Mohammad Omar Qanoni",
+          "Professor Baryalay Saqib"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.21128483",
+        "added": "2026-07-07",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "This study, entitled “A Study of Metaphor in Everyday Language,” examines various types of metaphor in Pashto oral literature. Contrary to classical rhetoric, which regards metaphor merely as a literary device and poetic ornament, this stud",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
       "tasks": [],
@@ -5283,6 +7279,20 @@
       "suggested_tasks": [
         "nlp"
       ],
+      "metadata": {
+        "published": "2026-07-15",
+        "updated": "2026-07-15",
+        "authors": [
+          "TUNING TRADITIONAL LANGUAGE PROCESSING APPROACHES FOR PASHTO TEXT CLASSIFICATION"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.21373539",
+        "added": "2026-08-26",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Today text classification becomes critical task for concerned individuals for numerous purposes. Hence, several researches have been conducted to develop automatic text classification for national and international languages. However, the n",
       "primary_use": "Consult the paper and its references for possible relevance to text processing.",
       "tasks": [],
@@ -5314,6 +7324,20 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "published": "2026-06-14",
+        "updated": "2026-08-28",
+        "authors": [
+          "Liberal Journal of Language & Literature Review"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.22147237",
+        "added": "2026-09-05",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Candidate resource returned from Zenodo search for Pashto.",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -5345,6 +7369,20 @@
       "suggested_tasks": [
         "translation"
       ],
+      "metadata": {
+        "published": "2025-06-28",
+        "updated": "2026-10-13",
+        "authors": [
+          "Sana Zahoor,Dr. Mohammad Muazzam Sharif"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.23339582",
+        "added": "2026-10-15",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Candidate resource returned from Zenodo search for Pashto.",
       "primary_use": "Consult the paper and its references for possible relevance to translation.",
       "tasks": [],
@@ -5376,6 +7414,18 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "published": "2026-03-30",
+        "updated": "2026-10-18",
+        "authors": [
+          "Muhammad Ali Dinakhel"
+        ],
+        "version": "https://www.ahbabtrust.org/ojs/index.php/jicc/article/view/265",
+        "doi": "10.5281/zenodo.23453496",
+        "added": "2026-10-20",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Contemporary Pashto poetry offers a rich literary record of the changing experiences, anxieties, and aspirations of Pashtuns in the twenty-first century. Focusing primarily on poets from Khyber Pakhtunkhwa, Pakistan, this article examines h",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -5407,6 +7457,20 @@
       "suggested_tasks": [
         "literature"
       ],
+      "metadata": {
+        "published": "2026-10-19",
+        "updated": "2026-10-20",
+        "authors": [
+          "Applied Linguistics Research Review"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.23492482",
+        "added": "2026-10-20",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Candidate resource returned from Zenodo search for Pashto.",
       "primary_use": "Consult the paper and its references for possible relevance to literature.",
       "tasks": [],
@@ -5438,6 +7502,22 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "published": "2026-09-30",
+        "updated": "2026-11-04",
+        "authors": [
+          "Ullah, Azmat",
+          "Siraji, Muhammad Junaid",
+          "Khan, Shabnam Razaq"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.23940948",
+        "added": "2026-11-14",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "This study investigated the linguistic challenges faced by Grade 10 students in public high schools in District D.I. Khan, Khyber Pakhtunkhwa, Pakistan. It aimed to identify the major difficulties students encounter in learning English, exa",
       "primary_use": "Consult the paper and its references for possible relevance to linguistics.",
       "tasks": [],
@@ -5469,6 +7549,21 @@
       "suggested_tasks": [],
       "license": "cc-by-4.0",
       "license_url": "https://zenodo.org/records/24220075",
+      "metadata": {
+        "published": "2026-05-31",
+        "updated": "2026-11-14",
+        "authors": [
+          "Oybek Akhatovich Mamatkulov",
+          "Worldly Knowledge Publishing Centre"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.24220075",
+        "added": "2026-12-26",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "An analysis of style in Qiyomiddin Khodim’s Pashto essays.",
       "primary_use": "Study Pashto literary prose.",
       "tasks": [
@@ -5499,6 +7594,16 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2026-12-13",
+        "authors": [
+          "Rahman, Hanif"
+        ],
+        "venue": "arXiv",
+        "added": "2026-12-26",
+        "checked": "2026-12-29",
+        "provider": "arxiv"
+      },
       "summary": "Compares recognition errors on read and unscripted Pashto speech across varieties.",
       "primary_use": "Compare FLEURS results with spontaneous speech.",
       "tasks": [
@@ -5529,6 +7634,18 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.70436/nujah.v2i01.33",
+        "published": "2026-10-06",
+        "authors": [
+          "Mohammad Qaseem Kashaf",
+          "Abdul Jabar Sapand"
+        ],
+        "venue": "Nangarhar University Journal of Arts and Humanities",
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
       "primary_use": "Consult the paper and its references for linguistics.",
       "tasks": [
@@ -5558,6 +7675,18 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.70436/nujah.v2i02.25",
+        "published": "2026-11-18",
+        "authors": [
+          "Fahim Bahir",
+          "Abdul Jabar Sapand"
+        ],
+        "venue": "Nangarhar University Journal of Arts and Humanities",
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
       "primary_use": "Consult the paper and its references for linguistics.",
       "tasks": [
@@ -5587,6 +7716,14 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "added": "2026-12-27",
+        "published": "2026",
+        "authors": [
+          "Rashidi",
+          "Rasulzoy"
+        ]
+      },
       "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
       "primary_use": "Consult the paper and its references for literature.",
       "tasks": [
@@ -5616,6 +7753,18 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.69040/29794595.2026.01.01.03",
+        "published": "2026-11-15",
+        "authors": [
+          "Zakirullah Naseri",
+          "Irina Abaeva"
+        ],
+        "venue": "Journal of Educational Theory and Philosophy",
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
       "primary_use": "Consult the paper and its references for linguistics.",
       "tasks": [
@@ -5645,6 +7794,18 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.62810/jns.v9i2.580",
+        "published": "2026-09-24",
+        "authors": [
+          "Shahid Nasiri",
+          "Nesar Ahmad Wasi"
+        ],
+        "venue": "Journal of Natural Sciences – Kabul University",
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
       "primary_use": "Consult the paper and its references for speech data.",
       "tasks": [
@@ -5674,6 +7835,18 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.67314/harij.v2i1.24",
+        "published": "2026-12-06",
+        "authors": [
+          "Mohammad Nawid Sadat",
+          "Abdul Ahad Arian"
+        ],
+        "venue": "Helmand Academic and Research International Journal",
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
       "primary_use": "Consult the paper and its references for benchmarking.",
       "tasks": [
@@ -5703,6 +7876,17 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.17762/jidmis.v3.6528",
+        "published": "2026-09-15",
+        "authors": [
+          "Mohammad Yasir Mudasir"
+        ],
+        "venue": "Journal of Intelligent Decision Making and Information Science",
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
       "primary_use": "Consult the paper and its references for handwriting recognition.",
       "tasks": [
@@ -5732,6 +7916,17 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.17762/jidmis.v3.6068",
+        "published": "2026-09-09",
+        "authors": [
+          "Mohammad Yasir Mudasir"
+        ],
+        "venue": "Journal of Intelligent Decision Making and Information Science",
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "openalex"
+      },
       "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
       "primary_use": "Consult the paper and its references for handwriting recognition, benchmarking.",
       "tasks": [

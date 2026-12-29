@@ -1,6 +1,6 @@
 {
   "version": "1.1.1",
-  "updated_on": "2026-12-28",
+  "updated_on": "2026-12-29",
   "resources": [
     {
       "id": "dataset-google-fleurs",
@@ -8122,24 +8122,35 @@
       "category": "dataset",
       "source": "huggingface",
       "status": "verified",
-      "summary": "Noor Khan’s Pashto text corpus, version 1.0.",
-      "primary_use": "Check the language split and sampling method for text processing.",
+      "summary": "Noorullah Zamindar combined 488,887 Pashto Wikipedia sentences with 69 from Tatoeba. The build normalized Unicode and removed 14,836 exact duplicates.",
+      "primary_use": "Train or evaluate language models on formal written Pashto. Conversational text is scarce.",
       "tasks": [
-        "nlp"
+        "nlp",
+        "text-generation",
+        "fill-mask"
       ],
       "pashto_evidence": {
-        "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
-        "evidence_url": "https://huggingface.co/datasets/Noor-Khan/noor-pashto-corpus-v1.0",
+        "evidence_text": "The publisher reports 488,956 Pashto sentences and 12,753,659 words across training, validation and test splits.",
+        "evidence_url": "https://huggingface.co/datasets/Noor-Khan/noor-pashto-corpus-v1.0/blob/main/stats.json",
         "markers": [
           "pashto"
         ]
       },
       "tags": [
         "pashto",
-        "dataset"
+        "dataset",
+        "corpus",
+        "wikipedia",
+        "tatoeba",
+        "parquet",
+        "deduplication"
       ],
       "license": "cc-by-sa-4.0",
-      "license_url": "https://huggingface.co/datasets/Noor-Khan/noor-pashto-corpus-v1.0"
+      "license_url": "https://huggingface.co/datasets/Noor-Khan/noor-pashto-corpus-v1.0",
+      "authors": [
+        "Noorullah Zamindar"
+      ],
+      "year": "2026"
     },
     {
       "id": "candidate-zenodo-dataset-the-language-and-style-of-qiyomiddin-khodim-s-essays",
