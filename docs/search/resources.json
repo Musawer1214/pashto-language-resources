@@ -1,5 +1,5 @@
 {
-  "generated_on": "2026-12-28T00:00:00Z",
+  "generated_on": "2026-12-29T00:00:00Z",
   "count": 183,
   "resources": [
     {
@@ -14,6 +14,22 @@
       "license": "cc-by-4.0",
       "license_url": "https://huggingface.co/datasets/google/fleurs",
       "access_type": "open",
+      "metadata": {
+        "created": "2022-04-19",
+        "updated": "2026-05-15",
+        "owner": "google",
+        "activities": [
+          "automatic-speech-recognition"
+        ],
+        "formats": [
+          "parquet",
+          "tsv",
+          "zip"
+        ],
+        "added": "2026-02-15",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Standard multilingual speech benchmark dataset with Pashto subset.",
       "primary_use": "Speech benchmark and external evaluation",
       "tasks": [
@@ -46,6 +62,21 @@
       "license": "cc0-1.0",
       "license_url": "https://huggingface.co/datasets/oscar-corpus/oscar/blob/65dd1dc9b23d5f2aa283e055e5edff5abbed995a/README.md",
       "access_type": "gated",
+      "metadata": {
+        "created": "2022-03-02",
+        "updated": "2025-09-04",
+        "owner": "oscar-corpus",
+        "activities": [
+          "text-generation",
+          "fill-mask"
+        ],
+        "formats": [
+          "py"
+        ],
+        "added": "2026-02-15",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Large web text corpus that includes Pashto text split.",
       "primary_use": "Language modeling and lexicon expansion",
       "tasks": [
@@ -79,6 +110,21 @@
       "license": "cc-by-sa-3.0 / gfdl",
       "license_url": "https://huggingface.co/datasets/wikimedia/wikipedia/blob/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2022-03-02",
+        "updated": "2024-01-09",
+        "owner": "wikimedia",
+        "activities": [
+          "text-generation",
+          "fill-mask"
+        ],
+        "formats": [
+          "parquet"
+        ],
+        "added": "2026-02-15",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Wikipedia corpus with Pashto edition for cleaner text resources.",
       "primary_use": "Terminology and balanced text corpus",
       "tasks": [
@@ -110,6 +156,25 @@
       "license": "cc-by-sa-4.0",
       "license_url": "https://huggingface.co/datasets/facebook/belebele",
       "access_type": "open",
+      "metadata": {
+        "created": "2023-09-01",
+        "updated": "2026-11-30",
+        "owner": "facebook",
+        "activities": [
+          "question-answering",
+          "zero-shot-classification",
+          "text-classification",
+          "multiple-choice"
+        ],
+        "formats": [
+          "jsonl",
+          "py",
+          "zip"
+        ],
+        "added": "2026-02-15",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Reading comprehension dataset with Pashto script subset. The license shown covers the benchmark, not the separate training mix.",
       "primary_use": "Comprehension and multilingual NLP benchmark",
       "tasks": [
@@ -140,6 +205,20 @@
       "review_state": "verified",
       "suggested_tasks": [],
       "access_type": "open",
+      "metadata": {
+        "created": "2022-03-02",
+        "updated": "2024-02-28",
+        "owner": "Helsinki-NLP",
+        "activities": [
+          "translation"
+        ],
+        "formats": [
+          "parquet"
+        ],
+        "added": "2026-02-15",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Parallel corpus with English to Pashto split for MT tasks.",
       "primary_use": "Machine translation training and evaluation",
       "tasks": [
@@ -169,6 +248,9 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "added": "2026-02-15"
+      },
       "summary": "Pashto-specific encoder model for NLP transfer tasks.",
       "primary_use": "Pashto NLP baseline encoder",
       "tasks": [
@@ -199,6 +281,22 @@
       "suggested_tasks": [],
       "license": "cc-by-4.0",
       "license_url": "https://huggingface.co/datasets/google/fleurs",
+      "metadata": {
+        "created": "2022-04-19",
+        "updated": "2026-05-15",
+        "owner": "google",
+        "activities": [
+          "automatic-speech-recognition"
+        ],
+        "formats": [
+          "parquet",
+          "tsv",
+          "zip"
+        ],
+        "added": "2026-02-15",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Fixed multilingual speech benchmark with Pashto subset for WER and CER.",
       "primary_use": "ASR benchmark reporting",
       "tasks": [
@@ -230,6 +328,25 @@
       "suggested_tasks": [],
       "license": "cc-by-sa-4.0",
       "license_url": "https://huggingface.co/datasets/facebook/belebele",
+      "metadata": {
+        "created": "2023-09-01",
+        "updated": "2026-11-30",
+        "owner": "facebook",
+        "activities": [
+          "question-answering",
+          "zero-shot-classification",
+          "text-classification",
+          "multiple-choice"
+        ],
+        "formats": [
+          "jsonl",
+          "py",
+          "zip"
+        ],
+        "added": "2026-02-15",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Comprehension benchmark for multilingual NLP with Pashto variant. The license shown covers the benchmark, not the separate training mix.",
       "primary_use": "NLP benchmark reporting",
       "tasks": [
@@ -259,6 +376,16 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2019-02-01",
+        "updated": "2023-11-20",
+        "owner": "facebookresearch",
+        "programming": "Python",
+        "archived": true,
+        "added": "2026-02-15",
+        "checked": "2026-12-29",
+        "provider": "github"
+      },
       "summary": "Translation benchmark language inventory including Pashto script variant.",
       "primary_use": "MT benchmark with BLEU and chrF",
       "tasks": [
@@ -289,6 +416,9 @@
       "review_state": "verified",
       "suggested_tasks": [],
       "license": "cc-by-nc-nd-4.0",
+      "metadata": {
+        "added": "2026-02-15"
+      },
       "summary": "Large spontaneous Pashto smartphone speech dataset for robust ASR experimentation.",
       "primary_use": "Spontaneous speech ASR training and robustness evaluation",
       "tasks": [
@@ -320,6 +450,24 @@
       "suggested_tasks": [],
       "license": "mit",
       "access_type": "open",
+      "metadata": {
+        "created": "2025-04-22",
+        "updated": "2026-10-21",
+        "owner": "zirak-ai",
+        "activities": [
+          "text-generation"
+        ],
+        "formats": [
+          "parquet"
+        ],
+        "rows": 10000,
+        "splits": {
+          "test": 10000
+        },
+        "added": "2026-02-15",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto-focused OCR dataset with image-text pairs for document understanding tasks.",
       "primary_use": "OCR and text extraction benchmarking",
       "tasks": [
@@ -353,6 +501,17 @@
       "suggested_tasks": [],
       "license": "cc-by-sa-4.0",
       "access_type": "open",
+      "metadata": {
+        "created": "2024-07-21",
+        "updated": "2024-07-21",
+        "owner": "ihanif",
+        "formats": [
+          "parquet"
+        ],
+        "added": "2026-02-15",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto text corpus prepared from Wikipedia data for NLP and language modeling.",
       "primary_use": "Pashto text corpus for NLP baselines",
       "tasks": [
@@ -385,6 +544,32 @@
       "suggested_tasks": [],
       "license": "apache-2.0",
       "access_type": "open",
+      "metadata": {
+        "created": "2022-12-14",
+        "updated": "2024-03-28",
+        "owner": "ihanif",
+        "library": "transformers",
+        "activities": [
+          "automatic-speech-recognition"
+        ],
+        "base_models": [
+          "facebook/wav2vec2-xls-r-300m"
+        ],
+        "datasets": [
+          "fleurs"
+        ],
+        "metrics": [
+          "wer"
+        ],
+        "formats": [
+          "bin",
+          "py",
+          "safetensors"
+        ],
+        "added": "2026-02-15",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Fine-tuned wav2vec2 XLS-R model for Pashto ASR with published FLEURS evaluation tags.",
       "primary_use": "Pashto ASR baseline and comparative experiments",
       "tasks": [
@@ -418,6 +603,32 @@
       "suggested_tasks": [],
       "license": "apache-2.0",
       "access_type": "open",
+      "metadata": {
+        "created": "2022-12-09",
+        "updated": "2024-03-28",
+        "owner": "ihanif",
+        "library": "transformers",
+        "activities": [
+          "automatic-speech-recognition"
+        ],
+        "base_models": [
+          "openai/whisper-medium"
+        ],
+        "datasets": [
+          "google/fleurs"
+        ],
+        "metrics": [
+          "wer"
+        ],
+        "formats": [
+          "bin",
+          "pt",
+          "py"
+        ],
+        "added": "2026-02-15",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Fine-tuned Whisper Medium checkpoint for Pashto ASR with benchmark metadata.",
       "primary_use": "Pashto ASR baseline and transcription quality comparisons",
       "tasks": [
@@ -449,6 +660,19 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2024-06-25",
+        "updated": "2025-01-26",
+        "owner": "ihanif",
+        "library": "gradio",
+        "formats": [
+          "py",
+          "wav"
+        ],
+        "added": "2026-02-15",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Interactive Hugging Face Space for Pashto automatic speech recognition demos.",
       "primary_use": "Project demo for Pashto ASR user testing",
       "tasks": [
@@ -480,6 +704,18 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2024-12-11",
+        "updated": "2024-12-11",
+        "owner": "EngrAamirBangash",
+        "library": "streamlit",
+        "formats": [
+          "py"
+        ],
+        "added": "2026-02-15",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Streamlit project for Pashto to English dictionary lookups.",
       "primary_use": "Interactive bilingual lookup project",
       "tasks": [
@@ -511,6 +747,18 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2025-08-25",
+        "updated": "2025-08-25",
+        "owner": "Umar4321",
+        "library": "streamlit",
+        "formats": [
+          "py"
+        ],
+        "added": "2026-02-15",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Streamlit translator project for Pashto to English and Urdu conversion.",
       "primary_use": "Interactive translation project demo",
       "tasks": [
@@ -541,6 +789,36 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2023-01-14",
+        "updated": "2025-05-21",
+        "owner": "ijazul-haq",
+        "topics": [
+          "arabic-nlp",
+          "bert",
+          "llms",
+          "low-resource-nlp",
+          "natural-language-processing",
+          "nlp",
+          "nltk",
+          "pashto",
+          "pashto-bert",
+          "pashto-nlp",
+          "pashto-text-classification",
+          "pashto-word-embeddings",
+          "pashto-word-segmentation",
+          "persian-nlp",
+          "pos-tagging",
+          "sjtu",
+          "tokenization",
+          "transformers",
+          "urdu-nlp"
+        ],
+        "archived": false,
+        "added": "2026-02-15",
+        "checked": "2026-12-29",
+        "provider": "github"
+      },
       "summary": "Pashto NLP toolkit codebase for tokenization, embeddings, and downstream NLP workflows.",
       "primary_use": "Pashto NLP code integration and experimentation",
       "tasks": [
@@ -573,6 +851,17 @@
       "review_state": "verified",
       "suggested_tasks": [],
       "access_type": "open",
+      "metadata": {
+        "created": "2025-02-06",
+        "updated": "2025-02-06",
+        "owner": "zirak-ai",
+        "formats": [
+          "bin"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto BERT model checkpoint for low-resource Pashto NLP experiments.",
       "primary_use": "Pashto encoder baseline for NLP tasks",
       "tasks": [
@@ -602,6 +891,18 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2022-11-17",
+        "updated": "2022-11-17",
+        "owner": "ihanif",
+        "library": "gradio",
+        "formats": [
+          "py"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Interactive Hugging Face Space for Pashto ASR inference demos.",
       "primary_use": "Live Pashto speech-to-text demo project",
       "tasks": [
@@ -635,6 +936,22 @@
       "suggested_tasks": [],
       "license": "cc-by-sa-4.0",
       "access_type": "open",
+      "metadata": {
+        "created": "2024-09-04",
+        "updated": "2024-09-04",
+        "owner": "adnankhan769",
+        "formats": [
+          "parquet"
+        ],
+        "rows": 15005,
+        "splits": {
+          "train": 12004,
+          "test": 3001
+        },
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Parallel English-Pashto sentence dataset for bilingual NLP and translation experiments.",
       "primary_use": "MT and bilingual sentence alignment baseline",
       "tasks": [
@@ -666,6 +983,17 @@
       "review_state": "verified",
       "suggested_tasks": [],
       "access_type": "open",
+      "metadata": {
+        "created": "2024-09-20",
+        "updated": "2024-09-20",
+        "owner": "saillab",
+        "formats": [
+          "parquet"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Instruction-style Pashto text dataset suitable for LLM tuning and instruction-following research.",
       "primary_use": "Pashto instruction tuning and conversational NLP experiments",
       "tasks": [
@@ -699,6 +1027,28 @@
       "suggested_tasks": [],
       "license": "apache-2.0",
       "access_type": "open",
+      "metadata": {
+        "created": "2022-12-18",
+        "updated": "2022-12-18",
+        "owner": "ihanif",
+        "library": "transformers",
+        "activities": [
+          "automatic-speech-recognition"
+        ],
+        "datasets": [
+          "google/fleurs"
+        ],
+        "metrics": [
+          "wer"
+        ],
+        "formats": [
+          "bin",
+          "py"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Fine-tuned Whisper Base checkpoint for Pashto ASR with FLEURS ps_af evaluation metadata.",
       "primary_use": "Pashto ASR baseline and speed-accuracy comparison",
       "tasks": [
@@ -730,6 +1080,18 @@
       "review_state": "verified",
       "suggested_tasks": [],
       "license": "apache-2.0",
+      "metadata": {
+        "created": "2025-07-10",
+        "updated": "2026-07-14",
+        "owner": "tasal9",
+        "library": "gradio",
+        "formats": [
+          "py"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Gradio project space demonstrating a Pashto-adapted Mistral 7B interface.",
       "primary_use": "Interactive Pashto LLM project demo",
       "tasks": [
@@ -761,6 +1123,21 @@
       "review_state": "verified",
       "suggested_tasks": [],
       "access_type": "open",
+      "metadata": {
+        "created": "2024-09-08",
+        "updated": "2024-09-08",
+        "owner": "adnankhan769",
+        "formats": [
+          "parquet"
+        ],
+        "rows": 1,
+        "splits": {
+          "train": 1
+        },
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto bilingual/translation dataset discovered from huggingface for MT experimentation.",
       "primary_use": "Machine translation and bilingual corpus development",
       "tasks": [
@@ -791,6 +1168,14 @@
       "review_state": "verified",
       "suggested_tasks": [],
       "access_type": "open",
+      "metadata": {
+        "created": "2024-10-15",
+        "updated": "2024-10-15",
+        "owner": "ihanif",
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto speech dataset discovered from huggingface for ASR training and evaluation.",
       "primary_use": "ASR training and evaluation data source",
       "tasks": [
@@ -820,6 +1205,9 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "added": "2026-02-16"
+      },
       "summary": "Pashto speech dataset discovered from huggingface for ASR training and evaluation.",
       "primary_use": "ASR training and evaluation data source",
       "tasks": [
@@ -849,6 +1237,9 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "added": "2026-02-16"
+      },
       "summary": "Pashto speech dataset discovered from huggingface for ASR training and evaluation.",
       "primary_use": "ASR training and evaluation data source",
       "tasks": [
@@ -879,6 +1270,17 @@
       "review_state": "verified",
       "suggested_tasks": [],
       "access_type": "open",
+      "metadata": {
+        "created": "2024-06-04",
+        "updated": "2024-09-20",
+        "owner": "saillab",
+        "formats": [
+          "parquet"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto-focused dataset discovered from huggingface candidate sync.",
       "primary_use": "Instruction tuning and LLM adaptation data source",
       "tasks": [
@@ -909,6 +1311,22 @@
       "review_state": "verified",
       "suggested_tasks": [],
       "access_type": "open",
+      "metadata": {
+        "created": "2025-03-13",
+        "updated": "2025-03-13",
+        "owner": "SherwinDesouza",
+        "formats": [
+          "parquet"
+        ],
+        "rows": 49906,
+        "splits": {
+          "train": 3368,
+          "validation": 46538
+        },
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto-focused dataset discovered from huggingface candidate sync.",
       "primary_use": "Pashto data source for NLP experimentation",
       "tasks": [
@@ -941,6 +1359,22 @@
       "license": "cc-by-nd-4.0",
       "license_url": "https://huggingface.co/datasets/tasal9/ZamAI_Pashto_Dataset/blob/e36ef3f812f07d3a3ac1b811aa3eba83e594c58b/README.md",
       "access_type": "gated",
+      "metadata": {
+        "created": "2025-06-23",
+        "updated": "2026-08-02",
+        "owner": "tasal9",
+        "activities": [
+          "text-generation",
+          "summarization"
+        ],
+        "formats": [
+          "csv",
+          "jsonl"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto-focused dataset discovered from huggingface candidate sync.",
       "primary_use": "Pashto data source for NLP experimentation",
       "tasks": [
@@ -973,6 +1407,27 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/ihanif/pashto-asr-base/blob/7746a352e9baf7eb093fe1bb42b49758192213bf/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2023-01-19",
+        "updated": "2023-01-19",
+        "owner": "ihanif",
+        "library": "transformers",
+        "activities": [
+          "automatic-speech-recognition"
+        ],
+        "datasets": [
+          "google/fleurs"
+        ],
+        "metrics": [
+          "wer"
+        ],
+        "formats": [
+          "bin"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto ASR model checkpoint discovered from huggingface candidate sync.",
       "primary_use": "Pashto ASR baseline and model comparison",
       "tasks": [
@@ -1005,6 +1460,28 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/ihanif/wav2vec2-xls-r-300m-pashto-lm/blob/7f80ad83e8b530d1737510877052be247e4719f9/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2022-12-21",
+        "updated": "2022-12-22",
+        "owner": "ihanif",
+        "library": "transformers",
+        "activities": [
+          "automatic-speech-recognition"
+        ],
+        "datasets": [
+          "fleurs"
+        ],
+        "metrics": [
+          "wer"
+        ],
+        "formats": [
+          "bin",
+          "py"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto ASR model checkpoint discovered from huggingface candidate sync.",
       "primary_use": "Pashto ASR baseline and model comparison",
       "tasks": [
@@ -1037,6 +1514,28 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/ihanif/whisper-large-pashto/blob/f4830b015ede724ea05f1830877de0f2f4c7e420/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2022-12-14",
+        "updated": "2022-12-14",
+        "owner": "ihanif",
+        "library": "transformers",
+        "activities": [
+          "automatic-speech-recognition"
+        ],
+        "datasets": [
+          "google/fleurs"
+        ],
+        "metrics": [
+          "wer"
+        ],
+        "formats": [
+          "bin",
+          "py"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto ASR model checkpoint discovered from huggingface candidate sync.",
       "primary_use": "Pashto ASR baseline and model comparison",
       "tasks": [
@@ -1069,6 +1568,28 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/ihanif/whisper-medium-pashto-3e-7/blob/5873f1ba1a30a965544dff20a761389722cb90ef/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2022-12-13",
+        "updated": "2022-12-14",
+        "owner": "ihanif",
+        "library": "transformers",
+        "activities": [
+          "automatic-speech-recognition"
+        ],
+        "datasets": [
+          "fleurs"
+        ],
+        "metrics": [
+          "wer"
+        ],
+        "formats": [
+          "bin",
+          "py"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto ASR model checkpoint discovered from huggingface candidate sync.",
       "primary_use": "Pashto ASR baseline and model comparison",
       "tasks": [
@@ -1101,6 +1622,29 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/ihanif/whisper-small-pashto/blob/7816e82f51fd61e1c540618e5664eeb093b224e1/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2022-12-09",
+        "updated": "2022-12-18",
+        "owner": "ihanif",
+        "library": "transformers",
+        "activities": [
+          "automatic-speech-recognition"
+        ],
+        "datasets": [
+          "google/fleurs"
+        ],
+        "metrics": [
+          "wer"
+        ],
+        "formats": [
+          "bin",
+          "pt",
+          "py"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto ASR model checkpoint discovered from huggingface candidate sync.",
       "primary_use": "Pashto ASR baseline and model comparison",
       "tasks": [
@@ -1133,6 +1677,28 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/ihanif/xls-r-1b-pashto/blob/e2840840507c73ffe27a0b0b0baa265005b9a7ac/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2022-12-18",
+        "updated": "2022-12-18",
+        "owner": "ihanif",
+        "library": "transformers",
+        "activities": [
+          "automatic-speech-recognition"
+        ],
+        "datasets": [
+          "fleurs"
+        ],
+        "metrics": [
+          "wer"
+        ],
+        "formats": [
+          "bin",
+          "py"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto ASR model checkpoint discovered from huggingface candidate sync.",
       "primary_use": "Pashto ASR baseline and model comparison",
       "tasks": [
@@ -1165,6 +1731,21 @@
       "license": "mit",
       "license_url": "https://huggingface.co/ijazulhaq/bert-base-pashto-v1/blob/136f3362dc6c48b626ef250345ba11e30d5297c6/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2023-04-15",
+        "updated": "2023-05-06",
+        "owner": "ijazulhaq",
+        "library": "transformers",
+        "activities": [
+          "fill-mask"
+        ],
+        "formats": [
+          "bin"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto NLP model checkpoint discovered from huggingface candidate sync.",
       "primary_use": "Pashto model baseline for downstream NLP tasks",
       "tasks": [
@@ -1194,6 +1775,19 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2024-06-01",
+        "updated": "2024-06-08",
+        "owner": "ihanif",
+        "library": "gradio",
+        "formats": [
+          "py",
+          "wav"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto-focused interactive project discovered from huggingface for demonstration and quick evaluation.",
       "primary_use": "Interactive Pashto demo and quick qualitative validation",
       "tasks": [
@@ -1229,6 +1823,18 @@
       "suggested_tasks": [],
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/spaces/nasirkhansayyad/pashto-whisper-demo/blob/67e284868fed46d553db802467bf560eb771f3f4/README.md",
+      "metadata": {
+        "created": "2026-02-09",
+        "updated": "2026-02-11",
+        "owner": "nasirkhansayyad",
+        "library": "gradio",
+        "formats": [
+          "py"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto-focused interactive project discovered from huggingface for demonstration and quick evaluation.",
       "primary_use": "Interactive Pashto demo and quick qualitative validation",
       "tasks": [
@@ -1260,6 +1866,18 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2025-08-25",
+        "updated": "2026-07-14",
+        "owner": "tasal9",
+        "library": "gradio",
+        "formats": [
+          "py"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto-focused interactive project discovered from huggingface for demonstration and quick evaluation.",
       "primary_use": "Interactive Pashto demo and quick qualitative validation",
       "tasks": [
@@ -1291,6 +1909,18 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2025-08-28",
+        "updated": "2025-08-28",
+        "owner": "Umar4321",
+        "library": "streamlit",
+        "formats": [
+          "py"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto-focused interactive project discovered from huggingface for demonstration and quick evaluation.",
       "primary_use": "Interactive Pashto demo and quick qualitative validation",
       "tasks": [
@@ -1324,6 +1954,24 @@
       "suggested_tasks": [],
       "license": "mit",
       "license_url": "https://github.com/Fazlullahmamond/Pashto-Typing",
+      "metadata": {
+        "created": "2021-09-21",
+        "updated": "2021-09-21",
+        "owner": "Fazlullahmamond",
+        "programming": "HTML",
+        "topics": [
+          "checkspeed",
+          "pashto",
+          "pashto-language",
+          "pashtotyping",
+          "typing",
+          "typingspeed"
+        ],
+        "archived": false,
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "github"
+      },
       "summary": "Pashto-focused interactive project discovered from github for demonstration and quick evaluation.",
       "primary_use": "Interactive Pashto demo and quick qualitative validation",
       "tasks": [
@@ -1354,6 +2002,21 @@
       "review_state": "verified",
       "suggested_tasks": [],
       "access_type": "open",
+      "metadata": {
+        "created": "2024-06-26",
+        "updated": "2024-07-06",
+        "owner": "oowais",
+        "formats": [
+          "parquet"
+        ],
+        "rows": 160,
+        "splits": {
+          "train": 160
+        },
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto speech dataset discovered from huggingface candidate sync for ASR training and evaluation.",
       "primary_use": "ASR training and evaluation data source",
       "tasks": [
@@ -1385,6 +2048,9 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "added": "2026-02-16"
+      },
       "summary": "Pashto speech dataset discovered from huggingface candidate sync for ASR training and evaluation.",
       "primary_use": "ASR training and evaluation data source",
       "tasks": [
@@ -1414,6 +2080,9 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "added": "2026-02-16"
+      },
       "summary": "Pashto speech dataset discovered from huggingface candidate sync for ASR training and evaluation.",
       "primary_use": "ASR training and evaluation data source",
       "tasks": [
@@ -1446,6 +2115,20 @@
       "license": "mit",
       "license_url": "https://huggingface.co/datasets/tasal9/Pashto_Dataset/blob/4440de0c2340b09d5b18f6bf83fd2fc80ebfacdd/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2025-06-21",
+        "updated": "2026-08-02",
+        "owner": "tasal9",
+        "activities": [
+          "text-generation"
+        ],
+        "formats": [
+          "parquet"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto-focused dataset discovered from huggingface candidate sync.",
       "primary_use": "Pashto data source for NLP experimentation",
       "tasks": [
@@ -1478,6 +2161,21 @@
       "license": "mit",
       "license_url": "https://huggingface.co/ijazulhaq/bert-base-pashto/blob/f9c0dfd6c700b6d4ff08c9777ee53c8686bb057b/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2023-07-28",
+        "updated": "2025-02-06",
+        "owner": "ijazulhaq",
+        "library": "transformers",
+        "activities": [
+          "fill-mask"
+        ],
+        "formats": [
+          "bin"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto NLP model checkpoint discovered from huggingface candidate sync.",
       "primary_use": "Pashto model baseline for downstream NLP tasks",
       "tasks": [
@@ -1510,6 +2208,28 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/ihanif/whisper-small-pashto-dropout/blob/7fc490444244738a93c9eca0e77d304e7696cec9/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2022-12-16",
+        "updated": "2022-12-18",
+        "owner": "ihanif",
+        "library": "transformers",
+        "activities": [
+          "automatic-speech-recognition"
+        ],
+        "datasets": [
+          "google/fleurs"
+        ],
+        "metrics": [
+          "wer"
+        ],
+        "formats": [
+          "bin",
+          "py"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto ASR model checkpoint discovered from huggingface candidate sync.",
       "primary_use": "Pashto ASR baseline and model comparison",
       "tasks": [
@@ -1542,6 +2262,14 @@
       "license": "cc-by-nc-4.0",
       "license_url": "https://huggingface.co/koochikoo25/pashto-whisper-large/blob/fc958d453a6cc58c05802a12a8b0da63690e0052/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2023-07-19",
+        "updated": "2023-07-19",
+        "owner": "koochikoo25",
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto ASR model checkpoint discovered from huggingface candidate sync.",
       "primary_use": "Pashto ASR baseline and model comparison",
       "tasks": [
@@ -1571,6 +2299,19 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2023-02-13",
+        "updated": "2024-11-06",
+        "owner": "ihanif",
+        "library": "gradio",
+        "formats": [
+          "py",
+          "wav"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto-focused interactive project discovered from huggingface for demonstration and evaluation.",
       "primary_use": "Interactive Pashto demo and quick qualitative validation",
       "tasks": [
@@ -1604,6 +2345,18 @@
       "suggested_tasks": [],
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/spaces/afaqalinagra/PASHTO-ASR-MODEL/blob/6da03f55b9ffbd1b9e832921817ed1d0cb9ee800/README.md",
+      "metadata": {
+        "created": "2026-01-23",
+        "updated": "2026-01-23",
+        "owner": "afaqalinagra",
+        "library": "gradio",
+        "formats": [
+          "py"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto-focused interactive project discovered from huggingface for demonstration and evaluation.",
       "primary_use": "Interactive Pashto demo and quick qualitative validation",
       "tasks": [
@@ -1635,6 +2388,22 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2025-06-24",
+        "updated": "2025-06-24",
+        "owner": "ilyas02828",
+        "library": "gradio",
+        "formats": [
+          "csv",
+          "ipynb",
+          "pt",
+          "py",
+          "wav"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto-focused interactive project discovered from huggingface for demonstration and evaluation.",
       "primary_use": "Interactive Pashto demo and quick qualitative validation",
       "tasks": [
@@ -1664,6 +2433,18 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2025-08-11",
+        "updated": "2025-08-11",
+        "owner": "mahmudaq",
+        "library": "gradio",
+        "formats": [
+          "py"
+        ],
+        "added": "2026-02-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto-focused interactive project discovered from huggingface for demonstration and evaluation.",
       "primary_use": "Interactive Pashto demo and quick qualitative validation",
       "tasks": [
@@ -1700,6 +2481,21 @@
       "license": "gpl",
       "license_url": "https://huggingface.co/datasets/aamirhs/pashto-audio-wav2vec/blob/cda48bad5aa1e01205ae87363498c8141713deed/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2023-01-21",
+        "updated": "2023-01-21",
+        "owner": "aamirhs",
+        "activities": [
+          "text-generation"
+        ],
+        "formats": [
+          "csv",
+          "parquet"
+        ],
+        "added": "2026-02-17",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto speech dataset surfaced from Hugging Face candidate sync for ASR experiments.",
       "primary_use": "Pashto ASR data exploration and baseline training",
       "tasks": [
@@ -1733,6 +2529,21 @@
       "license": "cc-by-4.0",
       "license_url": "https://huggingface.co/datasets/AliMuhammad73/Pashto-Poetry/blob/4856cc3aa6f2ebda14b8c06d96d4894a0bee98a1/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2025-05-31",
+        "updated": "2025-05-31",
+        "owner": "AliMuhammad73",
+        "activities": [
+          "text-classification",
+          "text-generation"
+        ],
+        "formats": [
+          "csv"
+        ],
+        "added": "2026-02-17",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto poetry text dataset surfaced from Hugging Face candidate sync for NLP experiments.",
       "primary_use": "Pashto poetry corpus for language modeling and text analysis",
       "tasks": [
@@ -1767,6 +2578,24 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/aamirhs/wav2vec2-large-xls-r-300m-pashto-colab/blob/0f10697677bf57c8f145da4057338f253e785f74/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2023-01-23",
+        "updated": "2023-01-23",
+        "owner": "aamirhs",
+        "library": "transformers",
+        "activities": [
+          "automatic-speech-recognition"
+        ],
+        "datasets": [
+          "audiofolder"
+        ],
+        "formats": [
+          "bin"
+        ],
+        "added": "2026-02-17",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto ASR model checkpoint surfaced from Hugging Face candidate sync.",
       "primary_use": "Pashto ASR baseline and transfer-learning comparison",
       "tasks": [
@@ -1796,6 +2625,18 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2025-12-05",
+        "updated": "2025-12-09",
+        "owner": "Aizazayyubi",
+        "library": "gradio",
+        "formats": [
+          "py"
+        ],
+        "added": "2026-02-17",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto ASR interactive demo surfaced from Hugging Face Spaces candidate sync.",
       "primary_use": "Interactive Pashto ASR demo for qualitative evaluation",
       "tasks": [
@@ -1827,6 +2668,9 @@
       "status": "verified",
       "review_state": "verified",
       "suggested_tasks": [],
+      "metadata": {
+        "added": "2026-02-17"
+      },
       "summary": "Pashto Babel language pack dataset for speech and language processing evaluation.",
       "primary_use": "Pashto speech dataset for ASR and language identification experiments",
       "tasks": [
@@ -1860,6 +2704,9 @@
       "review_state": "verified",
       "suggested_tasks": [],
       "license": "mit",
+      "metadata": {
+        "added": "2026-02-18"
+      },
       "summary": "Pashto synthetic speech dataset with paired audio-text samples for low-resource ASR baselines.",
       "primary_use": "ASR training and controlled synthetic-speech evaluation",
       "tasks": [
@@ -1893,6 +2740,9 @@
       "review_state": "verified",
       "suggested_tasks": [],
       "license": "mit",
+      "metadata": {
+        "added": "2026-02-18"
+      },
       "summary": "Pashto synthetic speech parquet dataset with audio-text pairs and language metadata.",
       "primary_use": "ASR training and reproducible speech-data experimentation",
       "tasks": [
@@ -1928,6 +2778,23 @@
       "suggested_tasks": [],
       "license": "cc-by-nd-4.0",
       "access_type": "open",
+      "metadata": {
+        "created": "2023-07-19",
+        "updated": "2023-07-21",
+        "owner": "koochikoo25",
+        "formats": [
+          "parquet"
+        ],
+        "rows": 4175,
+        "splits": {
+          "train": 3548,
+          "validation": 501,
+          "test": 126
+        },
+        "added": "2026-02-18",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto concatenated audio-text dataset with predefined train-validation-test splits.",
       "primary_use": "ASR dataset preparation and split-based benchmark experiments",
       "tasks": [
@@ -1962,6 +2829,27 @@
       "suggested_tasks": [],
       "license": "apache-2.0",
       "access_type": "open",
+      "metadata": {
+        "created": "2023-07-20",
+        "updated": "2023-07-26",
+        "owner": "koochikoo25",
+        "library": "transformers",
+        "activities": [
+          "automatic-speech-recognition"
+        ],
+        "base_models": [
+          "openai/whisper-medium"
+        ],
+        "datasets": [
+          "mozilla-foundation/common_voice_11_0"
+        ],
+        "formats": [
+          "bin"
+        ],
+        "added": "2026-02-18",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Whisper medium fine-tuned checkpoint for Pashto automatic speech recognition.",
       "primary_use": "Pashto ASR baseline modeling and transcription comparison",
       "tasks": [
@@ -1995,6 +2883,18 @@
       "review_state": "verified",
       "suggested_tasks": [],
       "license": "mit",
+      "metadata": {
+        "created": "2025-10-04",
+        "updated": "2025-10-04",
+        "owner": "afaaaak",
+        "library": "gradio",
+        "formats": [
+          "py"
+        ],
+        "added": "2026-02-18",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Interactive Urdu-to-Pashto translation Space with a runnable web demo.",
       "primary_use": "Translation demo and bilingual usability testing",
       "tasks": [
@@ -2029,6 +2929,18 @@
       "review_state": "verified",
       "suggested_tasks": [],
       "license": "apache-2.0",
+      "metadata": {
+        "created": "2026-01-06",
+        "updated": "2026-01-06",
+        "owner": "DrSaqlainHassan",
+        "library": "streamlit",
+        "formats": [
+          "py"
+        ],
+        "added": "2026-02-18",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto parts-of-speech identification Space for interactive NLP exploration.",
       "primary_use": "Pashto NLP demo for token and part-of-speech analysis",
       "tasks": [
@@ -2063,6 +2975,14 @@
       "review_state": "automated_verified",
       "suggested_tasks": [],
       "access_type": "open",
+      "metadata": {
+        "created": "2024-05-03",
+        "updated": "2024-05-03",
+        "owner": "arsalagrey",
+        "added": "2026-02-20",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2095,6 +3015,14 @@
       "review_state": "automated_verified",
       "suggested_tasks": [],
       "access_type": "open",
+      "metadata": {
+        "created": "2024-04-23",
+        "updated": "2024-04-23",
+        "owner": "arsalagrey",
+        "added": "2026-02-20",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2127,6 +3055,14 @@
       "review_state": "automated_verified",
       "suggested_tasks": [],
       "access_type": "open",
+      "metadata": {
+        "created": "2024-04-23",
+        "updated": "2024-04-23",
+        "owner": "arsalagrey",
+        "added": "2026-02-20",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2159,6 +3095,14 @@
       "review_state": "automated_verified",
       "suggested_tasks": [],
       "access_type": "open",
+      "metadata": {
+        "created": "2023-06-01",
+        "updated": "2023-06-01",
+        "owner": "Jawaria",
+        "added": "2026-02-20",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Candidate model returned from Hugging Face search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2194,6 +3138,19 @@
       ],
       "license": "cc-by-4.0",
       "license_url": "https://zenodo.org/records/17487678",
+      "metadata": {
+        "published": "2025-10-30",
+        "updated": "2025-10-30",
+        "authors": [
+          "Milanova, Veronika",
+          "Bradley, Jeremy Moss",
+          "Kreidl, Julian"
+        ],
+        "doi": "10.5281/zenodo.17487678",
+        "added": "2026-02-20",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Candidate resource returned from Zenodo search for Pashto.",
       "primary_use": "Check the language split and sampling method for possible relevance to dictionary lookup.",
       "tasks": [],
@@ -2226,6 +3183,18 @@
       "suggested_tasks": [
         "asr"
       ],
+      "metadata": {
+        "created": "2023-07-07",
+        "updated": "2023-07-07",
+        "owner": "adnankarim",
+        "library": "gradio",
+        "formats": [
+          "py"
+        ],
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Candidate project app returned from Hugging Face Spaces Pashto search.",
       "primary_use": "Inspect the project documentation and examples for possible relevance to speech recognition.",
       "tasks": [],
@@ -2258,6 +3227,18 @@
       "suggested_tasks": [
         "asr"
       ],
+      "metadata": {
+        "created": "2023-07-12",
+        "updated": "2023-07-12",
+        "owner": "adnankarim",
+        "library": "gradio",
+        "formats": [
+          "py"
+        ],
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Candidate project app returned from Hugging Face Spaces Pashto search.",
       "primary_use": "Inspect the project documentation and examples for possible relevance to speech recognition.",
       "tasks": [],
@@ -2288,6 +3269,26 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2020-11-30",
+        "updated": "2020-12-19",
+        "owner": "amirajorloo",
+        "programming": "JavaScript",
+        "topics": [
+          "arabic",
+          "chrome-extension",
+          "farsi",
+          "hebrew",
+          "jira",
+          "language",
+          "pashto",
+          "rtl"
+        ],
+        "archived": false,
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "github"
+      },
       "summary": "This is an extension to set dir=\"auto\" in content wrappers to make them right-aligned when the language is an RTL language (like Persian, Arabic, ...)",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2324,6 +3325,20 @@
       "suggested_tasks": [],
       "license": "cc-by-4.0",
       "license_url": "https://zenodo.org/records/15010591",
+      "metadata": {
+        "published": "2009-03-10",
+        "updated": "2025-03-15",
+        "authors": [
+          "Zimmerling, Anton"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.15010591",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "This paper was prepared after the Particle Workshop (Cambridge, 30-31 October 2008) for the prospective conference volume. I am grateful to the audience of the Particle Workshop in Cambrigde, October 30-31, 2008 and personally to Anders Hol",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2357,6 +3372,17 @@
       "suggested_tasks": [],
       "license": "cc-by-4.0",
       "license_url": "https://zenodo.org/doi/10.5281/zenodo.18325729",
+      "metadata": {
+        "published": "2026-01-21",
+        "updated": "2026-01-22",
+        "authors": [
+          "Repronet"
+        ],
+        "doi": "10.5281/zenodo.18325729",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Project on zenodo.org. License — cc-by-4.0.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2388,6 +3414,22 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2022-03-16",
+        "updated": "2022-03-16",
+        "owner": "Fazlullahmamond",
+        "programming": "Dart",
+        "topics": [
+          "flutter",
+          "hadith",
+          "islamic",
+          "pashto"
+        ],
+        "archived": false,
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "github"
+      },
       "summary": "Hadith collection in Pashto language, developed by flutter.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2422,6 +3464,16 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.5281/zenodo.18325040",
+        "published": "2026-01-21",
+        "authors": [
+          "Repronet"
+        ],
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "datacite"
+      },
       "summary": "Candidate record returned from DataCite DOI search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2453,6 +3505,16 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.5281/zenodo.18325401",
+        "published": "2026-01-21",
+        "authors": [
+          "Repronet"
+        ],
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "datacite"
+      },
       "summary": "Candidate record returned from DataCite DOI search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2484,6 +3546,21 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2023-02-05",
+        "updated": "2023-02-05",
+        "owner": "haseebjanhamraz",
+        "programming": "HTML",
+        "topics": [
+          "fonts",
+          "fontserver",
+          "pashto"
+        ],
+        "archived": false,
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "github"
+      },
       "summary": "This repo contains Pashto fonts hosted by pashtology.com",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2518,6 +3595,18 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2024-12-15",
+        "updated": "2024-12-15",
+        "owner": "Hassaankabir",
+        "library": "streamlit",
+        "formats": [
+          "py"
+        ],
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Candidate project app returned from Hugging Face Spaces Pashto search.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2551,6 +3640,19 @@
       "suggested_tasks": [
         "asr"
       ],
+      "metadata": {
+        "created": "2022-12-15",
+        "updated": "2025-02-15",
+        "owner": "ihanif",
+        "library": "gradio",
+        "formats": [
+          "py",
+          "wav"
+        ],
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Candidate project app returned from Hugging Face Spaces Pashto search.",
       "primary_use": "Inspect the project documentation and examples for possible relevance to speech recognition.",
       "tasks": [],
@@ -2583,6 +3685,30 @@
       "suggested_tasks": [],
       "license": "gpl-3.0",
       "license_url": "https://github.com/IhyaCommunity/Khushkhat-Extension",
+      "metadata": {
+        "created": "2018-05-13",
+        "updated": "2018-09-19",
+        "owner": "IhyaCommunity",
+        "programming": "TypeScript",
+        "topics": [
+          "addon",
+          "arabic",
+          "beautify",
+          "firefox",
+          "language",
+          "pashto",
+          "persian",
+          "readable",
+          "right-to-left",
+          "rtl",
+          "urdu",
+          "webextension"
+        ],
+        "archived": false,
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "github"
+      },
       "summary": "Beautifies Arabic, Persian, Urdu, Pashto and other right-to-left (RTL) languages",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2617,6 +3743,33 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2024-01-28",
+        "updated": "2024-01-28",
+        "owner": "lecramyajiv",
+        "topics": [
+          "arabic",
+          "dari",
+          "farsi",
+          "fonts",
+          "kurdish",
+          "linux",
+          "modern-turkish-latin",
+          "naskh",
+          "old-turkish",
+          "pashto",
+          "persian",
+          "slackware",
+          "ttf",
+          "uighur",
+          "urdu",
+          "uzbek"
+        ],
+        "archived": false,
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "github"
+      },
       "summary": "X Series 2 Webfont for Arabic Script",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2653,6 +3806,27 @@
       "suggested_tasks": [],
       "license": "mit",
       "license_url": "https://github.com/LGUG2Z/tashkil",
+      "metadata": {
+        "created": "2022-10-16",
+        "updated": "2022-10-16",
+        "owner": "LGUG2Z",
+        "programming": "Rust",
+        "topics": [
+          "arabic",
+          "dari",
+          "diacritics",
+          "diacritics-removal",
+          "pashto",
+          "persian",
+          "rust",
+          "text-processing",
+          "urdu"
+        ],
+        "archived": false,
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "github"
+      },
       "summary": "A lightweight Rust library for removing Arabic diacritics",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2687,6 +3861,20 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2020-09-06",
+        "updated": "2020-10-20",
+        "owner": "mastermoo",
+        "programming": "Vue",
+        "topics": [
+          "pashto",
+          "quran"
+        ],
+        "archived": false,
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "github"
+      },
       "summary": "Website for reading Quran with Pashto translation",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2722,6 +3910,21 @@
       "suggested_tasks": [
         "ocr"
       ],
+      "metadata": {
+        "created": "2018-12-20",
+        "updated": "2020-06-23",
+        "owner": "mrychlik",
+        "programming": "MATLAB",
+        "topics": [
+          "multi-lingual-ocr",
+          "ocr",
+          "pashto"
+        ],
+        "archived": false,
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "github"
+      },
       "summary": "Text-to-image conversion (OCR) for Pashto and Chinese, with a view towards comprehensive, multi-lingual OCR",
       "primary_use": "Inspect the implementation and dependencies for possible relevance to optical character recognition.",
       "tasks": [],
@@ -2757,6 +3960,9 @@
       "suggested_tasks": [
         "speech"
       ],
+      "metadata": {
+        "added": "2026-02-21"
+      },
       "summary": "Introduction Multi-Language Conversational Telephone Speech 2011 – Central Asian was developed by the Linguistic Data Consortium (LDC) and is comprised of approximately 37 hours of telephone speech in three distinct language varieties of Ce",
       "primary_use": "Check the language split and sampling method for possible relevance to speech data.",
       "tasks": [],
@@ -2787,6 +3993,9 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "added": "2026-02-21"
+      },
       "summary": "ایجاد متن های ساختگی دری و پشتو",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2823,6 +4032,16 @@
       "suggested_tasks": [
         "nlp"
       ],
+      "metadata": {
+        "doi": "10.5281/zenodo.18602634",
+        "published": "2026-03-24",
+        "authors": [
+          "Abdukarimov, Abdurashid Abdulkhamitovich"
+        ],
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "datacite"
+      },
       "summary": "NAVOIY-TERRA v1.0 is the first open-access computational corpus of Alisher Navoi's (1441-1501) literary works, featuring fractal semantic annotations and a nine-language Plural-Lingual Translation (PLT) layer. Contents: 26 authentic texts i",
       "primary_use": "Check the language split and sampling method for possible relevance to text processing.",
       "tasks": [],
@@ -2853,6 +4072,37 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2011-09-30",
+        "updated": "2024-05-21",
+        "owner": "omid",
+        "programming": "PHP",
+        "topics": [
+          "arabic",
+          "arabic-language",
+          "character",
+          "dari",
+          "farsi",
+          "image",
+          "image-generation",
+          "letter",
+          "logical",
+          "logical-to-visual",
+          "panjabi",
+          "pashto",
+          "pashto-language",
+          "persian",
+          "persian-language",
+          "persian-log2vis",
+          "php",
+          "urdu",
+          "visual"
+        ],
+        "archived": false,
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "github"
+      },
       "summary": "Persian Log2Vis / Arabic Log2Vis / A PHP project to convert logical UTF8 Persian and Arabic characters to visual.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2889,6 +4139,9 @@
       "suggested_tasks": [
         "nlp"
       ],
+      "metadata": {
+        "added": "2026-02-21"
+      },
       "summary": "RATS Language Identification was developed by the Linguistic Data Consortium (LDC) and is comprised of approximately 5,400 hours of Levantine Arabic, Farsi, Dari, Pashto and Urdu conversational telephone speech with annotation of speech seg",
       "primary_use": "Check the language split and sampling method for possible relevance to text processing.",
       "tasks": [],
@@ -2921,6 +4174,9 @@
       "suggested_tasks": [
         "speech"
       ],
+      "metadata": {
+        "added": "2026-02-21"
+      },
       "summary": "Abstract Introduction RATS Low Speech Density was developed by the Linguistic Data Consortium (LDC) and is comprised of approximately 87 hours of English, Levantine Arabic, Farsi, Pashto and Urdu speech and non-speech samples. The recording",
       "primary_use": "Check the language split and sampling method for possible relevance to speech data.",
       "tasks": [],
@@ -2951,6 +4207,9 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "added": "2026-02-21"
+      },
       "summary": "Abstract Introduction RATS Speaker Identification was developed by the Linguistic Data Consortium (LDC) and is comprised of approximately 1,900 hours of Levantine Arabic, Farsi, Dari, Pashto and Urdu conversational telephone speech with ann",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -2984,6 +4243,9 @@
       "suggested_tasks": [
         "speech"
       ],
+      "metadata": {
+        "added": "2026-02-21"
+      },
       "summary": "Introduction RATS Speech Activity Detection was developed by the Linguistic Data Consortium (LDC) and is comprised of approximately 3,000 hours of Levantine Arabic, English, Farsi, Pashto, and Urdu conversational telephone speech with autom",
       "primary_use": "Check the language split and sampling method for possible relevance to speech data.",
       "tasks": [],
@@ -3016,6 +4278,38 @@
       "suggested_tasks": [],
       "license": "mit",
       "license_url": "https://github.com/sinaahmadi/PersoArabicLID",
+      "metadata": {
+        "created": "2023-03-25",
+        "updated": "2023-07-11",
+        "owner": "sinaahmadi",
+        "programming": "Python",
+        "topics": [
+          "arabic",
+          "balochi",
+          "brahui",
+          "gilaki",
+          "gorani",
+          "kashmiri",
+          "kurdish",
+          "kurmanji",
+          "language-identification",
+          "mazanderani",
+          "pashto",
+          "persian",
+          "punjabi",
+          "saraiki",
+          "sindhi",
+          "sorani",
+          "southern-kurdish",
+          "torwali",
+          "urdu",
+          "uyghur"
+        ],
+        "archived": false,
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "github"
+      },
       "summary": "PALI: Language identification for Perso-Arabic Scripts",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3050,6 +4344,9 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "added": "2026-02-21"
+      },
       "summary": "Candidate project app returned from Hugging Face Spaces Pashto search.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3081,6 +4378,9 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "added": "2026-02-21"
+      },
       "summary": "Candidate project app returned from Hugging Face Spaces Pashto search.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3114,6 +4414,20 @@
       "suggested_tasks": [],
       "license": "cc-by-4.0",
       "license_url": "https://zenodo.org/records/15041544",
+      "metadata": {
+        "published": "2016-10-12",
+        "updated": "2025-03-26",
+        "authors": [
+          "Zimmerling, Anton"
+        ],
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.15041544",
+        "added": "2026-02-21",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "This is a draft of my conference talk prepared for the 'Typology of Morphosyntactic Parameters 2016' conference (Moscow, 12-14 October 2016). I discuss the perspectives of developing a parametric theory of endoclitics and offer empiric gene",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3147,6 +4461,18 @@
       "suggested_tasks": [],
       "license": "mit",
       "license_url": "https://huggingface.co/spaces/Haseeb-007/Pashto-sekho/blob/d0e3cac4b3cfb034ac1f7ec0396a23420794dd2e/README.md",
+      "metadata": {
+        "created": "2026-02-19",
+        "updated": "2026-02-19",
+        "owner": "Haseeb-007",
+        "library": "gradio",
+        "formats": [
+          "py"
+        ],
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Candidate project app returned from Hugging Face Spaces Pashto search.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3181,6 +4507,21 @@
       "license": "mit",
       "license_url": "https://huggingface.co/ijazulhaq/bert-base-pashto-c/blob/01a93d2533cacf04670c7299cf82e17288e0d27f/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2023-07-29",
+        "updated": "2023-07-29",
+        "owner": "ijazulhaq",
+        "library": "transformers",
+        "activities": [
+          "fill-mask"
+        ],
+        "formats": [
+          "bin"
+        ],
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Model on huggingface.co. Tasks — text processing. License — mit.",
       "primary_use": "Check the model card and evaluation results for text processing.",
       "tasks": [
@@ -3213,6 +4554,17 @@
       "suggested_tasks": [],
       "license": "cc-by-4.0",
       "license_url": "https://zenodo.org/doi/10.5281/zenodo.18324878",
+      "metadata": {
+        "published": "2026-01-21",
+        "updated": "2026-01-21",
+        "authors": [
+          "repronet"
+        ],
+        "doi": "10.5281/zenodo.18324878",
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Project on zenodo.org. License — cc-by-4.0.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3246,6 +4598,31 @@
       "suggested_tasks": [
         "typography"
       ],
+      "metadata": {
+        "created": "2023-12-18",
+        "updated": "2024-01-27",
+        "owner": "lecramyajiv",
+        "programming": "HTML",
+        "topics": [
+          "arabic",
+          "fonts",
+          "kufi",
+          "kurdish",
+          "linux",
+          "naskh",
+          "otf",
+          "pashto",
+          "sindhi",
+          "slackware",
+          "ttf",
+          "urdu",
+          "webfonts"
+        ],
+        "archived": false,
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "github"
+      },
       "summary": "Extra Arabic fonts for Slackware Linux",
       "primary_use": "Inspect the project documentation and examples for possible relevance to typography.",
       "tasks": [],
@@ -3279,6 +4656,26 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2024-08-15",
+        "updated": "2024-09-12",
+        "owner": "ShahZamanPatan",
+        "programming": "HTML",
+        "topics": [
+          "fonts",
+          "freepashtofonts",
+          "pashto",
+          "pashtofonts",
+          "pashtofreelicense",
+          "pashtoofllesince",
+          "pashtoosllicencefont",
+          "webfonts"
+        ],
+        "archived": false,
+        "added": "2026-02-22",
+        "checked": "2026-12-29",
+        "provider": "github"
+      },
       "summary": "پښتو باران يوه پښتو ليکبڼه ده چې په ځانګړې توګه د پښتو ژبې وېبپاڼو لپاره د نازنين او اېکس بي کيهان ليکبڼو تر اغېز لاندې ډيزاين شوې ده تاسو کولی شئ ياده ليکبڼه هرځای کې له وړيا سوداګريزې کارونې جواز سره د پښتو، اردو، عربي، فارسي، کهوار، سرائ",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3315,6 +4712,16 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "doi": "10.5281/zenodo.18752070",
+        "published": "2026-02-24",
+        "authors": [
+          "Hussain, Zahid"
+        ],
+        "added": "2026-02-24",
+        "checked": "2026-12-29",
+        "provider": "datacite"
+      },
       "summary": "Abstract German and Pashto are members of the Indo-European language family, yet they belong to different branches—Germanic and Indo-Iranian, respectively. Despite their geographical separation and independent development, both languages re",
       "primary_use": "Inspect the project documentation and examples for possible relevance to linguistics.",
       "tasks": [],
@@ -3345,6 +4752,16 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "doi": "10.5281/zenodo.18751992",
+        "published": "2026-02-24",
+        "authors": [
+          "Hussain, Zahid"
+        ],
+        "added": "2026-02-24",
+        "checked": "2026-12-29",
+        "provider": "datacite"
+      },
       "summary": "Similarities Between Pashtun and German Populations: A genetic Perspective A Comparative Population Study Abstract The Pashtun people of Afghanistan and Pakistan and the German population of Central Europe belong to geographically distant a",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3378,6 +4795,16 @@
       "suggested_tasks": [
         "linguistics"
       ],
+      "metadata": {
+        "doi": "10.5281/zenodo.18795440",
+        "published": "2026-02-27",
+        "authors": [
+          "Hussain, Zahid"
+        ],
+        "added": "2026-02-27",
+        "checked": "2026-12-29",
+        "provider": "datacite"
+      },
       "summary": "Abstract Hindko is an important Indo-Aryan language spoken in northern Pakistan. Its relationship with neighboring languages such as Punjabi, Saraiki, Pahari, and Potohari has led to debate about whether Hindko should be considered a “mothe",
       "primary_use": "Inspect the project documentation and examples for possible relevance to linguistics.",
       "tasks": [],
@@ -3410,6 +4837,9 @@
       "suggested_tasks": [
         "speech"
       ],
+      "metadata": {
+        "added": "2026-03-10"
+      },
       "summary": "We introduce the Bilingual Pashtu Speech and Text Dataset (BPSTD) for low-resource language research. BPSTD is a bilingual speech-text dataset created to facilitate research in Pashto voice processing, speech recognition, and text-to-speech",
       "primary_use": "Check the language split and sampling method for possible relevance to speech data.",
       "tasks": [],
@@ -3443,6 +4873,24 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/junaid008/qehwa-pashto-llm/blob/2b01ac62e1bc02cd52ba5db35d0657a6c5f12a08/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-03-13",
+        "updated": "2026-12-14",
+        "owner": "junaid008",
+        "library": "transformers",
+        "activities": [
+          "text-generation"
+        ],
+        "base_models": [
+          "Qwen/Qwen2.5-7B"
+        ],
+        "formats": [
+          "safetensors"
+        ],
+        "added": "2026-03-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Model on huggingface.co. Tasks — language modeling. License — apache-2.0.",
       "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
@@ -3474,6 +4922,9 @@
       "review_state": "automated_verified",
       "suggested_tasks": [],
       "access_type": "open",
+      "metadata": {
+        "added": "2026-03-18"
+      },
       "summary": "Candidate dataset returned from Hugging Face search for Pashto.",
       "primary_use": "Automated discovery entry for Pashto resource tracking.",
       "tasks": [],
@@ -3507,6 +4958,21 @@
       "suggested_tasks": [
         "llm"
       ],
+      "metadata": {
+        "published": "2026-01-21",
+        "updated": "2026-03-18",
+        "authors": [
+          "Afrozah Nadeem"
+        ],
+        "doi": "10.25949/31093552.v1",
+        "version": "1",
+        "formats": [
+          "pdf"
+        ],
+        "added": "2026-03-19",
+        "checked": "2026-12-29",
+        "provider": "figshare"
+      },
       "summary": "Recent advances in Large Language Models (LLMs) have shown remarkable capability and now sit at the center of this revolution, delivering strong performance across diverse Natural Language Processing (NLP) and multilingualism tasks. LLMs sh",
       "primary_use": "Inspect the project documentation and examples for possible relevance to language modeling.",
       "tasks": [],
@@ -3540,6 +5006,20 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/hasnainayaz/qehwa-pashto-llm-gguf/blob/bfe96cefc3a01f6f39bfed5fc3428fa31c048adb/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-03-17",
+        "updated": "2026-03-17",
+        "owner": "hasnainayaz",
+        "activities": [
+          "text-generation"
+        ],
+        "base_models": [
+          "junaid008/qehwa-pashto-llm"
+        ],
+        "added": "2026-03-24",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Model on huggingface.co. Tasks — language modeling. License — apache-2.0.",
       "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
@@ -3572,6 +5052,23 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/datasets/tasal9/ZamAI-Pashto-Dataset-Cleaned/blob/172be3ccafca84abfcdd30db18559a7676b00668/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2025-06-28",
+        "updated": "2026-08-02",
+        "owner": "tasal9",
+        "activities": [
+          "text-classification",
+          "text-generation",
+          "question-answering"
+        ],
+        "formats": [
+          "csv",
+          "jsonl"
+        ],
+        "added": "2026-03-31",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Dataset on huggingface.co. Tasks — language modeling, text processing. License — apache-2.0.",
       "primary_use": "Check the language split and sampling method for language modeling, text processing.",
       "tasks": [
@@ -3605,6 +5102,24 @@
       "license": "fair-noncommercial-research-license",
       "license_url": "https://huggingface.co/TBOGamer22/PakhtoVoice-Orpheus-60H/blob/5956ed31f66bc2bbd45bcd038a53644dacbab91f/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-04-08",
+        "updated": "2026-04-09",
+        "owner": "TBOGamer22",
+        "library": "transformers",
+        "activities": [
+          "text-to-speech"
+        ],
+        "base_models": [
+          "canopylabs/3b-hi-pretrain-research_release"
+        ],
+        "formats": [
+          "safetensors"
+        ],
+        "added": "2026-04-09",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Model on huggingface.co. Tasks — speech synthesis. License — fair-noncommercial-research-license.",
       "primary_use": "Check the model card and evaluation results for speech synthesis.",
       "tasks": [
@@ -3639,6 +5154,21 @@
       "license": "fair-noncommercial-research-license",
       "license_url": "https://huggingface.co/mradermacher/PakhtoVoice-Orpheus-60H-GGUF/blob/dd8939cc8db13c49c2bdfa3cb580fab3128e0cb1/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-04-09",
+        "updated": "2026-04-09",
+        "owner": "mradermacher",
+        "library": "transformers",
+        "base_models": [
+          "TBOGamer22/PakhtoVoice-Orpheus-60H"
+        ],
+        "formats": [
+          "gguf"
+        ],
+        "added": "2026-04-11",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Model on huggingface.co. Title suggests — language modeling. License — fair-noncommercial-research-license.",
       "primary_use": "Check the model card and evaluation results for possible relevance to language modeling.",
       "tasks": [],
@@ -3672,6 +5202,9 @@
       "license": "mit",
       "license_url": "https://huggingface.co/datasets/junaid008/pashto-largest-corpus/blob/f2ce32258746ce67ea9e43b9d0bc2a164f4d3948/README.md",
       "access_type": "gated",
+      "metadata": {
+        "added": "2026-04-25"
+      },
       "summary": "Dataset on huggingface.co. Title suggests — text processing. License — mit.",
       "primary_use": "Check the language split and sampling method for possible relevance to text processing.",
       "tasks": [],
@@ -3701,6 +5234,17 @@
       "review_state": "automated_verified",
       "suggested_tasks": [],
       "access_type": "open",
+      "metadata": {
+        "created": "2026-04-30",
+        "updated": "2026-04-30",
+        "owner": "habibkhan1",
+        "formats": [
+          "safetensors"
+        ],
+        "added": "2026-05-02",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Candidate model returned from Hugging Face search for Pashto.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
       "tasks": [],
@@ -3731,6 +5275,17 @@
       "review_state": "automated_verified",
       "suggested_tasks": [],
       "access_type": "open",
+      "metadata": {
+        "created": "2026-04-27",
+        "updated": "2026-04-27",
+        "owner": "habibkhan1",
+        "formats": [
+          "safetensors"
+        ],
+        "added": "2026-05-02",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Candidate model returned from Hugging Face search for Pashto.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
       "tasks": [],
@@ -3763,6 +5318,23 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/datasets/junaid008/Pashto-100k-Pairs/blob/1fa5ea98da2faadb64784a6087c171ef055f85b7/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-05-14",
+        "updated": "2026-12-14",
+        "owner": "junaid008",
+        "activities": [
+          "text-generation",
+          "question-answering",
+          "summarization",
+          "translation"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-05-20",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Dataset on huggingface.co. Tasks — language modeling, machine translation. License — apache-2.0.",
       "primary_use": "Check the language split and sampling method for language modeling, machine translation.",
       "tasks": [
@@ -3797,6 +5369,18 @@
       ],
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/spaces/junaid008/qehwa-pashto-llm/blob/93c7df99c879f8f61b26460af14469406f0d4872/README.md",
+      "metadata": {
+        "created": "2026-05-07",
+        "updated": "2026-05-08",
+        "owner": "junaid008",
+        "library": "gradio",
+        "formats": [
+          "py"
+        ],
+        "added": "2026-05-20",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Candidate project app returned from Hugging Face Spaces Pashto search.",
       "primary_use": "Inspect the project documentation and examples for possible relevance to language modeling.",
       "tasks": [],
@@ -3827,6 +5411,21 @@
       "review_state": "automated_verified",
       "suggested_tasks": [],
       "access_type": "open",
+      "metadata": {
+        "created": "2026-05-18",
+        "updated": "2026-05-18",
+        "owner": "nassimjp",
+        "activities": [
+          "text-generation",
+          "question-answering"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-05-20",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Dataset on huggingface.co. Tasks — language modeling.",
       "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
@@ -3861,6 +5460,17 @@
       "license": "mit",
       "license_url": "https://huggingface.co/datasets/Tensor-Labs/pashto-largest-corpus/blob/f2ce32258746ce67ea9e43b9d0bc2a164f4d3948/README.md",
       "access_type": "gated",
+      "metadata": {
+        "created": "2026-04-24",
+        "updated": "2026-04-24",
+        "owner": "Tensor-Labs",
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-05-20",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Dataset on huggingface.co. Title suggests — text processing. License — mit.",
       "primary_use": "Check the language split and sampling method for possible relevance to text processing.",
       "tasks": [],
@@ -3892,6 +5502,21 @@
       "license": "mit",
       "license_url": "https://huggingface.co/datasets/Sabtain-Dev/Pashto-ASR-Dataset/blob/d26d463b855fbb3130f8277dfbb034dd5225c511/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-06-05",
+        "updated": "2026-06-24",
+        "owner": "Sabtain-Dev",
+        "activities": [
+          "automatic-speech-recognition"
+        ],
+        "formats": [
+          "mp3",
+          "wav"
+        ],
+        "added": "2026-06-09",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Dataset on huggingface.co. Tasks — speech recognition. License — mit.",
       "primary_use": "Check the language split and sampling method for speech recognition.",
       "tasks": [
@@ -3924,6 +5549,9 @@
       "license": "mit",
       "license_url": "https://huggingface.co/Sabtain-Dev/Whisper-Pashto-LORA/blob/f638e0d7ac5fc8d6fe579988bee6bf17ef76c18f/README.md",
       "access_type": "open",
+      "metadata": {
+        "added": "2026-06-09"
+      },
       "summary": "Model on huggingface.co. Tasks — speech recognition. License — mit.",
       "primary_use": "Check the model card and evaluation results for speech recognition.",
       "tasks": [
@@ -3953,6 +5581,9 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "added": "2026-06-09"
+      },
       "summary": "Candidate model returned from Hugging Face search for Pashto.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
       "tasks": [],
@@ -3987,6 +5618,22 @@
       ],
       "license": "cc-by-4.0",
       "license_url": "https://zenodo.org/records/19323537",
+      "metadata": {
+        "published": "2026-03-29",
+        "updated": "2026-03-31",
+        "authors": [
+          "Muhammad Ibad",
+          "Eeshal Khalidnadeem Qureshi",
+          "Aina Shakeel"
+        ],
+        "formats": [
+          "zip"
+        ],
+        "doi": "10.5281/zenodo.19323537",
+        "added": "2026-07-07",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "The dataset consists of ~35,000 audio clips spanning seven major Pakistani languages: Urdu, Punjabi, Pashto, Sindhi, Saraiki, Balochi, and Kashmiri. The dataset combines publicly available sources with manually collected data to address the",
       "primary_use": "Check the language split and sampling method for possible relevance to text processing, speech data.",
       "tasks": [],
@@ -4019,6 +5666,23 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/datasets/tasal9/ZamAi-Pashto-Datasets-V2/blob/0a6398601118980bdbda56c9fcc6e52a47373507/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2025-07-12",
+        "updated": "2026-08-02",
+        "owner": "tasal9",
+        "activities": [
+          "summarization",
+          "text-generation",
+          "feature-extraction"
+        ],
+        "formats": [
+          "csv",
+          "jsonl"
+        ],
+        "added": "2026-07-07",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Dataset on huggingface.co. Tasks — language modeling. License — apache-2.0.",
       "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
@@ -4051,6 +5715,22 @@
       "license": "cc-by-4.0",
       "license_url": "https://huggingface.co/datasets/tasal9/zamai-pashto-voice2voice/blob/19e1bf48dde14bf361f4d39f0bdba5093da67743/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-05-08",
+        "updated": "2026-08-02",
+        "owner": "tasal9",
+        "activities": [
+          "automatic-speech-recognition",
+          "audio-to-audio"
+        ],
+        "formats": [
+          "csv",
+          "wav"
+        ],
+        "added": "2026-07-07",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Dataset on huggingface.co. Tasks — speech recognition. License — cc-by-4.0.",
       "primary_use": "Check the language split and sampling method for speech recognition.",
       "tasks": [
@@ -4080,6 +5760,15 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2026-07-23",
+        "updated": "2026-07-24",
+        "owner": "khuramullah",
+        "library": "static",
+        "added": "2026-08-26",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Candidate project app returned from Hugging Face Spaces Pashto search.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
       "tasks": [],
@@ -4112,6 +5801,20 @@
       "license": "cc-by-sa-4.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/pashto-wikipedia-sft/blob/a126339341ba88d9b85679f569494069cb8dbfb3/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-06-30",
+        "updated": "2026-06-30",
+        "owner": "nassimjp",
+        "activities": [
+          "text-generation"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-08-26",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Dataset on huggingface.co. Tasks — language modeling. License — cc-by-sa-4.0.",
       "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
@@ -4144,6 +5847,23 @@
       "license": "mit",
       "license_url": "https://huggingface.co/datasets/tasal9/ZamAI-Pashto-High-Qualituly-Dataset/blob/ecd0b2dcc32e16bb987509ec02d00e64f37cece0/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2025-07-02",
+        "updated": "2026-08-02",
+        "owner": "tasal9",
+        "activities": [
+          "text-generation",
+          "question-answering",
+          "translation"
+        ],
+        "formats": [
+          "csv",
+          "jsonl"
+        ],
+        "added": "2026-09-05",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Dataset on huggingface.co. Tasks — language modeling, machine translation. License — mit.",
       "primary_use": "Check the language split and sampling method for language modeling, machine translation.",
       "tasks": [
@@ -4177,6 +5897,31 @@
       "license": "mit",
       "license_url": "https://huggingface.co/BuzzASR/pashto/blob/0f96a4421b88eb0ce9dca74c7d6c434665169982/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-09-08",
+        "updated": "2026-09-22",
+        "owner": "BuzzASR",
+        "library": "transformers",
+        "activities": [
+          "automatic-speech-recognition"
+        ],
+        "base_models": [
+          "openai/whisper-large-v3"
+        ],
+        "datasets": [
+          "google/fleurs"
+        ],
+        "metrics": [
+          "cer",
+          "wer"
+        ],
+        "formats": [
+          "safetensors"
+        ],
+        "added": "2026-09-21",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Model on huggingface.co. Tasks — speech recognition. License — mit.",
       "primary_use": "Check the model card and evaluation results for speech recognition.",
       "tasks": [
@@ -4209,6 +5954,24 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/tinyopsec/MiniCPM5-2B-SFT-Pashto-GGUF/blob/bc57fc67b1c0e1de3ea4f4f040bbe2b82acfd69a/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-09-14",
+        "updated": "2026-11-01",
+        "owner": "tinyopsec",
+        "library": "gguf",
+        "activities": [
+          "text-generation"
+        ],
+        "base_models": [
+          "nassimjp/MiniCPM5-2B-SFT-Pashto"
+        ],
+        "formats": [
+          "gguf"
+        ],
+        "added": "2026-09-21",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Model on huggingface.co. Tasks — language modeling. License — apache-2.0.",
       "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
@@ -4241,6 +6004,24 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/nassimjp/MiniCPM5-1B-Pashto/blob/88c7da05ac5231f32fd942aa63f69bee5a99399e/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-09-09",
+        "updated": "2026-09-22",
+        "owner": "nassimjp",
+        "library": "transformers",
+        "activities": [
+          "text-generation"
+        ],
+        "base_models": [
+          "openbmb/MiniCPM5-1B"
+        ],
+        "formats": [
+          "safetensors"
+        ],
+        "added": "2026-09-22",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Model on huggingface.co. Tasks — language modeling. License — apache-2.0.",
       "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
@@ -4275,6 +6056,21 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/mradermacher/LFM2.5-2.6B-Pashto-Zi-b-GGUF/blob/b2695efd75efb6a95f499c74cf7183746e997a15/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-09-22",
+        "updated": "2026-09-22",
+        "owner": "mradermacher",
+        "library": "transformers",
+        "base_models": [
+          "nassimjp/LFM2.5-2.6B-Pashto-Zi-b"
+        ],
+        "formats": [
+          "gguf"
+        ],
+        "added": "2026-09-29",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Model on huggingface.co. Title suggests — language modeling. License — apache-2.0.",
       "primary_use": "Check the model card and evaluation results for possible relevance to language modeling.",
       "tasks": [],
@@ -4306,6 +6102,24 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/nassimjp/LFM2.5-2.6B-Pashto-Zi/blob/b21bf5e1f23406e286042a2dcbf221163338d8d8/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-08-29",
+        "updated": "2026-09-22",
+        "owner": "nassimjp",
+        "library": "transformers",
+        "activities": [
+          "text-generation"
+        ],
+        "base_models": [
+          "LiquidAI/LFM2.5-2.6B"
+        ],
+        "formats": [
+          "safetensors"
+        ],
+        "added": "2026-09-29",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Model on huggingface.co. Tasks — language modeling. License — apache-2.0.",
       "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
@@ -4336,6 +6150,25 @@
       "review_state": "automated_verified",
       "suggested_tasks": [],
       "access_type": "open",
+      "metadata": {
+        "created": "2025-05-24",
+        "updated": "2025-12-10",
+        "owner": "AbdulMoizShah01",
+        "activities": [
+          "automatic-speech-recognition"
+        ],
+        "base_models": [
+          "openai/whisper-medium"
+        ],
+        "formats": [
+          "ipynb",
+          "pt",
+          "py"
+        ],
+        "added": "2026-10-12",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Model on huggingface.co. Tasks — speech recognition.",
       "primary_use": "Check the model card and evaluation results for speech recognition.",
       "tasks": [
@@ -4368,6 +6201,24 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/nassimjp/Da-The-Pashto-Empowerment-GGUF/blob/fc09febe61a41a0f92cf1f543aea2908b88b714a/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-10-13",
+        "updated": "2026-10-13",
+        "owner": "nassimjp",
+        "library": "transformers",
+        "activities": [
+          "text-generation"
+        ],
+        "base_models": [
+          "nassimjp/MiniCPM5-1B-Pashto"
+        ],
+        "formats": [
+          "gguf"
+        ],
+        "added": "2026-10-15",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Model on huggingface.co. Tasks — language modeling. License — apache-2.0.",
       "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
@@ -4400,6 +6251,24 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/nassimjp/MiniCPM5-Pashto-Native-GGUF/blob/0935e5b0876be9d4c1e744a6b21557b9c1a6e0ce/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-10-12",
+        "updated": "2026-10-12",
+        "owner": "nassimjp",
+        "library": "gguf",
+        "activities": [
+          "text-generation"
+        ],
+        "base_models": [
+          "nassimjp/MiniCPM5-2B-SFT-Pashto-Instruct"
+        ],
+        "formats": [
+          "gguf"
+        ],
+        "added": "2026-10-15",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Model on huggingface.co. Tasks — language modeling. License — apache-2.0.",
       "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
@@ -4432,6 +6301,20 @@
       "license": "mit",
       "license_url": "https://huggingface.co/datasets/nassimjp/Persian-Pashto-Cache/blob/55ac36097cf809233aba4cd61199eb23c6aa4c99/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-10-13",
+        "updated": "2026-10-14",
+        "owner": "nassimjp",
+        "activities": [
+          "translation"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-10-15",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Dataset on huggingface.co. Tasks — machine translation. License — mit.",
       "primary_use": "Check the language split and sampling method for machine translation.",
       "tasks": [
@@ -4466,6 +6349,21 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/mradermacher/MiniCPM-V-4.7-1B-Pashto-Base-GGUF/blob/2706e2f9473f6ab681c13f5f4526d9dce3ad983f/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-10-15",
+        "updated": "2026-10-15",
+        "owner": "mradermacher",
+        "library": "transformers",
+        "base_models": [
+          "nassimjp/MiniCPM-V-4.7-1B-Pashto-Base"
+        ],
+        "formats": [
+          "gguf"
+        ],
+        "added": "2026-10-16",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Model on huggingface.co. Title suggests — language modeling. License — apache-2.0.",
       "primary_use": "Check the model card and evaluation results for possible relevance to language modeling.",
       "tasks": [],
@@ -4497,6 +6395,9 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/shafiq112145/pashto-frontier-blindspots/blob/2b375392fa00bf2919f3c9ea191f35054c0d11f0/README.md",
       "access_type": "open",
+      "metadata": {
+        "added": "2026-10-20"
+      },
       "summary": "Model on huggingface.co. License — apache-2.0.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
       "tasks": [],
@@ -4529,6 +6430,18 @@
         "tts"
       ],
       "access_type": "gated",
+      "metadata": {
+        "created": "2024-07-06",
+        "updated": "2024-07-07",
+        "owner": "Cptn-maazff37",
+        "rows": 503,
+        "splits": {
+          "train": 503
+        },
+        "added": "2026-10-31",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Dataset on huggingface.co. Title suggests — speech data, speech synthesis.",
       "primary_use": "Check the language split and sampling method for possible relevance to speech data, speech synthesis.",
       "tasks": [],
@@ -4560,6 +6473,17 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/pashto-psychology-questions/blob/dca920d907cec1a113f5f38ce0c4056f28b5609f/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-10-21",
+        "updated": "2026-10-21",
+        "owner": "nassimjp",
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-10-31",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Dataset on huggingface.co. License — apache-2.0.",
       "primary_use": "Cataloged Pashto resource discovered through the automated intake pipeline.",
       "tasks": [],
@@ -4591,6 +6515,22 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/Pashto-Psychology-Reasoning-Responses/blob/fe97159c60adea420390bf04e003f0ee1922f712/README.md",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-09-25",
+        "updated": "2026-09-26",
+        "owner": "nassimjp",
+        "activities": [
+          "text-generation",
+          "question-answering",
+          "translation"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-10-31",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Dataset on huggingface.co. Tasks — language modeling, machine translation. License — apache-2.0.",
       "primary_use": "Check the language split and sampling method for language modeling, machine translation.",
       "tasks": [
@@ -4621,6 +6561,27 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "created": "2026-10-31",
+        "updated": "2026-12-12",
+        "owner": "devvMuhammad",
+        "activities": [
+          "image-to-text"
+        ],
+        "formats": [
+          "csv",
+          "jsonl",
+          "parquet",
+          "pt",
+          "py",
+          "safetensors",
+          "tsv",
+          "zip"
+        ],
+        "added": "2026-12-26",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Printed Pashto line images for optical character recognition.",
       "primary_use": "Investigate line-level transcription.",
       "tasks": [
@@ -4652,17 +6613,50 @@
       "suggested_tasks": [],
       "license": "cc-by-sa-4.0",
       "license_url": "https://huggingface.co/datasets/Noor-Khan/noor-pashto-corpus-v1.0",
-      "summary": "Noor Khan’s Pashto text corpus, version 1.0.",
-      "primary_use": "Check the language split and sampling method for text processing.",
+      "metadata": {
+        "created": "2026-12-24",
+        "updated": "2026-12-24",
+        "owner": "Noor-Khan",
+        "activities": [
+          "text-generation",
+          "fill-mask"
+        ],
+        "formats": [
+          "parquet",
+          "py"
+        ],
+        "rows": 488956,
+        "splits": {
+          "train": 440062,
+          "validation": 24447,
+          "test": 24447
+        },
+        "added": "2026-12-26",
+        "checked": "2026-12-29",
+        "provider": "hf",
+        "published": "2026",
+        "authors": [
+          "Noorullah Zamindar"
+        ]
+      },
+      "summary": "Noorullah Zamindar combined 488,887 Pashto Wikipedia sentences with 69 from Tatoeba. The build normalized Unicode and removed 14,836 exact duplicates.",
+      "primary_use": "Train or evaluate language models on formal written Pashto. Conversational text is scarce.",
       "tasks": [
-        "nlp"
+        "nlp",
+        "text-generation",
+        "fill-mask"
       ],
       "tags": [
         "pashto",
-        "dataset"
+        "dataset",
+        "corpus",
+        "wikipedia",
+        "tatoeba",
+        "parquet",
+        "deduplication"
       ],
-      "evidence_text": "Matched by Pashto keyword in Hugging Face search results.",
-      "evidence_url": "https://huggingface.co/datasets/Noor-Khan/noor-pashto-corpus-v1.0",
+      "evidence_text": "The publisher reports 488,956 Pashto sentences and 12,753,659 words across training, validation and test splits.",
+      "evidence_url": "https://huggingface.co/datasets/Noor-Khan/noor-pashto-corpus-v1.0/blob/main/stats.json",
       "markers": [
         "pashto"
       ],
@@ -4681,6 +6675,21 @@
       "status": "verified",
       "review_state": "automated_verified",
       "suggested_tasks": [],
+      "metadata": {
+        "published": "2026-12-18",
+        "updated": "2026-12-17",
+        "authors": [
+          "PATEL, KEYUR SHAILESHKUMAR"
+        ],
+        "version": "v0.1.0",
+        "formats": [
+          "zip"
+        ],
+        "doi": "10.5281/zenodo.25362564",
+        "added": "2026-12-26",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
       "summary": "Offline lessons in multiple languages including Pashto.",
       "primary_use": "Explore multilingual educational materials.",
       "tasks": [
@@ -4714,6 +6723,18 @@
       "license": "cc-by-4.0",
       "license_url": "https://zenodo.org/records/25469680",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-11-30",
+        "updated": "2026-12-21",
+        "owner": "Aziz0346",
+        "formats": [
+          "csv",
+          "jsonl"
+        ],
+        "added": "2026-12-02",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "A 1,000-word sample with romanization, English and Urdu glosses and parts of speech. Attribution required.",
       "primary_use": "Study vocabulary or test dictionary tools.",
       "tasks": [
@@ -4752,6 +6773,9 @@
       "license_url": "https://pushtodictionary.com/",
       "dialect": "Kandahari / Peshawari",
       "access_type": "restricted",
+      "metadata": {
+        "added": "2026-12-02"
+      },
       "summary": "Pashto headwords with English and Urdu glosses, inflections and pronunciation. Free to search. Bulk use requires permission.",
       "primary_use": "Look up words and compare pronunciations.",
       "tasks": [
@@ -4788,6 +6812,26 @@
       "license": "mit",
       "license_url": "https://github.com/Jawadnoori1718/PashtoBench",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-07-10",
+        "updated": "2026-08-03",
+        "owner": "Jawadnoori1718",
+        "programming": "Python",
+        "topics": [
+          "ai-safety",
+          "benchmark",
+          "llm",
+          "llm-evaluation",
+          "low-resource-languages",
+          "multilingual",
+          "nlp",
+          "pashto"
+        ],
+        "archived": false,
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "github"
+      },
       "summary": "Community benchmark for evaluating the capabilities and safety of AI models in Pashto.",
       "primary_use": "Explore native-authored Pashto evaluation tasks.",
       "tasks": [
@@ -4820,6 +6864,22 @@
       "license": "mit",
       "license_url": "https://github.com/Sabtain-Dev/STT-Whisper-Pashto",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-05-22",
+        "updated": "2026-11-21",
+        "owner": "Sabtain-Dev",
+        "programming": "Jupyter Notebook",
+        "topics": [
+          "finetune",
+          "pashto",
+          "speechtotext",
+          "whisper"
+        ],
+        "archived": false,
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "github"
+      },
       "summary": "Pashto speech-to-text project with a Whisper fine-tuning workflow.",
       "primary_use": "Explore training a Pashto speech recognizer.",
       "tasks": [
@@ -4852,6 +6912,20 @@
       "license": "cc-by-sa-4.0",
       "license_url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-pashto",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-10-15",
+        "updated": "2026-12-20",
+        "owner": "ffatty",
+        "activities": [
+          "text-generation"
+        ],
+        "formats": [
+          "parquet"
+        ],
+        "added": "2026-12-26",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
@@ -4884,6 +6958,21 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/aya-stf-pashto",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-12-10",
+        "updated": "2026-12-10",
+        "owner": "nassimjp",
+        "activities": [
+          "question-answering",
+          "text-generation"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-12-26",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
@@ -4916,6 +7005,20 @@
       "license": "cc-by-4.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/classic-pashto-reasoning-jokes",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-12-11",
+        "updated": "2026-12-12",
+        "owner": "nassimjp",
+        "activities": [
+          "text-generation"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-12-26",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
@@ -4948,6 +7051,25 @@
       "license": "cc0-1.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/common-voice-27-pashto-text",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-11-28",
+        "updated": "2026-11-28",
+        "owner": "nassimjp",
+        "activities": [
+          "text-generation",
+          "fill-mask"
+        ],
+        "formats": [
+          "parquet"
+        ],
+        "rows": 1929946,
+        "splits": {
+          "train": 1929946
+        },
+        "added": "2026-12-26",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for speech data.",
       "tasks": [
@@ -4980,6 +7102,21 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/fible-pashto-reasoning",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-12-22",
+        "updated": "2026-12-23",
+        "owner": "nassimjp",
+        "activities": [
+          "text-generation",
+          "question-answering"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-12-26",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
@@ -5012,6 +7149,20 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/pashto-chat-9k",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-11-20",
+        "updated": "2026-11-20",
+        "owner": "nassimjp",
+        "activities": [
+          "text-generation"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-12-26",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
@@ -5044,6 +7195,20 @@
       "license": "cc-by-sa-4.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/pashto-ethics-based-reasoning",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-11-05",
+        "updated": "2026-11-05",
+        "owner": "nassimjp",
+        "activities": [
+          "text-generation"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-12-26",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
@@ -5076,6 +7241,24 @@
       "license": "cc-by-4.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/pashto-humor-stf",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-11-13",
+        "updated": "2026-11-13",
+        "owner": "nassimjp",
+        "activities": [
+          "text-generation"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "rows": 1000,
+        "splits": {
+          "train": 1000
+        },
+        "added": "2026-12-26",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
@@ -5108,6 +7291,21 @@
       "license": "cc-by-4.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/PashtoAiQamus-Q",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-11-06",
+        "updated": "2026-11-23",
+        "owner": "nassimjp",
+        "activities": [
+          "text-generation",
+          "question-answering"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-12-26",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
@@ -5140,6 +7338,21 @@
       "license": "cc-by-4.0",
       "license_url": "https://huggingface.co/datasets/PLDA-Pashto/pashto-clean-sentences-v1",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-12-22",
+        "updated": "2026-12-23",
+        "owner": "PLDA-Pashto",
+        "activities": [
+          "text-generation",
+          "text-classification"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-12-26",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for language modeling, text processing.",
       "tasks": [
@@ -5173,6 +7386,20 @@
       "license": "cc-by-4.0",
       "license_url": "https://huggingface.co/ihanif/pashto-kenlm-5gram",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-04-24",
+        "updated": "2026-12-24",
+        "owner": "ihanif",
+        "datasets": [
+          "ihanif/pashto-corpus"
+        ],
+        "metrics": [
+          "perplexity"
+        ],
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the model card and evaluation results for text processing.",
       "tasks": [
@@ -5205,6 +7432,20 @@
       "license": "cc-by-4.0",
       "license_url": "https://huggingface.co/ihanif/pashto-tokenizer",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-04-24",
+        "updated": "2026-12-24",
+        "owner": "ihanif",
+        "datasets": [
+          "ihanif/pashto-corpus"
+        ],
+        "formats": [
+          "model"
+        ],
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check installation and supported inputs for text processing.",
       "tasks": [
@@ -5237,6 +7478,16 @@
       "license": "cc-by-4.0",
       "license_url": "https://www.kaggle.com/datasets/junaidaslam00/pakistan-roman-pashto-transliteration",
       "access_type": "open",
+      "metadata": {
+        "updated": "2026-12-09",
+        "owner": "junaidaslam00",
+        "authors": [
+          "Junaid Aslam"
+        ],
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "kaggle"
+      },
       "summary": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
       "primary_use": "Check the language split and sampling method for text processing.",
       "tasks": [
@@ -5269,6 +7520,16 @@
       "license": "cc-by-sa-4.0",
       "license_url": "https://www.kaggle.com/datasets/karimnaimy/pashto-common-voice-26-0-preprocessed",
       "access_type": "open",
+      "metadata": {
+        "updated": "2026-07-11",
+        "owner": "karimnaimy",
+        "authors": [
+          "Karim Naimy"
+        ],
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "kaggle"
+      },
       "summary": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
       "primary_use": "Check the language split and sampling method for speech data.",
       "tasks": [
@@ -5301,6 +7562,16 @@
       "license": "cc-by-sa-4.0",
       "license_url": "https://www.kaggle.com/datasets/karimnaimy/pashto-common-voice-26-0-preprocessed-subset",
       "access_type": "open",
+      "metadata": {
+        "updated": "2026-07-11",
+        "owner": "karimnaimy",
+        "authors": [
+          "Karim Naimy"
+        ],
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "kaggle"
+      },
       "summary": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
       "primary_use": "Check the language split and sampling method for speech data.",
       "tasks": [
@@ -5333,6 +7604,22 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/datasets/tasal9/ZamAI-Pashto-Mega-Dataset",
       "access_type": "open",
+      "metadata": {
+        "created": "2025-08-10",
+        "updated": "2026-12-14",
+        "owner": "tasal9",
+        "activities": [
+          "text-generation",
+          "summarization",
+          "question-answering"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
@@ -5365,6 +7652,33 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/Cptn-maazff37/whisper-small-Pashto__",
       "access_type": "open",
+      "metadata": {
+        "created": "2024-07-15",
+        "updated": "2026-12-20",
+        "owner": "Cptn-maazff37",
+        "library": "transformers",
+        "activities": [
+          "automatic-speech-recognition"
+        ],
+        "base_models": [
+          "openai/whisper-small"
+        ],
+        "datasets": [
+          "Cptn-maazff37/pushto-speech-to-text-dataset___"
+        ],
+        "metrics": [
+          "wer"
+        ],
+        "formats": [
+          "bin",
+          "ipynb",
+          "safetensors",
+          "wav"
+        ],
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the model card and evaluation results for speech recognition.",
       "tasks": [
@@ -5397,6 +7711,29 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/mibarhim/whisper-small-pashto",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-10-28",
+        "updated": "2026-10-30",
+        "owner": "mibarhim",
+        "library": "transformers",
+        "activities": [
+          "automatic-speech-recognition"
+        ],
+        "base_models": [
+          "openai/whisper-small"
+        ],
+        "metrics": [
+          "wer"
+        ],
+        "formats": [
+          "bin",
+          "pt",
+          "safetensors"
+        ],
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the model card and evaluation results for speech recognition.",
       "tasks": [
@@ -5429,6 +7766,20 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/nassimjp/MiniCPM-V-4.7-1B-Pashto-Base-GGUF",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-10-15",
+        "updated": "2026-10-15",
+        "owner": "nassimjp",
+        "base_models": [
+          "nassimjp/MiniCPM-V-4.7-1B-Pashto-Base"
+        ],
+        "formats": [
+          "gguf"
+        ],
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
@@ -5461,6 +7812,20 @@
       "license": "mit",
       "license_url": "https://huggingface.co/datasets/Ahmadsajid2026/pashto-engineering-dictionary",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-11-23",
+        "updated": "2026-11-23",
+        "owner": "Ahmadsajid2026",
+        "activities": [
+          "translation"
+        ],
+        "formats": [
+          "csv"
+        ],
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for dictionary lookup.",
       "tasks": [
@@ -5493,6 +7858,21 @@
       "license": "cc-by-4.0",
       "license_url": "https://huggingface.co/datasets/junaid008/pak_pashto_roman",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-12-09",
+        "updated": "2026-12-09",
+        "owner": "junaid008",
+        "activities": [
+          "translation"
+        ],
+        "formats": [
+          "csv",
+          "parquet"
+        ],
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for machine translation.",
       "tasks": [
@@ -5525,6 +7905,26 @@
       "license": "cc-by-4.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/pashto-english-translation-showcase",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-05-23",
+        "updated": "2026-12-05",
+        "owner": "nassimjp",
+        "activities": [
+          "translation",
+          "text-generation"
+        ],
+        "formats": [
+          "parquet"
+        ],
+        "rows": 119073,
+        "splits": {
+          "train": 116449,
+          "test": 2624
+        },
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for translation.",
       "tasks": [
@@ -5557,6 +7957,21 @@
       "license": "cc-by-4.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/Pashto-Legal-Context-2K-Raw-Data",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-11-26",
+        "updated": "2026-11-26",
+        "owner": "nassimjp",
+        "activities": [
+          "text-generation",
+          "question-answering"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
@@ -5589,6 +8004,21 @@
       "license": "cc-by-4.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/pashto-nepali-sft-4ways",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-12-12",
+        "updated": "2026-12-13",
+        "owner": "nassimjp",
+        "activities": [
+          "translation",
+          "text-generation"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for language modeling, machine translation.",
       "tasks": [
@@ -5622,6 +8052,20 @@
       "license": "cc-by-4.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/pashto-thai-parallel-corpus",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-11-28",
+        "updated": "2026-11-28",
+        "owner": "nassimjp",
+        "activities": [
+          "translation"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for text processing.",
       "tasks": [
@@ -5654,6 +8098,20 @@
       "license": "cc-by-4.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/spanish-pashto-parallel-reverse-corpus",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-11-28",
+        "updated": "2026-11-28",
+        "owner": "nassimjp",
+        "activities": [
+          "translation"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for text processing.",
       "tasks": [
@@ -5686,6 +8144,20 @@
       "license": "cc-by-4.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/turkish-pashto-parallel-corpus",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-11-20",
+        "updated": "2026-11-20",
+        "owner": "nassimjp",
+        "activities": [
+          "translation"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for text processing.",
       "tasks": [
@@ -5718,6 +8190,24 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/muumair11/Qehwa-Pashto-LLM-Q4_K_M-GGUF",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-12-25",
+        "updated": "2026-12-25",
+        "owner": "muumair11",
+        "library": "gguf",
+        "activities": [
+          "text-generation"
+        ],
+        "base_models": [
+          "junaid008/qehwa-pashto-llm"
+        ],
+        "formats": [
+          "gguf"
+        ],
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the model card and evaluation results for language modeling.",
       "tasks": [
@@ -5750,6 +8240,20 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/Friendly-Pashto-AI-Assistant-Reasoning-Dataset",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-10-06",
+        "updated": "2026-10-08",
+        "owner": "nassimjp",
+        "activities": [
+          "text-generation"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-12-28",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
@@ -5782,6 +8286,21 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/garzanda-abi-pashto-reasoning",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-12-27",
+        "updated": "2026-12-28",
+        "owner": "nassimjp",
+        "activities": [
+          "text-generation",
+          "question-answering"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-12-28",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [
@@ -5814,6 +8333,21 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/pashto-ai-gemma4-pollution-benchmark",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-10-10",
+        "updated": "2026-10-10",
+        "owner": "nassimjp",
+        "activities": [
+          "text-generation",
+          "text-classification"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-12-28",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for benchmarking.",
       "tasks": [
@@ -5846,6 +8380,21 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/pashto-reasoning-plus",
       "access_type": "open",
+      "metadata": {
+        "created": "2026-10-09",
+        "updated": "2026-10-09",
+        "owner": "nassimjp",
+        "activities": [
+          "question-answering",
+          "text-generation"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-12-28",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
       "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
       "primary_use": "Check the language split and sampling method for language modeling.",
       "tasks": [

@@ -74,6 +74,7 @@ jobs:
         run: |
           python scripts/sync_resources.py --limit 20 --output daily-feed.json
           python -m scripts.daily_catalog --scheduled
+          python -m scripts.publisher_metadata
           jq -e '.sources | length > 0' daily-feed.json
           jq '{feed_date, decisions, errors, fallbacks}' docs/health.json >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
@@ -96,12 +97,12 @@ jobs:
           python -m pytest -q
           node --check docs/health.js && node --check docs/hub.js
           node --test tests/test_search.cjs
-          if git diff --quiet -- resources/catalog/resources.json docs/health.json; then
+          if git diff --quiet -- resources/catalog/resources.json resources/catalog/publisher_metadata.json docs/health.json; then
             echo "No eligible additions." >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
           python -m scripts.check_publication
-          git add docs/health.json resources/catalog/resources.json resources/README.md \
+          git add docs/health.json resources/catalog/publisher_metadata.json resources/catalog/resources.json resources/README.md \
             resources/{datasets,models,benchmarks,tools,papers,projects,codes}/README.md \
             docs/{search,papers}/resources.json
           git diff --cached --check

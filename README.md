@@ -130,6 +130,13 @@ python -m pytest -q
 
 </details>
 
+## Find resources by date and purpose
+
+Dates appear beneath the title in both grid and list views. Filter by publication or repository creation year, then sort by newest or oldest. An update or a recent catalog addition does not change a resource’s place in that order.
+
+- [Explore Parquet files](https://musawer1214.github.io/pashto-language-resources/search/?format=parquet) or [find the Noor corpus by author and source](https://musawer1214.github.io/pashto-language-resources/search/?q=Noorullah%20Wikipedia).
+- [Browse recent papers](https://musawer1214.github.io/pashto-language-resources/papers/?sort=newest) and search by author, venue or DOI.
+
 ## How Updates Work
 
 [Catalog health](https://musawer1214.github.io/pashto-language-resources/#health) · [Decision report](docs/health.json) · [Filtering policy](docs/resource_automation.md)

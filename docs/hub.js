@@ -18,6 +18,7 @@ let lang = Object.hasOwn(languages, requested) ? requested : "en";
 const t = (en, pa) => lang === "ps" ? pa : lang === "ur" ? urdu[en] ?? en : en;
 if (params.has("lang")) write("hub-lang",lang);
 const labels = {
+  "text-generation":["Text generation","د متن تولید"],"fill-mask":["Masked word prediction","د پټې کلمې اټکل"],
   linguistics:["Linguistics","ژبپوهنه"],speech:["Speech","وینا"],typography:["Typography","لیکبڼې"],
   recognition:["Handwriting","لاسلیکلي متنونه"],
   dataset:["Dataset","د معلوماتو ټولګه"], model:["Model","ماډل"], paper:["Paper","مقاله"],
@@ -35,7 +36,7 @@ const labels = {
 };
 const publishers = {huggingface:"Hugging Face",github:"GitHub",gitlab:"GitLab",datacite:"DataCite",
   kaggle:"Kaggle",arxiv:"arXiv",openalex:"OpenAlex",crossref:"Crossref",zenodo:"Zenodo",dataverse:"Dataverse"};
-const label = key => labels[key] ? t(...labels[key]) : publishers[key] || key;
+const label = key => Object.hasOwn(labels,key) ? t(...labels[key]) : Object.hasOwn(publishers,key) ? publishers[key] : key;
 const tasks = r => [...r.tasks,...(r.suggested_tasks || [])];
 const link = (url, title) => `<a href="${esc(url)}">${esc(title)} ↗</a>`;
 const change = (key,value) => value ? params.set(key,value) : params.delete(key);
@@ -105,6 +106,65 @@ function scores() {
   ${ranked.map(r=>`<tr><td><bdi>${esc(r.model)}</bdi><div class="bar" style="width:${100*r[metric]/max}%"></div></td><td class="${metric==="wer"?"metric":""}">${r.wer}%</td><td class="${metric==="cer"?"metric":""}">${r.cer}%</td></tr>`).join("")}</tbody></table>
   <p>${link(study.url,t("Original study · Table 4","اصلي څېړنه · څلورم جدول"))} · <a href="comparisons.json" download>JSON ↓</a></p>`;
 }
+const metaLabels = {
+  published: ["Published","خپور شوی","اشاعت"], created: ["Created","جوړ شوی","تخلیق"],
+  updated: ["Updated","تازه شوی","تازہ کاری"], added: ["Added to hub","لړلیک ته ورزیات شوی","فہرست میں شامل"],
+  unknown: ["Date unavailable","نېټه نشته","تاریخ دستیاب نہیں"],
+  checked: ["Metadata checked","معلومات کتل شوي","معلومات کی جانچ"],
+  authors: ["Authors","لیکوالان","مصنفین"], owner: ["Account","حساب","اکاؤنٹ"],
+  venue: ["Publication","خپرونه","اشاعتی ذریعہ"], doi: ["DOI","DOI","DOI"],
+  rows: ["Rows","کتارونه","قطاریں"], splits: ["Splits","برخې","تقسیم"],
+  programming: ["Programming language","د پروګرام لیکلو ژبه","پروگرامنگ زبان"],
+  formats: ["File types","د دوتنو ډولونه","فائل کی اقسام"], library: ["Framework","چوکاټ","فریم ورک"],
+  version: ["Version","نسخه","نسخہ"], datasets: ["Datasets used","کارول شوې ټولګې","استعمال شدہ ڈیٹا سیٹ"],
+  activities: ["Publisher tasks","د خپروونکي دندې","ناشر کے درج کردہ کام"],
+  base_models: ["Base models","بنسټیز ماډلونه","بنیادی ماڈل"], metrics: ["Metrics","معیارونه","پیمانے"],
+  topics: ["Topics","موضوعات","موضوعات"], provider: ["Metadata source","د معلوماتو سرچینه","معلومات کا ماخذ"],
+  year: ["All years","ټول کلونه","تمام سال"], newest: ["Newest first","لومړی نوي","تازہ ترین پہلے"],
+  oldest: ["Oldest first","لومړی زاړه","قدیم ترین پہلے"], format: ["All file types","ټول ډولونه","تمام فائل اقسام"],
+  archived: ["Archived","خوندي شوې زېرمه","آرکائیو شدہ"], noDate: ["Undated","بې نېټې","بغیر تاریخ"],
+  activity: ["Publisher tasks","د خپروونکي دندې","ناشر کے درج کردہ کام"]
+};
+function ml(key) { return metaLabels[key][{en:0,ps:1,ur:2}[lang]]; }
+function displayDate(raw) {
+  if (!raw || raw.length===4) return raw;
+  const parts=raw.split("-").map(Number);
+  return new Intl.DateTimeFormat(lang,{year:"numeric",month:"short",day:parts.length===3?"numeric":undefined,
+    timeZone:"UTC",calendar:"gregory"}).format(new Date(Date.UTC(parts[0],parts[1]-1,parts[2]||1)));
+}
+function cardInfo(m={}) {
+  const first=m.published?"published":m.created?"created":"";
+  const dates=first?[first]:[];
+  if(m.created && first==="published") dates.push("created");
+  if(m.updated && !dates.some(k=>m[k]===m.updated)) dates.push("updated");
+  if(!dates.length && m.added) dates.push("added");
+  const dateText=dates.map(k=>ml(k)+' <time datetime="'+esc(m[k])+'">'+esc(displayDate(m[k]))+'</time>');
+  if(!first && !m.updated) dateText.unshift(ml("unknown"));
+  const byline=m.authors?.length?m.authors.slice(0,2).join(", ")+(m.authors.length>2?" …":""):m.owner;
+  const line=[byline,m.venue || m.programming || m.library,
+    m.rows!=null?m.rows.toLocaleString(lang)+" "+ml("rows").toLowerCase():null,m.formats?.slice(0,3).join(" · "),
+    m.archived?ml("archived"):null].filter(Boolean);
+  return '<div class="record-date">'+dateText.join(" · ")+'</div>'+
+    (line.length?'<div class="record-facts">'+line.map(v=>"<bdi>"+esc(v)+"</bdi>").join(" · ")+"</div>":"");
+}
+function metadataFields(m={}) {
+  const source={hf:"Hugging Face",s2:"Semantic Scholar",github:"GitHub",arxiv:"arXiv",openalex:"OpenAlex",
+    datacite:"DataCite",crossref:"Crossref",zenodo:"Zenodo",figshare:"Figshare",kaggle:"Kaggle",halle:"Halle"};
+  return ["published","created","updated","authors","owner","venue","doi","activities","programming","library",
+    "version","rows","splits","formats","base_models","datasets","metrics","topics","provider","checked","added"]
+    .map(k=>{
+      let value=m[k];
+      if(value!=null) {
+        if(["published","created","updated","checked","added"].includes(k)) value=displayDate(value);
+        if(k==="rows") value=value.toLocaleString(lang);
+        if(k==="splits") value=Object.entries(value).map(([name,n])=>name+" "+n.toLocaleString(lang)).join(" · ");
+        if(k==="provider") value=source[value] || value;
+        if(Array.isArray(value)) value=value.join(", ");
+      }
+      return [ml(k),value];
+    });
+}
+
 function catalog() {
   const filters = {
     category:[t("All categories","ټول ډولونه"),data.map(r=>r.category)],
@@ -112,13 +172,18 @@ function catalog() {
     source:[t("All sources","ټولې سرچینې"),data.map(r=>r.source)],
     license:[t("All licenses","ټول جوازونه"),data.map(r=>r.license || "Unknown")],
     mode:[t("All records","ټول توکي"),["saved","verified","automated_verified","missing"]],
-    sort:[t("Default order","اصلي ترتیب"),["title","reverse"]]
+    year:[ml("year"),data.map(r=>primaryDate(r.metadata).slice(0,4)||"noDate")],
+    ...(!papers?{
+      format:[ml("format"),data.flatMap(r=>r.metadata?.formats||[])],
+      activity:[ml("activity"),data.flatMap(r=>r.metadata?.activities||[])]
+    }:{}),
+    sort:[t("Default order","اصلي ترتیب"),["newest","oldest","title","reverse"]]
   };
-  const names={saved:t("Saved","خوندي شوي"),verified:t("Standard","عادي"),automated_verified:t("Automated","اتومات"),missing:t("Missing tasks","بې دندې"),title:t("Title A–Z","سرلیک الفبايي"),reverse:t("Title Z–A","سرلیک سرچپه")};
+  const names={newest:ml("newest"),oldest:ml("oldest"),noDate:ml("noDate"),saved:t("Saved","خوندي شوي"),verified:t("Standard","عادي"),automated_verified:t("Automated","اتومات"),missing:t("Missing tasks","بې دندې"),title:t("Title A–Z","سرلیک الفبايي"),reverse:t("Title Z–A","سرلیک سرچپه")};
   return `<section class="hero compact"><h1>${papers?t("Research papers","څېړنیزې مقالې"):t("Explore resources","سرچینې ولټوئ")}</h1>
   ${searchBox()}</section>
   <div class="filters">${Object.entries(filters).map(([k,[name,values]])=>`<select id="${k}" aria-label="${name}"><option value="">${name}</option>
-    ${[...new Set(values)].sort().map(v=>`<option value="${esc(v)}" ${params.get(k)===v?"selected":""}>${esc(names[v] || label(v))}</option>`).join("")}</select>`).join("")}</div>
+    ${[...new Set(values)].sort((a,b)=>k==="year"?(a==="noDate"?1:b==="noDate"?-1:b.localeCompare(a)):a.localeCompare(b)).map(v=>`<option value="${esc(v)}" ${params.get(k)===v?"selected":""}>${esc(Object.hasOwn(names,v)?names[v]:label(v))}</option>`).join("")}</select>`).join("")}</div>
   <div class="choices"><strong id="count" role="status"></strong>
   <button id="clear">${t("Reset","پاکول")}</button><button id="copy">${t("Copy link","تړونی کاپي کړئ")}</button>
   <button id="view">${t("List / grid","لړلیک / جال")}</button><a href="resources.json" download>JSON ↓</a></div>
@@ -133,17 +198,21 @@ function summary(r) {
   return esc(r.summary);
 }
 function results() {
-  const v=k=>$(k).value;
+  const v=k=>$(k)?.value || "";
   const mode=v("mode");
   const list=data.filter(r=>
+    (!v("year") || (primaryDate(r.metadata).slice(0,4)||"noDate")===v("year")) &&
+    (!v("format") || r.metadata?.formats?.includes(v("format"))) &&
+    (!v("activity") || r.metadata?.activities?.includes(v("activity"))) &&
     (!v("category") || r.category===v("category")) &&
     (!v("task") || tasks(r).includes(v("task"))) &&
     (!v("source") || r.source===v("source")) &&
     (!v("license") || (r.license || "Unknown")===v("license")) &&
     (!mode || (mode==="saved" ? saved.has(r.id) : mode==="missing" ? !r.tasks.length : mode===r.review_state)) &&
-    catalogMatch([r.id,r.title,r.summary,r.source,r.category,label(r.category),r.primary_use,r.evidence_text,r.dialect,r.domain,r.license,...r.tags,...r.markers,...tasks(r),...tasks(r).map(label)].join(" "), v("q"))
+    catalogMatch([searchableMetadata(r.metadata),r.id,r.title,r.summary,r.source,r.category,label(r.category),r.primary_use,r.evidence_text,r.dialect,r.domain,r.license,...r.tags,...r.markers,...tasks(r),...tasks(r).map(label)].join(" "), v("q"))
   );
-  if(v("sort")) list.sort((a,b)=>(v("sort")==="reverse"?-1:1)*a.title.localeCompare(b.title));
+  if(["newest","oldest"].includes(v("sort"))) list.sort((a,b)=>compareDates(a,b,v("sort")==="newest"));
+  else if(v("sort")) list.sort((a,b)=>(v("sort")==="reverse"?-1:1)*a.title.localeCompare(b.title));
   else list.sort((a,b)=>Number(b.review_state==="verified")-Number(a.review_state==="verified"));
   $("count").textContent=list.length+" / "+data.length+" "+t("results","پایلې");
   $("more").hidden=list.length<=limit;
@@ -151,7 +220,8 @@ function results() {
   $("results").innerHTML=list.slice(0,limit).map(r=>`<article class="resource-card">
     <div class="line"><span class="tag">${label(r.category)}</span>
     <button data-save="${esc(r.id)}" aria-pressed="${saved.has(r.id)}">${saved.has(r.id)?t("★ Saved","★ خوندي شو"):t("☆ Save","☆ خوندي کړئ")}</button></div>
-    <h2 dir="auto"><a href="?id=${encodeURIComponent(r.id)}" data-id="${esc(r.id)}">${esc(r.title)}</a></h2>
+    <div class="record-heading"><h2 dir="auto"><a href="?id=${encodeURIComponent(r.id)}" data-id="${esc(r.id)}">${esc(r.title)}</a></h2>
+    ${cardInfo(r.metadata)}</div>
     ${summary(r)?`<p dir="auto">${summary(r)}</p>`:""}
     <div class="tags">${r.suggested_tasks?.length?t("Suggested · ","وړاندیز · "):""}${tasks(r).map(k=>`<a href="?task=${encodeURIComponent(k)}">${esc(label(k))}</a>`).join(" ")}</div>
     <small>${esc(label(r.source))} · ${esc(label(r.license || "Unknown"))} · ${r.review_state==="verified"?t("Standard","عادي"):t("Automated","اتومات")}</small>
@@ -165,6 +235,7 @@ function detail(id) {
   if (!r) d.innerHTML+=`<h2 id="detail-title">${t("Record unavailable","توکی نشته")}</h2>`;
   else {
     const fields=[
+      ...metadataFields(r.metadata),
       [t("ID","پېژند"),r.id],[t("Original description","اصلي تشریح"),!summary(r)?r.summary:null],[t("Category","ډول"),label(r.category)],
       [t("Assigned tasks","ټاکلې دندې"),r.tasks.map(label).join(", ")],
       [t("Suggested","وړاندیز"),r.suggested_tasks?.map(label).join(", ")],
@@ -190,7 +261,7 @@ async function copy(event) {
   catch { window.prompt(t("Copy this address","دا پته کاپي کړئ"),location.href); }
 }
 function refresh() {
-  for(const key of ["q","category","task","source","license","mode","sort"]) change(key,$(key).value);
+  for(const key of ["q","category","task","source","license","mode","sort","year","format","activity"]) change(key,$(key)?.value);
   sync(); limit=24; results();
 }
 function bind() {

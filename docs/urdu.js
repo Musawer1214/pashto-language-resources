@@ -1,4 +1,6 @@
 const urdu = {
+  "Text generation": "متن کی تخلیق",
+  "Masked word prediction": "چھپے ہوئے لفظ کی پیش گوئی",
   "Campus guide": "جامعات کے لیے رہنما",
   "How records are checked": "اندراجات کی جانچ کیسے ہوتی ہے؟",
   "Catalog health": "فہرست کی حالت",

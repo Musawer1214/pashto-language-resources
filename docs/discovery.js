@@ -26,3 +26,21 @@ function catalogMatch(text, query) {
   }
   return terms.split(" ").every(t => normalized.includes(t));
 }
+
+// Publication and repository creation are comparable for browsing. Keep edits and intake separate.
+function primaryDate(metadata = {}) {
+  return metadata.published || metadata.created || "";
+}
+
+function compareDates(a, b, newest) {
+  const left = primaryDate(a.metadata), right = primaryDate(b.metadata);
+  if (!left || !right) return Number(Boolean(right)) - Number(Boolean(left));
+  return (newest ? -1 : 1) * left.localeCompare(right);
+}
+
+function searchableMetadata(m = {}) {
+  const values = [m.published, m.created, m.updated, m.owner, m.venue, m.doi, m.library,
+    m.programming, m.version, m.rows, m.authors, m.activities, m.metrics, m.base_models,
+    m.datasets, m.topics, m.formats, Object.keys(m.splits || {})].flat().join(" ");
+  return values + " " + values.replace(/[-_/]/g, " ");
+}

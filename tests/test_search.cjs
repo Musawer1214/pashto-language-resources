@@ -31,3 +31,15 @@ test("technical aliases preserve distinct letters and match whole abbreviations"
   assert.ok(!catalogMatch("prompt", "ژباړه"));
   assert.ok(!catalogMatch("ګل", "گل"));
 });
+
+test("dates keep missing records last and separate edits from publication", () => {
+  const {compareDates,searchableMetadata} = vm.runInNewContext(
+    fs.readFileSync("docs/discovery.js","utf8")+"\n({compareDates,searchableMetadata})"
+  );
+  const rows = [{metadata:{updated:"2026-01-01"}},{metadata:{created:"2024-05-01"}},
+    {metadata:{published:"2001",updated:"2025-03-01"}}];
+  assert.deepEqual(rows.slice().sort((a,b)=>compareDates(a,b,true)),[rows[1],rows[2],rows[0]]);
+  assert.deepEqual(rows.slice().sort((a,b)=>compareDates(a,b,false)),[rows[2],rows[1],rows[0]]);
+  assert.ok(catalogMatch(searchableMetadata({authors:["Noorullah Zamindar"],activities:["fill-mask"],
+    formats:["parquet"]}),"Zamindar fill mask parquet"));
+});
