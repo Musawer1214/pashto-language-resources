@@ -1,6 +1,6 @@
 {
   "generated_on": "2026-12-29T00:00:00Z",
-  "count": 186,
+  "count": 187,
   "resources": [
     {
       "id": "paper-s2-psocr-lmm-pashto",
@@ -7717,12 +7717,16 @@
       "review_state": "automated_verified",
       "suggested_tasks": [],
       "metadata": {
-        "added": "2026-12-27",
-        "published": "2026",
+        "doi": "10.64394/10.64394/njll.v3i1.82",
+        "published": "2026-09-22",
         "authors": [
-          "Rashidi",
-          "Rasulzoy"
-        ]
+          "JamshedKhan Rashidi",
+          "Barakatullah Rasulzoy"
+        ],
+        "venue": "National Journal of Language and Literature",
+        "added": "2026-12-27",
+        "checked": "2026-12-29",
+        "provider": "crossref"
       },
       "summary": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
       "primary_use": "Consult the paper and its references for literature.",
@@ -7939,6 +7943,54 @@
       ],
       "evidence_text": "DOI, title and Pashto abstract confirmed in Crossref metadata.",
       "evidence_url": "https://doi.org/10.17762/jidmis.v3.6068",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-datacite-paper-a-grammar-driven-rule-based-stemmer-for-pashto",
+      "title": "A Grammar-Driven Rule-Based Stemmer for Pashto",
+      "url": "https://doi.org/10.5281/zenodo.25734824",
+      "category": "paper",
+      "source": "datacite",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc-by-4.0",
+      "license_url": "https://zenodo.org/records/25734824",
+      "access_type": "open",
+      "metadata": {
+        "published": "2026-12-29",
+        "updated": "2026-12-29",
+        "authors": [
+          "Ibrahim Khail, Khairullah"
+        ],
+        "version": "v1",
+        "formats": [
+          "pdf"
+        ],
+        "doi": "10.5281/zenodo.25734824",
+        "added": "2026-12-29",
+        "checked": "2026-12-29",
+        "provider": "zenodo"
+      },
+      "summary": "Pashto title and description with matching files on Zenodo.",
+      "primary_use": "Consult the paper and its references for text processing, linguistics.",
+      "tasks": [
+        "nlp",
+        "linguistics"
+      ],
+      "tags": [
+        "pashto",
+        "paper"
+      ],
+      "evidence_text": "Pashto title and description with matching files on Zenodo.",
+      "evidence_url": "https://zenodo.org/records/25734824",
       "markers": [
         "pashto"
       ],

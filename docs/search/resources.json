@@ -1,6 +1,6 @@
 {
   "generated_on": "2026-12-29T00:00:00Z",
-  "count": 183,
+  "count": 184,
   "resources": [
     {
       "id": "dataset-google-fleurs",
@@ -8406,6 +8406,53 @@
       ],
       "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
       "evidence_url": "https://huggingface.co/datasets/nassimjp/pashto-reasoning-plus",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-hf-dataset-ihanif-pashto-corpus",
+      "title": "ihanif/pashto-corpus",
+      "url": "https://huggingface.co/datasets/ihanif/pashto-corpus",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc-by-4.0",
+      "license_url": "https://huggingface.co/datasets/ihanif/pashto-corpus",
+      "access_type": "open",
+      "metadata": {
+        "created": "2026-02-27",
+        "updated": "2026-12-24",
+        "owner": "ihanif",
+        "activities": [
+          "text-generation",
+          "fill-mask"
+        ],
+        "formats": [
+          "parquet"
+        ],
+        "added": "2026-12-29",
+        "checked": "2026-12-29",
+        "provider": "hf"
+      },
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Check the language split and sampling method for text processing.",
+      "tasks": [
+        "nlp"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "evidence_url": "https://huggingface.co/datasets/ihanif/pashto-corpus",
       "markers": [
         "pashto"
       ],

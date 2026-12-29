@@ -289,6 +289,24 @@
     },
     "added": "2026-02-21"
   },
+  "candidate-datacite-paper-a-grammar-driven-rule-based-stemmer-for-pashto": {
+    "url": "https://doi.org/10.5281/zenodo.25734824",
+    "added": "2026-12-29",
+    "checked": "2026-12-29",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "authors": [
+        "Ibrahim Khail, Khairullah"
+      ],
+      "version": "v1",
+      "formats": [
+        "pdf"
+      ],
+      "doi": "10.5281/zenodo.25734824"
+    }
+  },
   "candidate-datacite-paper-abstracts-and-authors-in-pashto": {
     "url": "https://opendata.uni-halle.de//handle/1981185920/124611",
     "added": "2026-03-18"
@@ -1133,6 +1151,24 @@
       ]
     },
     "added": "2026-12-26"
+  },
+  "candidate-hf-dataset-ihanif-pashto-corpus": {
+    "url": "https://huggingface.co/datasets/ihanif/pashto-corpus",
+    "added": "2026-12-29",
+    "checked": "2026-12-29",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-02-27",
+      "updated": "2026-12-24",
+      "owner": "ihanif",
+      "activities": [
+        "text-generation",
+        "fill-mask"
+      ],
+      "formats": [
+        "parquet"
+      ]
+    }
   },
   "candidate-hf-dataset-junaid008-pak-pashto-roman": {
     "url": "https://huggingface.co/datasets/junaid008/pak_pashto_roman",
@@ -2730,7 +2766,18 @@
   },
   "candidate-s2-an-analytical-study-of-emotions-and-feelings-in-the-poetry-of-several-contempora": {
     "url": "https://doi.org/10.64394/10.64394/njll.v3i1.82",
-    "added": "2026-12-27"
+    "added": "2026-12-27",
+    "checked": "2026-12-29",
+    "provider": "crossref",
+    "facts": {
+      "doi": "10.64394/10.64394/njll.v3i1.82",
+      "published": "2026-09-22",
+      "authors": [
+        "JamshedKhan Rashidi",
+        "Barakatullah Rasulzoy"
+      ],
+      "venue": "National Journal of Language and Literature"
+    }
   },
   "candidate-s2-analysing-deep-meaning-of-proverbs-in-pashto-language": {
     "url": "https://www.semanticscholar.org/paper/1a804a9701c5103ed38df3350da61abdf5df2b57",

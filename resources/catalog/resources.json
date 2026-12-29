@@ -9447,6 +9447,66 @@
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/pashto-reasoning-plus",
       "access_type": "open"
+    },
+    {
+      "id": "candidate-datacite-paper-a-grammar-driven-rule-based-stemmer-for-pashto",
+      "title": "A Grammar-Driven Rule-Based Stemmer for Pashto",
+      "url": "https://doi.org/10.5281/zenodo.25734824",
+      "category": "paper",
+      "source": "datacite",
+      "status": "verified",
+      "summary": "Pashto title and description with matching files on Zenodo.",
+      "primary_use": "Consult the paper and its references for text processing, linguistics.",
+      "tasks": [
+        "nlp",
+        "linguistics"
+      ],
+      "tags": [
+        "pashto",
+        "paper"
+      ],
+      "pashto_evidence": {
+        "evidence_text": "Pashto title and description with matching files on Zenodo.",
+        "evidence_url": "https://zenodo.org/records/25734824",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "concept": "25734823",
+      "authors": [
+        "Ibrahim Khail, Khairullah"
+      ],
+      "year": "2026",
+      "license": "cc-by-4.0",
+      "license_url": "https://zenodo.org/records/25734824",
+      "access_type": "open"
+    },
+    {
+      "id": "candidate-hf-dataset-ihanif-pashto-corpus",
+      "title": "ihanif/pashto-corpus",
+      "url": "https://huggingface.co/datasets/ihanif/pashto-corpus",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Check the language split and sampling method for text processing.",
+      "tasks": [
+        "nlp"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "pashto_evidence": {
+        "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+        "evidence_url": "https://huggingface.co/datasets/ihanif/pashto-corpus",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "license": "cc-by-4.0",
+      "license_url": "https://huggingface.co/datasets/ihanif/pashto-corpus",
+      "access_type": "open"
     }
   ]
 }
