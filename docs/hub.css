@@ -1,7 +1,21 @@
+@font-face{
+ font-family:Naskh;
+ src:url("fonts/NotoNaskhArabic.woff2") format("woff2");
+ font-weight:400 700;
+ font-display:swap;
+ unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF;
+}
+@font-face{
+ font-family:Nastaliq;
+ src:url("fonts/NotoNastaliqUrdu.woff2") format("woff2");
+ font-weight:400 700;
+ font-display:swap;
+ unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF;
+}
 *{box-sizing:border-box}
 :root{--ink:#102a43;--blue:#087463;--line:#ced8d5;--muted:#395065;--red:#aa421d;--paper:#faf9f5}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Segoe UI",Arial,sans-serif}
-html[dir=rtl] body{font-family:"Segoe UI",Tahoma,sans-serif;font-size:18px;line-height:1.95}
+html[dir=rtl] body{font-family:Naskh,"Segoe UI",Tahoma,sans-serif;font-size:18px;line-height:1.95}
 #app{max-width:1240px;margin:auto;padding:0 clamp(16px,4vw,55px)}
 a{color:var(--blue);text-underline-offset:4px;text-decoration-thickness:1px}
 a:hover{color:var(--red)}
@@ -22,7 +36,7 @@ nav .active,nav a:hover{color:var(--blue);box-shadow:0 2px var(--blue)}
 #language{background:transparent}
 h1,h2,p{margin:0 0 14px}
 h1,h2,.tiles strong,.health-counts strong{font:normal 2.45rem/1.14 Georgia,"Times New Roman",serif;letter-spacing:-.035em}
-html[dir=rtl] :is(h1,h2){font-family:"Segoe UI",Tahoma,sans-serif;font-weight:650;line-height:1.55;letter-spacing:0}
+html[dir=rtl] :is(h1,h2){font-family:Naskh,"Segoe UI",Tahoma,sans-serif;font-weight:650;line-height:1.55;letter-spacing:0}
 .hero{padding-block:clamp(38px,5vw,70px);position:relative}
 .hero:not(.compact){padding-inline-end:39%}
 h1{font-size:clamp(3rem,6.2vw,5.8rem);line-height:1.02;max-width:690px}
@@ -159,3 +173,15 @@ footer{padding:26px 0 44px}
  .logo{font-size:16px}
  #language{padding-inline:5px}
 }
+
+html[lang=ur] :is(h1,h2){
+ font-family:Nastaliq,Naskh,Tahoma,sans-serif;
+ font-weight:500;
+ font-size:clamp(1.55rem,2.4vw,2.1rem);
+ line-height:2.15;
+ letter-spacing:normal;
+ text-wrap:balance;
+}
+html[lang=ur] h1{font-size:clamp(1.9rem,3.5vw,3.15rem)}
+html[lang=ur] .compact h1{font-size:clamp(1.5rem,2.65vw,2.15rem)}
+html[dir=rtl] #q:placeholder-shown{direction:rtl}
