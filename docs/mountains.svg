@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 450" role="img" aria-label="Pashto">
+<defs><clipPath id="arch"><path d="M20 440V237a230 230 0 0 1 460 0v203Z"/></clipPath>
+<pattern id="lines" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M0 0V6" stroke="#faf9f5" opacity=".32" stroke-width="2"/></pattern></defs>
+<g clip-path="url(#arch)"><rect width="500" height="450" fill="#e2ebe2"/>
+<circle cx="250" cy="264" r="100" fill="#e5b454"/>
+<text x="250" y="131" lang="ps" text-anchor="middle" font-size="99" font-weight="700" fill="#102a43">پښتو</text>
+<path fill="#75aa99" d="M0 182L88 232L149 269L202 254L282 283L380 229L500 189V450H0Z"/>
+<path fill="#087f6b" d="M0 257L78 284L138 273L210 305L272 320L360 277L404 273L500 214V450H0Z"/>
+<path fill="url(#lines)" d="M272 320L360 277L404 273L500 214V450H0Z"/>
+<path fill="#104e53" d="M0 277L42 289L116 334L176 342L258 365L339 328L465 306L500 285V450H0Z"/>
+<path fill="#102a43" d="M0 390L76 372L165 392L260 382L374 350L437 354L500 328V450H0Z"/>
+<path d="M0 314Q145 414 275 387T500 347 M0 323Q145 423 275 396T500 356 M0 332Q145 432 275 405T500 365 M0 341Q145 441 275 414T500 374 M0 350Q145 450 275 423T500 383 M0 359Q145 459 275 432T500 392 M0 368Q145 468 275 441T500 401" fill="none" stroke="#faf9f5" opacity=".32"/></g></svg>

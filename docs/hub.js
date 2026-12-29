@@ -46,7 +46,7 @@ function header() {
   document.documentElement.dir=lang === "en" ? "ltr" : "rtl";
   document.title=t("Pashto Resources","د پښتو سرچینې")+" · "+(home?t("Home","کورپاڼه"):papers?t("Papers","مقالې"):t("Search","لټون"));
   return `<a class="skip" href="#main">${t("Skip to content","منځپانګې ته لاړ شئ")}</a>
-  <header><a class="logo" href="${base}"><b>پ</b>${t("Pashto Resources","د پښتو سرچینې")}</a>
+  <header><a class="logo" href="${base}"><img src="${base}loop.svg" width="46" height="38" alt="">${t("Pashto Resources","د پښتو سرچینې")}</a>
   <nav><a href="${base}search/" class="${page==="search"?"active":""}">${t("Resources","سرچینې")}</a>
   <a href="${base}papers/" class="${papers?"active":""}">${t("Papers","مقالې")}</a>
   <a href="${base}#compare">${t("Benchmarks","ارزونې")}</a>
@@ -72,7 +72,7 @@ function landing() {
     ["project",t("Projects","پروژې"),"search/?category=project"]
   ];
   return `<section class="hero">
-    <div class="specimen" aria-hidden="true"><span lang="ps" dir="rtl">پښتو</span><small dir="rtl">ی ي ې ۍ ئ</small></div>
+    <img class="specimen" src="mountains.svg" alt="">
     <div class="eyebrow">${items.length} ${t("catalog records","ثبت شوې سرچینې")} · <bdi>${tech.generated_on.slice(0,10)}</bdi></div>
     <h1>${t("Pashto language resources","د پښتو ژبې سرچینې")}</h1>
     <p>${t("Explore speech, writing and translation technology for Pashto.","د پښتو وینا، لیکنې او ژباړې لپاره ټکنالوژي ومومئ.")}</p>
@@ -287,7 +287,7 @@ function bind() {
 }
 function render() {
   $("app").innerHTML=header()+`<main id="main">${home?landing():catalog()}</main>
-    <footer>${link(repo,"GitHub")} · ${link(repo+"/blob/main/CONTRIBUTING.md",t("Contribution guide","د ګډون لارښود"))} · ${link(repo+"/blob/main/CITATION.cff",t("Cite","حواله"))}</footer>`;
+    <footer><a dir="ltr" href="https://heelalabs.github.io/?lang=${lang}">Heela Labs · هیله</a> · ${link(repo,"GitHub")} · ${link(repo+"/blob/main/CONTRIBUTING.md",t("Contribution guide","د ګډون لارښود"))} · ${link(repo+"/blob/main/CITATION.cff",t("Cite","حواله"))}</footer>`;
   if(lang!=="en"){
     document.querySelectorAll('a[href]').forEach(anchor=>{
       const url=new URL(anchor.href);
