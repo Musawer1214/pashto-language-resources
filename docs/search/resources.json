@@ -1,6 +1,6 @@
 {
-  "generated_on": "2026-12-29T00:00:00Z",
-  "count": 184,
+  "generated_on": "2026-12-30T00:00:00Z",
+  "count": 189,
   "resources": [
     {
       "id": "dataset-google-fleurs",
@@ -8453,6 +8453,222 @@
       ],
       "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
       "evidence_url": "https://huggingface.co/datasets/ihanif/pashto-corpus",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-kaggle-dataset-abdulbasitdarwesh-pashto-common-voice-speech-corpus-metadata",
+      "title": "Pashto Common Voice Speech Corpus Metadata",
+      "url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-common-voice-speech-corpus-metadata",
+      "category": "dataset",
+      "source": "kaggle",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc0-1.0",
+      "license_url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-common-voice-speech-corpus-metadata",
+      "access_type": "open",
+      "metadata": {
+        "updated": "2026-12-29",
+        "owner": "abdulbasitdarwesh",
+        "authors": [
+          "Abdul Basit Darwesh"
+        ],
+        "added": "2026-12-30",
+        "checked": "2026-12-30",
+        "provider": "kaggle"
+      },
+      "summary": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
+      "primary_use": "Check the language split and sampling method for text processing, speech data.",
+      "tasks": [
+        "nlp",
+        "speech"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
+      "evidence_url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-common-voice-speech-corpus-metadata",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-kaggle-dataset-abdulbasitdarwesh-pashto-english-translation-pairs-37-820",
+      "title": "Pashto-English Translation Pairs (37,820)",
+      "url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-english-translation-pairs-37820",
+      "category": "dataset",
+      "source": "kaggle",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc-by-sa-4.0",
+      "license_url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-english-translation-pairs-37820",
+      "access_type": "open",
+      "metadata": {
+        "updated": "2026-12-29",
+        "owner": "abdulbasitdarwesh",
+        "authors": [
+          "Abdul Basit Darwesh"
+        ],
+        "added": "2026-12-30",
+        "checked": "2026-12-30",
+        "provider": "kaggle"
+      },
+      "summary": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
+      "primary_use": "Check the language split and sampling method for translation.",
+      "tasks": [
+        "translation"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
+      "evidence_url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-english-translation-pairs-37820",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-kaggle-dataset-abdulbasitdarwesh-pashto-speech-fleurs-metadata-sample-audio",
+      "title": "Pashto Speech FLEURS: Metadata + Sample Audio",
+      "url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-speech-fleurs-metadata-sample-audio",
+      "category": "dataset",
+      "source": "kaggle",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc-by-4.0",
+      "license_url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-speech-fleurs-metadata-sample-audio",
+      "access_type": "open",
+      "metadata": {
+        "updated": "2026-12-29",
+        "owner": "abdulbasitdarwesh",
+        "authors": [
+          "Abdul Basit Darwesh"
+        ],
+        "added": "2026-12-30",
+        "checked": "2026-12-30",
+        "provider": "kaggle"
+      },
+      "summary": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
+      "primary_use": "Check the language split and sampling method for speech data.",
+      "tasks": [
+        "speech"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
+      "evidence_url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-speech-fleurs-metadata-sample-audio",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-kaggle-dataset-abdulbasitdarwesh-pashto-wikipedia-corpus-and-statistics",
+      "title": "Pashto Wikipedia Corpus and Statistics",
+      "url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-wikipedia-corpus-and-statistics",
+      "category": "dataset",
+      "source": "kaggle",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc-by-sa-4.0",
+      "license_url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-wikipedia-corpus-and-statistics",
+      "access_type": "open",
+      "metadata": {
+        "updated": "2026-12-29",
+        "owner": "abdulbasitdarwesh",
+        "authors": [
+          "Abdul Basit Darwesh"
+        ],
+        "added": "2026-12-30",
+        "checked": "2026-12-30",
+        "provider": "kaggle"
+      },
+      "summary": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
+      "primary_use": "Check the language split and sampling method for text processing.",
+      "tasks": [
+        "nlp"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto dataset with documented usage, a publisher license and listed data files on Kaggle.",
+      "evidence_url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-wikipedia-corpus-and-statistics",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-confusing-pashto-reasoning",
+      "title": "nassimjp/Confusing-Pashto-Reasoning",
+      "url": "https://huggingface.co/datasets/nassimjp/Confusing-Pashto-Reasoning",
+      "category": "dataset",
+      "source": "huggingface",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "apache-2.0",
+      "license_url": "https://huggingface.co/datasets/nassimjp/Confusing-Pashto-Reasoning",
+      "access_type": "open",
+      "metadata": {
+        "created": "2026-09-29",
+        "updated": "2026-10-01",
+        "owner": "nassimjp",
+        "activities": [
+          "text-generation",
+          "question-answering"
+        ],
+        "formats": [
+          "jsonl"
+        ],
+        "added": "2026-12-30",
+        "checked": "2026-12-30",
+        "provider": "hf"
+      },
+      "summary": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "primary_use": "Check the language split and sampling method for language modeling.",
+      "tasks": [
+        "llm"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
+      "evidence_url": "https://huggingface.co/datasets/nassimjp/Confusing-Pashto-Reasoning",
       "markers": [
         "pashto"
       ],

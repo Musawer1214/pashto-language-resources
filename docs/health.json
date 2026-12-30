@@ -1,42 +1,43 @@
 {
-  "feed_date": "2026-12-29",
-  "candidates": 20,
+  "feed_date": "2026-12-30",
+  "candidates": 18,
   "decisions": {
-    "publish": 2,
-    "retry": 7,
+    "exclude": 8,
     "hold": 3,
-    "exclude": 6,
-    "enrich": 2
+    "retry": 2,
+    "publish": 5
   },
   "reasons": {
-    "checks_passed": 2,
-    "publisher_unavailable_or_invalid": 7,
-    "weak_language_evidence": 2,
+    "unsafe_title": 2,
     "prior_exclusion": 3,
+    "matching_title": 1,
     "unsafe_url": 3,
-    "unclassified_task": 2,
-    "missing_dataset_files": 1
+    "publisher_unavailable_or_invalid": 2,
+    "checks_passed": 5,
+    "abstract_not_confirmed": 2
   },
   "sources": {
-    "datacite": 6,
-    "openalex": 6,
-    "zenodo": 4,
-    "huggingface": 4
+    "other": 2,
+    "zenodo": 3,
+    "datacite": 3,
+    "openalex": 3,
+    "huggingface": 1,
+    "kaggle": 4,
+    "crossref": 2
   },
-  "prior_removals": 13,
+  "prior_removals": 11,
   "fallbacks": [
-    "dataverse (403) → DataCite (Harvard DOI prefix): 0",
-    "semantic-scholar (429) → Crossref (alternative paper coverage): 20"
+    "dataverse (403) → DataCite (Harvard DOI prefix): 0"
   ],
   "errors": [],
   "catalog": {
-    "count": 371,
+    "count": 376,
     "flags": {
       "metadata_only_pashto_signal": 1,
       "check_language": 56,
       "missing_license": 70,
       "matching_title": 22,
-      "automated_discovery": 281,
+      "automated_discovery": 286,
       "placeholder_primary_use": 98,
       "generic_summary": 33,
       "missing_tasks": 208
@@ -2978,6 +2979,41 @@
         "flags": [
           "automated_discovery"
         ]
+      },
+      {
+        "id": "candidate-kaggle-dataset-abdulbasitdarwesh-pashto-common-voice-speech-corpus-metadata",
+        "relevance": "specific",
+        "flags": [
+          "automated_discovery"
+        ]
+      },
+      {
+        "id": "candidate-kaggle-dataset-abdulbasitdarwesh-pashto-english-translation-pairs-37-820",
+        "relevance": "specific",
+        "flags": [
+          "automated_discovery"
+        ]
+      },
+      {
+        "id": "candidate-kaggle-dataset-abdulbasitdarwesh-pashto-speech-fleurs-metadata-sample-audio",
+        "relevance": "specific",
+        "flags": [
+          "automated_discovery"
+        ]
+      },
+      {
+        "id": "candidate-kaggle-dataset-abdulbasitdarwesh-pashto-wikipedia-corpus-and-statistics",
+        "relevance": "specific",
+        "flags": [
+          "automated_discovery"
+        ]
+      },
+      {
+        "id": "candidate-hf-dataset-nassimjp-confusing-pashto-reasoning",
+        "relevance": "specific",
+        "flags": [
+          "automated_discovery"
+        ]
       }
     ],
     "title_groups": [
@@ -3029,46 +3065,32 @@
   },
   "records": [
     {
-      "id": "candidate-datacite-paper-a-grammar-driven-rule-based-stemmer-for-pashto",
-      "source": "datacite",
-      "url": "https://doi.org/10.5281/zenodo.25734824",
-      "title": "A Grammar-Driven Rule-Based Stemmer for Pashto",
-      "metadata": {
-        "authors": [
-          "Ibrahim Khail, Khairullah"
-        ],
-        "year": "2026",
-        "license": "cc-by-4.0",
-        "tasks": [
-          "nlp",
-          "linguistics"
-        ],
-        "concept": "25734823"
-      },
-      "reason": "checks_passed",
+      "id": "candidate-s2-comparative-study-of-human-translation-and-google-translation-error-analysis-ofe",
+      "source": "other",
+      "url": "https://doi.org/10.66857/har7-2977",
+      "title": "Comparative Study of Human Translation and Google Translation: Error Analysis ofEnglish into Pashto\n | Harf-o-sukhan",
+      "reason": "unsafe_title",
       "relevance": "specific",
       "points": {
         "language": 25,
-        "publisher": 10,
-        "access": 10,
-        "content": 15,
-        "documentation": 10,
-        "terms_or_citation": 10,
+        "publisher": 0,
+        "access": 0,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
         "task": 10,
-        "metadata": 5,
-        "revision": 5
+        "metadata": 0,
+        "revision": 0
       },
-      "score": 100,
-      "decision": "publish"
+      "score": 35,
+      "decision": "exclude"
     },
     {
-      "id": "candidate-openalex-consonants-in-pashto",
-      "source": "openalex",
-      "url": "https://doi.org/10.34577/00005085",
-      "title": "Consonants in Pashto",
-      "failure": "HTTPError",
-      "http_status": 404,
-      "reason": "publisher_unavailable_or_invalid",
+      "id": "candidate-s2-english-pashto-language-contact-perceived-positive-impacts-of-english-lexical-bo",
+      "source": "other",
+      "url": "https://doi.org/10.70436/nussj.v3i04.125",
+      "title": "English-Pashto Language Contact: Perceived Positive Impacts of ‎English lexical borrowing in Pashto",
+      "reason": "unsafe_title",
       "relevance": "specific",
       "points": {
         "language": 25,
@@ -3082,76 +3104,7 @@
         "revision": 0
       },
       "score": 25,
-      "decision": "retry",
-      "next_check": "2027-01-02"
-    },
-    {
-      "id": "candidate-zenodo-dataset-data-for-location-and-language-cues-in-chatgpt-s-emergency-triage-advice-for-use",
-      "source": "zenodo",
-      "url": "https://zenodo.org/records/25747631",
-      "title": "Data for: Location and language cues in ChatGPT's emergency triage advice for users in Pakistan",
-      "reason": "weak_language_evidence",
-      "relevance": "incidental",
-      "points": {
-        "language": 0,
-        "publisher": 0,
-        "access": 0,
-        "content": 0,
-        "documentation": 0,
-        "terms_or_citation": 0,
-        "task": 0,
-        "metadata": 0,
-        "revision": 0
-      },
-      "score": 0,
-      "decision": "hold",
-      "next_check": "2027-01-05"
-    },
-    {
-      "id": "candidate-datacite-dataset-data-for-location-and-language-cues-in-chatgpt-s-emergency-triage-advice-for-use",
-      "source": "datacite",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.25747630",
-      "title": "Data for: Location and language cues in ChatGPT's emergency triage advice for users in Pakistan",
-      "reason": "weak_language_evidence",
-      "relevance": "incidental",
-      "points": {
-        "language": 0,
-        "publisher": 0,
-        "access": 0,
-        "content": 0,
-        "documentation": 0,
-        "terms_or_citation": 0,
-        "task": 0,
-        "metadata": 0,
-        "revision": 0
-      },
-      "score": 0,
-      "decision": "hold",
-      "next_check": "2027-01-05"
-    },
-    {
-      "id": "candidate-openalex-ergativity-in-pashto",
-      "source": "openalex",
-      "url": "https://doi.org/10.5281/zenodo.5789884",
-      "title": "Ergativity in Pashto",
-      "failure": "HTTPError",
-      "http_status": 302,
-      "reason": "publisher_unavailable_or_invalid",
-      "relevance": "specific",
-      "points": {
-        "language": 25,
-        "publisher": 0,
-        "access": 0,
-        "content": 0,
-        "documentation": 0,
-        "terms_or_citation": 0,
-        "task": 0,
-        "metadata": 0,
-        "revision": 0
-      },
-      "score": 25,
-      "decision": "retry",
-      "next_check": "2027-01-02"
+      "decision": "exclude"
     },
     {
       "id": "candidate-zenodo-paper-essential-skills-for-a-lexicographer-based-on-pashto-lexicography",
@@ -3196,40 +3149,12 @@
       "decision": "exclude"
     },
     {
-      "id": "candidate-hf-dataset-ihanif-pashto-corpus",
-      "source": "huggingface",
-      "url": "https://huggingface.co/datasets/ihanif/pashto-corpus",
-      "title": "ihanif/pashto-corpus",
-      "metadata": {
-        "license": "cc-by-4.0",
-        "tasks": [
-          "nlp"
-        ]
-      },
-      "reason": "checks_passed",
-      "relevance": "specific",
-      "points": {
-        "language": 25,
-        "publisher": 10,
-        "access": 10,
-        "content": 15,
-        "documentation": 10,
-        "terms_or_citation": 10,
-        "task": 10,
-        "metadata": 5,
-        "revision": 5
-      },
-      "score": 100,
-      "decision": "publish"
-    },
-    {
-      "id": "candidate-openalex-ilm-shaili-package-pashto-pashto",
-      "source": "openalex",
-      "url": "https://doi.org/10.5281/zenodo.20704658",
-      "title": "ILM Shaili Package — pashto (pashto)",
-      "failure": "HTTPError",
-      "http_status": 302,
-      "reason": "publisher_unavailable_or_invalid",
+      "id": "candidate-datacite-paper-indigenizing-macbeth-qalandar-momand-s-pukhto-translation-as-postcolonial-adapta",
+      "source": "datacite",
+      "url": "https://doi.org/10.5281/zenodo.23339581",
+      "title": "INDIGENIZING MACBETH: QALANDAR MOMAND'S PUKHTO TRANSLATION AS POSTCOLONIAL ADAPTATION",
+      "related_id": "candidate-zenodo-paper-indigenizing-macbeth-qalandar-momand-s-pukhto-translation-as-postcolonial-adapta",
+      "reason": "matching_title",
       "relevance": "specific",
       "points": {
         "language": 25,
@@ -3238,13 +3163,13 @@
         "content": 0,
         "documentation": 0,
         "terms_or_citation": 0,
-        "task": 0,
+        "task": 10,
         "metadata": 0,
         "revision": 0
       },
-      "score": 25,
-      "decision": "retry",
-      "next_check": "2027-01-02"
+      "score": 35,
+      "decision": "hold",
+      "next_check": "2027-01-06"
     },
     {
       "id": "candidate-openalex-intermediate-pashto-interim-pashto-english-glossary",
@@ -3268,10 +3193,10 @@
       "decision": "exclude"
     },
     {
-      "id": "candidate-datacite-dataset-kandahari-pashto-lexical-and-pronunciation-corpus-afghanistan",
+      "id": "candidate-datacite-code-khairullah-ibrahim-khail-pashto-toolkit-pashto-faker-v0-1-0",
       "source": "datacite",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.25696259",
-      "title": "Kandahari Pashto Lexical and Pronunciation Corpus — Afghanistan",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25658400",
+      "title": "Khairullah-Ibrahim-Khail/pashto-toolkit: Pashto Faker v0.1.0",
       "failure": "HTTPError",
       "http_status": 302,
       "reason": "publisher_unavailable_or_invalid",
@@ -3283,20 +3208,26 @@
         "content": 0,
         "documentation": 0,
         "terms_or_citation": 0,
-        "task": 10,
+        "task": 0,
         "metadata": 0,
         "revision": 0
       },
-      "score": 35,
+      "score": 25,
       "decision": "retry",
-      "next_check": "2026-12-31"
+      "next_check": "2027-01-03"
     },
     {
-      "id": "candidate-hf-dataset-nassimjp-pashto-tafsir-reasoning",
+      "id": "candidate-hf-dataset-nassimjp-confusing-pashto-reasoning",
       "source": "huggingface",
-      "url": "https://huggingface.co/datasets/nassimjp/Pashto-Tafsir-Reasoning",
-      "title": "nassimjp/Pashto-Tafsir-Reasoning",
-      "reason": "unclassified_task",
+      "url": "https://huggingface.co/datasets/nassimjp/Confusing-Pashto-Reasoning",
+      "title": "nassimjp/Confusing-Pashto-Reasoning",
+      "metadata": {
+        "license": "apache-2.0",
+        "tasks": [
+          "llm"
+        ]
+      },
+      "reason": "checks_passed",
       "relevance": "inclusive",
       "points": {
         "language": 22,
@@ -3305,57 +3236,40 @@
         "content": 15,
         "documentation": 10,
         "terms_or_citation": 10,
-        "task": 0,
+        "task": 10,
         "metadata": 5,
         "revision": 5
       },
-      "score": 87,
-      "decision": "enrich",
-      "next_check": "2027-01-05"
+      "score": 97,
+      "decision": "publish"
     },
     {
-      "id": "candidate-hf-dataset-nassimjp-problem-solving-reasoning-pashto-plus",
-      "source": "huggingface",
-      "url": "https://huggingface.co/datasets/nassimjp/problem_solving-reasoning-pashto-plus",
-      "title": "nassimjp/problem_solving-reasoning-pashto-plus",
-      "reason": "unclassified_task",
-      "relevance": "inclusive",
-      "points": {
-        "language": 22,
-        "publisher": 10,
-        "access": 10,
-        "content": 15,
-        "documentation": 10,
-        "terms_or_citation": 10,
-        "task": 0,
-        "metadata": 5,
-        "revision": 5
+      "id": "candidate-kaggle-dataset-abdulbasitdarwesh-pashto-common-voice-speech-corpus-metadata",
+      "source": "kaggle",
+      "url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-common-voice-speech-corpus-metadata",
+      "title": "Pashto Common Voice Speech Corpus Metadata",
+      "metadata": {
+        "license": "cc0-1.0",
+        "tasks": [
+          "nlp",
+          "speech"
+        ]
       },
-      "score": 87,
-      "decision": "enrich",
-      "next_check": "2027-01-05"
-    },
-    {
-      "id": "candidate-hf-dataset-nexdata-10-hours-pashto-conversational-speech-data-by-telephone-sponsored",
-      "source": "huggingface",
-      "url": "https://huggingface.co/datasets/Nexdata/10-hours-pashto-conversational-speech-data-by-telephone-sponsored",
-      "title": "Nexdata/10-hours-pashto-conversational-speech-data-by-telephone-sponsored",
-      "reason": "missing_dataset_files",
+      "reason": "checks_passed",
       "relevance": "specific",
       "points": {
         "language": 25,
         "publisher": 10,
         "access": 10,
-        "content": 0,
-        "documentation": 0,
-        "terms_or_citation": 0,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
         "task": 10,
-        "metadata": 0,
-        "revision": 0
+        "metadata": 5,
+        "revision": 5
       },
-      "score": 55,
-      "decision": "hold",
-      "next_check": "2027-01-05"
+      "score": 100,
+      "decision": "publish"
     },
     {
       "id": "candidate-openalex-pashto-conversation-manual-and-pashto-conversation-tapescript",
@@ -3379,28 +3293,102 @@
       "decision": "exclude"
     },
     {
-      "id": "candidate-datacite-code-pashto-stemmer-a-grammar-driven-rule-based-stemmer-for-pashto",
-      "source": "datacite",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.25643188",
-      "title": "Pashto Stemmer: A Grammar-Driven Rule-Based Stemmer for Pashto",
-      "failure": "HTTPError",
-      "http_status": 302,
-      "reason": "publisher_unavailable_or_invalid",
+      "id": "candidate-crossref-pashto-endoclitic-generation",
+      "source": "crossref",
+      "url": "https://doi.org/10.1109/iccisci.2012.6297248",
+      "title": "Pashto endoclitic generation",
+      "reason": "abstract_not_confirmed",
       "relevance": "specific",
       "points": {
         "language": 25,
-        "publisher": 0,
-        "access": 0,
+        "publisher": 10,
+        "access": 10,
         "content": 0,
         "documentation": 0,
         "terms_or_citation": 0,
-        "task": 10,
+        "task": 0,
         "metadata": 0,
         "revision": 0
       },
-      "score": 35,
-      "decision": "retry",
-      "next_check": "2027-01-02"
+      "score": 45,
+      "decision": "hold",
+      "next_check": "2027-01-06"
+    },
+    {
+      "id": "candidate-crossref-pashto-intonation-patterns",
+      "source": "crossref",
+      "url": "https://doi.org/10.21437/interspeech.2017-1353",
+      "title": "Pashto Intonation Patterns",
+      "reason": "abstract_not_confirmed",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 45,
+      "decision": "hold",
+      "next_check": "2027-01-06"
+    },
+    {
+      "id": "candidate-kaggle-dataset-abdulbasitdarwesh-pashto-speech-fleurs-metadata-sample-audio",
+      "source": "kaggle",
+      "url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-speech-fleurs-metadata-sample-audio",
+      "title": "Pashto Speech FLEURS: Metadata + Sample Audio",
+      "metadata": {
+        "license": "cc-by-4.0",
+        "tasks": [
+          "speech"
+        ]
+      },
+      "reason": "checks_passed",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 100,
+      "decision": "publish"
+    },
+    {
+      "id": "candidate-kaggle-dataset-abdulbasitdarwesh-pashto-wikipedia-corpus-and-statistics",
+      "source": "kaggle",
+      "url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-wikipedia-corpus-and-statistics",
+      "title": "Pashto Wikipedia Corpus and Statistics",
+      "metadata": {
+        "license": "cc-by-sa-4.0",
+        "tasks": [
+          "nlp"
+        ]
+      },
+      "reason": "checks_passed",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 100,
+      "decision": "publish"
     },
     {
       "id": "candidate-openalex-pashto-english-glossary-for-the-cal-pashto-materials",
@@ -3424,6 +3412,33 @@
       "decision": "exclude"
     },
     {
+      "id": "candidate-kaggle-dataset-abdulbasitdarwesh-pashto-english-translation-pairs-37-820",
+      "source": "kaggle",
+      "url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-english-translation-pairs-37820",
+      "title": "Pashto-English Translation Pairs (37,820)",
+      "metadata": {
+        "license": "cc-by-sa-4.0",
+        "tasks": [
+          "translation"
+        ]
+      },
+      "reason": "checks_passed",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 100,
+      "decision": "publish"
+    },
+    {
       "id": "candidate-zenodo-dataset-pushto-dictionary-top-1-000-core-pashto-words-open-sample",
       "source": "zenodo",
       "url": "https://zenodo.org/records/25469680",
@@ -3445,11 +3460,12 @@
       "decision": "exclude"
     },
     {
-      "id": "candidate-datacite-dataset-pushto-dictionary-top-1-000-core-pashto-words-open-sample",
+      "id": "candidate-datacite-paper-translation-adaptation-or-taw-rud-an-intertextual-study-of-parallels-between-all",
       "source": "datacite",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.24692596",
-      "title": "Pushto Dictionary — Top 1,000 Core Pashto Words (Open Sample)",
-      "failure": "TimeoutError",
+      "url": "https://doi.org/10.5281/zenodo.25481330",
+      "title": "Translation, Adaptation or Tawārud? An Intertextual Study of Parallels Between Allama Muhammad Iqbal and the Pashto Poets Khushal Khan Khattak and Rahman Baba",
+      "failure": "HTTPError",
+      "http_status": 302,
       "reason": "publisher_unavailable_or_invalid",
       "relevance": "specific",
       "points": {
@@ -3465,52 +3481,10 @@
       },
       "score": 35,
       "decision": "retry",
-      "next_check": "2027-01-02"
-    },
-    {
-      "id": "candidate-datacite-project-transcription-rules-for-arabic-dari-farsi-and-pashto",
-      "source": "datacite",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.25529716",
-      "title": "Transcription Rules for Arabic, Dari, Farsi, and Pashto",
-      "failure": "HTTPError",
-      "http_status": 302,
-      "reason": "publisher_unavailable_or_invalid",
-      "relevance": "specific",
-      "points": {
-        "language": 25,
-        "publisher": 0,
-        "access": 0,
-        "content": 0,
-        "documentation": 0,
-        "terms_or_citation": 0,
-        "task": 0,
-        "metadata": 0,
-        "revision": 0
-      },
-      "score": 25,
-      "decision": "retry",
-      "next_check": "2027-01-02"
+      "next_check": "2027-01-03"
     }
   ],
   "rechecks": [
-    {
-      "id": "candidate-datacite-code-khairullah-ibrahim-khail-pashto-toolkit-pashto-faker-v0-1-0",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.25658400",
-      "category": "code",
-      "source": "datacite",
-      "title": "Khairullah-Ibrahim-Khail/pashto-toolkit: Pashto Faker v0.1.0",
-      "attempt": 2,
-      "next": "2026-12-30"
-    },
-    {
-      "id": "candidate-datacite-paper-translation-adaptation-or-taw-rud-an-intertextual-study-of-parallels-between-all",
-      "url": "https://doi.org/10.5281/zenodo.25481330",
-      "category": "paper",
-      "source": "datacite",
-      "title": "Translation, Adaptation or Tawārud? An Intertextual Study of Parallels Between Allama Muhammad Iqbal and the Pashto Poets Khushal Khan Khattak and Rahman Baba",
-      "attempt": 2,
-      "next": "2026-12-30"
-    },
     {
       "id": "candidate-datacite-dataset-kandahari-pashto-lexical-and-pronunciation-corpus-afghanistan",
       "url": "https://zenodo.org/doi/10.5281/zenodo.25696259",
@@ -3719,6 +3693,24 @@
       "next": "2027-01-03"
     },
     {
+      "id": "candidate-datacite-code-khairullah-ibrahim-khail-pashto-toolkit-pashto-faker-v0-1-0",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25658400",
+      "category": "code",
+      "source": "datacite",
+      "title": "Khairullah-Ibrahim-Khail/pashto-toolkit: Pashto Faker v0.1.0",
+      "attempt": 3,
+      "next": "2027-01-03"
+    },
+    {
+      "id": "candidate-datacite-paper-translation-adaptation-or-taw-rud-an-intertextual-study-of-parallels-between-all",
+      "url": "https://doi.org/10.5281/zenodo.25481330",
+      "category": "paper",
+      "source": "datacite",
+      "title": "Translation, Adaptation or Tawārud? An Intertextual Study of Parallels Between Allama Muhammad Iqbal and the Pashto Poets Khushal Khan Khattak and Rahman Baba",
+      "attempt": 3,
+      "next": "2027-01-03"
+    },
+    {
       "id": "candidate-gh-code-laal-community-dataset-pashto-dictionary",
       "url": "https://github.com/Laal-Community/dataset-pashto-dictionary",
       "category": "code",
@@ -3915,6 +3907,33 @@
       "title": "Data for: Location and language cues in ChatGPT's emergency triage advice for users in Pakistan",
       "attempt": 1,
       "next": "2027-01-05"
+    },
+    {
+      "id": "candidate-crossref-pashto-endoclitic-generation",
+      "url": "https://doi.org/10.1109/iccisci.2012.6297248",
+      "category": "paper",
+      "source": "crossref",
+      "title": "Pashto endoclitic generation",
+      "attempt": 1,
+      "next": "2027-01-06"
+    },
+    {
+      "id": "candidate-crossref-pashto-intonation-patterns",
+      "url": "https://doi.org/10.21437/interspeech.2017-1353",
+      "category": "paper",
+      "source": "crossref",
+      "title": "Pashto Intonation Patterns",
+      "attempt": 1,
+      "next": "2027-01-06"
+    },
+    {
+      "id": "candidate-datacite-paper-indigenizing-macbeth-qalandar-momand-s-pukhto-translation-as-postcolonial-adapta",
+      "url": "https://doi.org/10.5281/zenodo.23339581",
+      "category": "paper",
+      "source": "datacite",
+      "title": "INDIGENIZING MACBETH: QALANDAR MOMAND'S PUKHTO TRANSLATION AS POSTCOLONIAL ADAPTATION",
+      "attempt": 1,
+      "next": "2027-01-06"
     },
     {
       "id": "candidate-datacite-code-awesome-afghanistan-datasets-v3-0-normalized-multi-domain-open-database-sqlite-d",
@@ -4342,7 +4361,8 @@
     "2026-12-26": 342,
     "2026-12-27": 368,
     "2026-12-28": 369,
-    "2026-12-29": 371
+    "2026-12-29": 371,
+    "2026-12-30": 376
   },
   "simulation": false
 }

@@ -1273,6 +1273,24 @@
     },
     "added": "2026-12-26"
   },
+  "candidate-hf-dataset-nassimjp-confusing-pashto-reasoning": {
+    "url": "https://huggingface.co/datasets/nassimjp/Confusing-Pashto-Reasoning",
+    "added": "2026-12-30",
+    "checked": "2026-12-30",
+    "provider": "hf",
+    "facts": {
+      "created": "2026-09-29",
+      "updated": "2026-10-01",
+      "owner": "nassimjp",
+      "activities": [
+        "text-generation",
+        "question-answering"
+      ],
+      "formats": [
+        "jsonl"
+      ]
+    }
+  },
   "candidate-hf-dataset-nassimjp-fible-pashto-reasoning": {
     "url": "https://huggingface.co/datasets/nassimjp/fible-pashto-reasoning",
     "checked": "2026-12-29",
@@ -2378,6 +2396,58 @@
   "candidate-hf-project-tasal9-zamai-mt5-pashto-demo": {
     "url": "https://huggingface.co/spaces/tasal9/ZamAI-mt5-Pashto-Demo",
     "added": "2026-02-21"
+  },
+  "candidate-kaggle-dataset-abdulbasitdarwesh-pashto-common-voice-speech-corpus-metadata": {
+    "url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-common-voice-speech-corpus-metadata",
+    "added": "2026-12-30",
+    "checked": "2026-12-30",
+    "provider": "kaggle",
+    "facts": {
+      "updated": "2026-12-29",
+      "owner": "abdulbasitdarwesh",
+      "authors": [
+        "Abdul Basit Darwesh"
+      ]
+    }
+  },
+  "candidate-kaggle-dataset-abdulbasitdarwesh-pashto-english-translation-pairs-37-820": {
+    "url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-english-translation-pairs-37820",
+    "added": "2026-12-30",
+    "checked": "2026-12-30",
+    "provider": "kaggle",
+    "facts": {
+      "updated": "2026-12-29",
+      "owner": "abdulbasitdarwesh",
+      "authors": [
+        "Abdul Basit Darwesh"
+      ]
+    }
+  },
+  "candidate-kaggle-dataset-abdulbasitdarwesh-pashto-speech-fleurs-metadata-sample-audio": {
+    "url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-speech-fleurs-metadata-sample-audio",
+    "added": "2026-12-30",
+    "checked": "2026-12-30",
+    "provider": "kaggle",
+    "facts": {
+      "updated": "2026-12-29",
+      "owner": "abdulbasitdarwesh",
+      "authors": [
+        "Abdul Basit Darwesh"
+      ]
+    }
+  },
+  "candidate-kaggle-dataset-abdulbasitdarwesh-pashto-wikipedia-corpus-and-statistics": {
+    "url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-wikipedia-corpus-and-statistics",
+    "added": "2026-12-30",
+    "checked": "2026-12-30",
+    "provider": "kaggle",
+    "facts": {
+      "updated": "2026-12-29",
+      "owner": "abdulbasitdarwesh",
+      "authors": [
+        "Abdul Basit Darwesh"
+      ]
+    }
   },
   "candidate-kaggle-dataset-junaidaslam00-roman-pashto-transliteration-pairs": {
     "url": "https://www.kaggle.com/datasets/junaidaslam00/pakistan-roman-pashto-transliteration",
