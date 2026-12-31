@@ -1,29 +1,26 @@
 {
-  "feed_date": "2026-12-30",
-  "candidates": 18,
+  "feed_date": "2026-12-31",
+  "candidates": 21,
   "decisions": {
+    "hold": 11,
     "exclude": 8,
-    "hold": 3,
-    "retry": 2,
-    "publish": 5
+    "retry": 1,
+    "enrich": 1
   },
   "reasons": {
+    "source_review": 11,
     "unsafe_title": 2,
     "prior_exclusion": 3,
-    "matching_title": 1,
     "unsafe_url": 3,
-    "publisher_unavailable_or_invalid": 2,
-    "checks_passed": 5,
-    "abstract_not_confirmed": 2
+    "publisher_unavailable_or_invalid": 1,
+    "unclassified_task": 1
   },
   "sources": {
+    "huggingface": 12,
     "other": 2,
     "zenodo": 3,
-    "datacite": 3,
     "openalex": 3,
-    "huggingface": 1,
-    "kaggle": 4,
-    "crossref": 2
+    "datacite": 1
   },
   "prior_removals": 11,
   "fallbacks": [
@@ -3065,6 +3062,116 @@
   },
   "records": [
     {
+      "id": "candidate-hf-project-ahmed813-hatespeech-pretrained-pashto",
+      "source": "huggingface",
+      "url": "https://huggingface.co/spaces/Ahmed813/hatespeech_pretrained_pashto",
+      "title": "Ahmed813/hatespeech_pretrained_pashto",
+      "reason": "source_review",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 0,
+        "access": 0,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 25,
+      "decision": "hold",
+      "next_check": "2027-01-07"
+    },
+    {
+      "id": "candidate-hf-project-ahmed813-pashto-recorder",
+      "source": "huggingface",
+      "url": "https://huggingface.co/spaces/Ahmed813/pashto-recorder",
+      "title": "Ahmed813/pashto-recorder",
+      "reason": "source_review",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 0,
+        "access": 0,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 25,
+      "decision": "hold",
+      "next_check": "2027-01-07"
+    },
+    {
+      "id": "candidate-hf-project-ahmed813-pashto-semanticcontext-model",
+      "source": "huggingface",
+      "url": "https://huggingface.co/spaces/Ahmed813/pashto_semanticcontext_model",
+      "title": "Ahmed813/pashto_semanticcontext_model",
+      "reason": "source_review",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 0,
+        "access": 0,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 25,
+      "decision": "hold",
+      "next_check": "2027-01-07"
+    },
+    {
+      "id": "candidate-hf-project-asgharsalarzai18-pashto-chat",
+      "source": "huggingface",
+      "url": "https://huggingface.co/spaces/asgharsalarzai18/Pashto-Chat",
+      "title": "asgharsalarzai18/Pashto-Chat",
+      "reason": "source_review",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 0,
+        "access": 0,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 25,
+      "decision": "hold",
+      "next_check": "2027-01-07"
+    },
+    {
+      "id": "candidate-hf-project-asgharsalarzai18-pashto-chatbot",
+      "source": "huggingface",
+      "url": "https://huggingface.co/spaces/asgharsalarzai18/Pashto-Chatbot",
+      "title": "asgharsalarzai18/Pashto-Chatbot",
+      "reason": "source_review",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 0,
+        "access": 0,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 25,
+      "decision": "hold",
+      "next_check": "2027-01-07"
+    },
+    {
       "id": "candidate-s2-comparative-study-of-human-translation-and-google-translation-error-analysis-ofe",
       "source": "other",
       "url": "https://doi.org/10.66857/har7-2977",
@@ -3128,6 +3235,28 @@
       "decision": "exclude"
     },
     {
+      "id": "candidate-hf-project-fidamohammad-pashto-tokenizer-lab",
+      "source": "huggingface",
+      "url": "https://huggingface.co/spaces/Fidamohammad/pashto-tokenizer-lab",
+      "title": "Fidamohammad/pashto-tokenizer-lab",
+      "reason": "source_review",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 0,
+        "access": 0,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 10,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 35,
+      "decision": "hold",
+      "next_check": "2027-01-07"
+    },
+    {
       "id": "candidate-zenodo-paper-from-macaulay-s-codifications-to-the-adaptation-of-laws-order-of-1947-and-the-pe",
       "source": "zenodo",
       "url": "https://zenodo.org/records/25197070",
@@ -3147,29 +3276,6 @@
       },
       "score": 0,
       "decision": "exclude"
-    },
-    {
-      "id": "candidate-datacite-paper-indigenizing-macbeth-qalandar-momand-s-pukhto-translation-as-postcolonial-adapta",
-      "source": "datacite",
-      "url": "https://doi.org/10.5281/zenodo.23339581",
-      "title": "INDIGENIZING MACBETH: QALANDAR MOMAND'S PUKHTO TRANSLATION AS POSTCOLONIAL ADAPTATION",
-      "related_id": "candidate-zenodo-paper-indigenizing-macbeth-qalandar-momand-s-pukhto-translation-as-postcolonial-adapta",
-      "reason": "matching_title",
-      "relevance": "specific",
-      "points": {
-        "language": 25,
-        "publisher": 0,
-        "access": 0,
-        "content": 0,
-        "documentation": 0,
-        "terms_or_citation": 0,
-        "task": 10,
-        "metadata": 0,
-        "revision": 0
-      },
-      "score": 35,
-      "decision": "hold",
-      "next_check": "2027-01-06"
     },
     {
       "id": "candidate-openalex-intermediate-pashto-interim-pashto-english-glossary",
@@ -3193,10 +3299,10 @@
       "decision": "exclude"
     },
     {
-      "id": "candidate-datacite-code-khairullah-ibrahim-khail-pashto-toolkit-pashto-faker-v0-1-0",
+      "id": "candidate-datacite-dataset-kandahari-pashto-lexical-and-pronunciation-corpus-afghanistan",
       "source": "datacite",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.25658400",
-      "title": "Khairullah-Ibrahim-Khail/pashto-toolkit: Pashto Faker v0.1.0",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25696259",
+      "title": "Kandahari Pashto Lexical and Pronunciation Corpus — Afghanistan",
       "failure": "HTTPError",
       "http_status": 302,
       "reason": "publisher_unavailable_or_invalid",
@@ -3208,26 +3314,20 @@
         "content": 0,
         "documentation": 0,
         "terms_or_citation": 0,
-        "task": 0,
+        "task": 10,
         "metadata": 0,
         "revision": 0
       },
-      "score": 25,
+      "score": 35,
       "decision": "retry",
-      "next_check": "2027-01-03"
+      "next_check": "2027-01-04"
     },
     {
-      "id": "candidate-hf-dataset-nassimjp-confusing-pashto-reasoning",
+      "id": "candidate-hf-dataset-nitish-dandu-pashto-english-summarization",
       "source": "huggingface",
-      "url": "https://huggingface.co/datasets/nassimjp/Confusing-Pashto-Reasoning",
-      "title": "nassimjp/Confusing-Pashto-Reasoning",
-      "metadata": {
-        "license": "apache-2.0",
-        "tasks": [
-          "llm"
-        ]
-      },
-      "reason": "checks_passed",
+      "url": "https://huggingface.co/datasets/Nitish-Dandu/pashto-english-summarization",
+      "title": "Nitish-Dandu/pashto-english-summarization",
+      "reason": "unclassified_task",
       "relevance": "inclusive",
       "points": {
         "language": 22,
@@ -3236,40 +3336,13 @@
         "content": 15,
         "documentation": 10,
         "terms_or_citation": 10,
-        "task": 10,
+        "task": 0,
         "metadata": 5,
         "revision": 5
       },
-      "score": 97,
-      "decision": "publish"
-    },
-    {
-      "id": "candidate-kaggle-dataset-abdulbasitdarwesh-pashto-common-voice-speech-corpus-metadata",
-      "source": "kaggle",
-      "url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-common-voice-speech-corpus-metadata",
-      "title": "Pashto Common Voice Speech Corpus Metadata",
-      "metadata": {
-        "license": "cc0-1.0",
-        "tasks": [
-          "nlp",
-          "speech"
-        ]
-      },
-      "reason": "checks_passed",
-      "relevance": "specific",
-      "points": {
-        "language": 25,
-        "publisher": 10,
-        "access": 10,
-        "content": 15,
-        "documentation": 10,
-        "terms_or_citation": 10,
-        "task": 10,
-        "metadata": 5,
-        "revision": 5
-      },
-      "score": 100,
-      "decision": "publish"
+      "score": 87,
+      "decision": "enrich",
+      "next_check": "2027-01-07"
     },
     {
       "id": "candidate-openalex-pashto-conversation-manual-and-pashto-conversation-tapescript",
@@ -3293,104 +3366,6 @@
       "decision": "exclude"
     },
     {
-      "id": "candidate-crossref-pashto-endoclitic-generation",
-      "source": "crossref",
-      "url": "https://doi.org/10.1109/iccisci.2012.6297248",
-      "title": "Pashto endoclitic generation",
-      "reason": "abstract_not_confirmed",
-      "relevance": "specific",
-      "points": {
-        "language": 25,
-        "publisher": 10,
-        "access": 10,
-        "content": 0,
-        "documentation": 0,
-        "terms_or_citation": 0,
-        "task": 0,
-        "metadata": 0,
-        "revision": 0
-      },
-      "score": 45,
-      "decision": "hold",
-      "next_check": "2027-01-06"
-    },
-    {
-      "id": "candidate-crossref-pashto-intonation-patterns",
-      "source": "crossref",
-      "url": "https://doi.org/10.21437/interspeech.2017-1353",
-      "title": "Pashto Intonation Patterns",
-      "reason": "abstract_not_confirmed",
-      "relevance": "specific",
-      "points": {
-        "language": 25,
-        "publisher": 10,
-        "access": 10,
-        "content": 0,
-        "documentation": 0,
-        "terms_or_citation": 0,
-        "task": 0,
-        "metadata": 0,
-        "revision": 0
-      },
-      "score": 45,
-      "decision": "hold",
-      "next_check": "2027-01-06"
-    },
-    {
-      "id": "candidate-kaggle-dataset-abdulbasitdarwesh-pashto-speech-fleurs-metadata-sample-audio",
-      "source": "kaggle",
-      "url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-speech-fleurs-metadata-sample-audio",
-      "title": "Pashto Speech FLEURS: Metadata + Sample Audio",
-      "metadata": {
-        "license": "cc-by-4.0",
-        "tasks": [
-          "speech"
-        ]
-      },
-      "reason": "checks_passed",
-      "relevance": "specific",
-      "points": {
-        "language": 25,
-        "publisher": 10,
-        "access": 10,
-        "content": 15,
-        "documentation": 10,
-        "terms_or_citation": 10,
-        "task": 10,
-        "metadata": 5,
-        "revision": 5
-      },
-      "score": 100,
-      "decision": "publish"
-    },
-    {
-      "id": "candidate-kaggle-dataset-abdulbasitdarwesh-pashto-wikipedia-corpus-and-statistics",
-      "source": "kaggle",
-      "url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-wikipedia-corpus-and-statistics",
-      "title": "Pashto Wikipedia Corpus and Statistics",
-      "metadata": {
-        "license": "cc-by-sa-4.0",
-        "tasks": [
-          "nlp"
-        ]
-      },
-      "reason": "checks_passed",
-      "relevance": "specific",
-      "points": {
-        "language": 25,
-        "publisher": 10,
-        "access": 10,
-        "content": 15,
-        "documentation": 10,
-        "terms_or_citation": 10,
-        "task": 10,
-        "metadata": 5,
-        "revision": 5
-      },
-      "score": 100,
-      "decision": "publish"
-    },
-    {
       "id": "candidate-openalex-pashto-english-glossary-for-the-cal-pashto-materials",
       "source": "openalex",
       "url": "https://eric.ed.gov/?id=ED364083",
@@ -3412,31 +3387,48 @@
       "decision": "exclude"
     },
     {
-      "id": "candidate-kaggle-dataset-abdulbasitdarwesh-pashto-english-translation-pairs-37-820",
-      "source": "kaggle",
-      "url": "https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-english-translation-pairs-37820",
-      "title": "Pashto-English Translation Pairs (37,820)",
-      "metadata": {
-        "license": "cc-by-sa-4.0",
-        "tasks": [
-          "translation"
-        ]
-      },
-      "reason": "checks_passed",
+      "id": "candidate-hf-project-plda-pashto-pashto-spell-corrector",
+      "source": "huggingface",
+      "url": "https://huggingface.co/spaces/PLDA-Pashto/pashto-spell-corrector",
+      "title": "PLDA-Pashto/pashto-spell-corrector",
+      "reason": "source_review",
       "relevance": "specific",
       "points": {
         "language": 25,
-        "publisher": 10,
-        "access": 10,
-        "content": 15,
-        "documentation": 10,
-        "terms_or_citation": 10,
-        "task": 10,
-        "metadata": 5,
-        "revision": 5
+        "publisher": 0,
+        "access": 0,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
       },
-      "score": 100,
-      "decision": "publish"
+      "score": 25,
+      "decision": "hold",
+      "next_check": "2027-01-07"
+    },
+    {
+      "id": "candidate-hf-project-plda-pashto-pashto-text-normalizer",
+      "source": "huggingface",
+      "url": "https://huggingface.co/spaces/PLDA-Pashto/pashto-text-normalizer",
+      "title": "PLDA-Pashto/pashto-text-normalizer",
+      "reason": "source_review",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 0,
+        "access": 0,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 25,
+      "decision": "hold",
+      "next_check": "2027-01-07"
     },
     {
       "id": "candidate-zenodo-dataset-pushto-dictionary-top-1-000-core-pashto-words-open-sample",
@@ -3460,13 +3452,33 @@
       "decision": "exclude"
     },
     {
-      "id": "candidate-datacite-paper-translation-adaptation-or-taw-rud-an-intertextual-study-of-parallels-between-all",
-      "source": "datacite",
-      "url": "https://doi.org/10.5281/zenodo.25481330",
-      "title": "Translation, Adaptation or Tawārud? An Intertextual Study of Parallels Between Allama Muhammad Iqbal and the Pashto Poets Khushal Khan Khattak and Rahman Baba",
-      "failure": "HTTPError",
-      "http_status": 302,
-      "reason": "publisher_unavailable_or_invalid",
+      "id": "candidate-hf-project-safiullah-plda-2026-pashto-pdf-to-word",
+      "source": "huggingface",
+      "url": "https://huggingface.co/spaces/safiullah-plda-2026/pashto-pdf-to-word",
+      "title": "safiullah-plda-2026/pashto-pdf-to-word",
+      "reason": "source_review",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 0,
+        "access": 0,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 25,
+      "decision": "hold",
+      "next_check": "2027-01-07"
+    },
+    {
+      "id": "candidate-hf-project-stanikzaibasit-pashto-llm-hallucination",
+      "source": "huggingface",
+      "url": "https://huggingface.co/spaces/stanikzaibasit/Pashto_LLM_Hallucination",
+      "title": "stanikzaibasit/Pashto_LLM_Hallucination",
+      "reason": "source_review",
       "relevance": "specific",
       "points": {
         "language": 25,
@@ -3480,20 +3492,33 @@
         "revision": 0
       },
       "score": 35,
-      "decision": "retry",
-      "next_check": "2027-01-03"
+      "decision": "hold",
+      "next_check": "2027-01-07"
+    },
+    {
+      "id": "candidate-hf-project-stanikzaibasit-pashto-llm-hallucination-2",
+      "source": "huggingface",
+      "url": "https://huggingface.co/spaces/stanikzaibasit/Pashto_LLM_Hallucination_2",
+      "title": "stanikzaibasit/Pashto_LLM_Hallucination_2",
+      "reason": "source_review",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 0,
+        "access": 0,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 10,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 35,
+      "decision": "hold",
+      "next_check": "2027-01-07"
     }
   ],
   "rechecks": [
-    {
-      "id": "candidate-datacite-dataset-kandahari-pashto-lexical-and-pronunciation-corpus-afghanistan",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.25696259",
-      "category": "dataset",
-      "source": "datacite",
-      "title": "Kandahari Pashto Lexical and Pronunciation Corpus — Afghanistan",
-      "attempt": 2,
-      "next": "2026-12-31"
-    },
     {
       "id": "candidate-datacite-code-pashto-stemmer-a-grammar-driven-rule-based-stemmer-for-pashto",
       "url": "https://zenodo.org/doi/10.5281/zenodo.25643189",
@@ -3783,6 +3808,15 @@
       "next": "2027-01-04"
     },
     {
+      "id": "candidate-datacite-dataset-kandahari-pashto-lexical-and-pronunciation-corpus-afghanistan",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25696259",
+      "category": "dataset",
+      "source": "datacite",
+      "title": "Kandahari Pashto Lexical and Pronunciation Corpus — Afghanistan",
+      "attempt": 3,
+      "next": "2027-01-04"
+    },
+    {
       "id": "candidate-hf-dataset-anwarosmani1-pashto-news-24k",
       "url": "https://huggingface.co/datasets/anwarosmani1/pashto-news-24k",
       "category": "dataset",
@@ -3934,6 +3968,114 @@
       "title": "INDIGENIZING MACBETH: QALANDAR MOMAND'S PUKHTO TRANSLATION AS POSTCOLONIAL ADAPTATION",
       "attempt": 1,
       "next": "2027-01-06"
+    },
+    {
+      "id": "candidate-hf-dataset-nitish-dandu-pashto-english-summarization",
+      "url": "https://huggingface.co/datasets/Nitish-Dandu/pashto-english-summarization",
+      "category": "dataset",
+      "source": "huggingface",
+      "title": "Nitish-Dandu/pashto-english-summarization",
+      "attempt": 1,
+      "next": "2027-01-07"
+    },
+    {
+      "id": "candidate-hf-project-ahmed813-hatespeech-pretrained-pashto",
+      "url": "https://huggingface.co/spaces/Ahmed813/hatespeech_pretrained_pashto",
+      "category": "project",
+      "source": "huggingface",
+      "title": "Ahmed813/hatespeech_pretrained_pashto",
+      "attempt": 1,
+      "next": "2027-01-07"
+    },
+    {
+      "id": "candidate-hf-project-ahmed813-pashto-recorder",
+      "url": "https://huggingface.co/spaces/Ahmed813/pashto-recorder",
+      "category": "project",
+      "source": "huggingface",
+      "title": "Ahmed813/pashto-recorder",
+      "attempt": 1,
+      "next": "2027-01-07"
+    },
+    {
+      "id": "candidate-hf-project-ahmed813-pashto-semanticcontext-model",
+      "url": "https://huggingface.co/spaces/Ahmed813/pashto_semanticcontext_model",
+      "category": "project",
+      "source": "huggingface",
+      "title": "Ahmed813/pashto_semanticcontext_model",
+      "attempt": 1,
+      "next": "2027-01-07"
+    },
+    {
+      "id": "candidate-hf-project-asgharsalarzai18-pashto-chat",
+      "url": "https://huggingface.co/spaces/asgharsalarzai18/Pashto-Chat",
+      "category": "project",
+      "source": "huggingface",
+      "title": "asgharsalarzai18/Pashto-Chat",
+      "attempt": 1,
+      "next": "2027-01-07"
+    },
+    {
+      "id": "candidate-hf-project-asgharsalarzai18-pashto-chatbot",
+      "url": "https://huggingface.co/spaces/asgharsalarzai18/Pashto-Chatbot",
+      "category": "project",
+      "source": "huggingface",
+      "title": "asgharsalarzai18/Pashto-Chatbot",
+      "attempt": 1,
+      "next": "2027-01-07"
+    },
+    {
+      "id": "candidate-hf-project-fidamohammad-pashto-tokenizer-lab",
+      "url": "https://huggingface.co/spaces/Fidamohammad/pashto-tokenizer-lab",
+      "category": "project",
+      "source": "huggingface",
+      "title": "Fidamohammad/pashto-tokenizer-lab",
+      "attempt": 1,
+      "next": "2027-01-07"
+    },
+    {
+      "id": "candidate-hf-project-plda-pashto-pashto-spell-corrector",
+      "url": "https://huggingface.co/spaces/PLDA-Pashto/pashto-spell-corrector",
+      "category": "project",
+      "source": "huggingface",
+      "title": "PLDA-Pashto/pashto-spell-corrector",
+      "attempt": 1,
+      "next": "2027-01-07"
+    },
+    {
+      "id": "candidate-hf-project-plda-pashto-pashto-text-normalizer",
+      "url": "https://huggingface.co/spaces/PLDA-Pashto/pashto-text-normalizer",
+      "category": "project",
+      "source": "huggingface",
+      "title": "PLDA-Pashto/pashto-text-normalizer",
+      "attempt": 1,
+      "next": "2027-01-07"
+    },
+    {
+      "id": "candidate-hf-project-safiullah-plda-2026-pashto-pdf-to-word",
+      "url": "https://huggingface.co/spaces/safiullah-plda-2026/pashto-pdf-to-word",
+      "category": "project",
+      "source": "huggingface",
+      "title": "safiullah-plda-2026/pashto-pdf-to-word",
+      "attempt": 1,
+      "next": "2027-01-07"
+    },
+    {
+      "id": "candidate-hf-project-stanikzaibasit-pashto-llm-hallucination",
+      "url": "https://huggingface.co/spaces/stanikzaibasit/Pashto_LLM_Hallucination",
+      "category": "project",
+      "source": "huggingface",
+      "title": "stanikzaibasit/Pashto_LLM_Hallucination",
+      "attempt": 1,
+      "next": "2027-01-07"
+    },
+    {
+      "id": "candidate-hf-project-stanikzaibasit-pashto-llm-hallucination-2",
+      "url": "https://huggingface.co/spaces/stanikzaibasit/Pashto_LLM_Hallucination_2",
+      "category": "project",
+      "source": "huggingface",
+      "title": "stanikzaibasit/Pashto_LLM_Hallucination_2",
+      "attempt": 1,
+      "next": "2027-01-07"
     },
     {
       "id": "candidate-datacite-code-awesome-afghanistan-datasets-v3-0-normalized-multi-domain-open-database-sqlite-d",
@@ -4362,7 +4504,8 @@
     "2026-12-27": 368,
     "2026-12-28": 369,
     "2026-12-29": 371,
-    "2026-12-30": 376
+    "2026-12-30": 376,
+    "2026-12-31": 376
   },
   "simulation": false
 }
