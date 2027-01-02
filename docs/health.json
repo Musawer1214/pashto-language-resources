@@ -1,36 +1,47 @@
 {
-  "feed_date": "2027-01-01",
-  "candidates": 12,
+  "feed_date": "2027-01-02",
+  "candidates": 33,
   "decisions": {
+    "enrich": 11,
+    "retry": 7,
     "exclude": 6,
-    "enrich": 5,
-    "hold": 1
+    "publish": 1,
+    "hold": 8
   },
   "reasons": {
+    "license_review": 3,
+    "publisher_unavailable_or_invalid": 7,
     "prior_exclusion": 3,
-    "license_review": 5,
     "unsafe_url": 3,
-    "missing_language_tag": 1
+    "checks_passed": 1,
+    "unclassified_task": 8,
+    "missing_language_tag": 2,
+    "missing_implementation": 2,
+    "missing_weights": 1,
+    "publisher_title_mismatch": 1,
+    "abstract_not_confirmed": 2
   },
   "sources": {
+    "huggingface": 7,
+    "openalex": 7,
     "zenodo": 3,
-    "huggingface": 6,
-    "openalex": 3
+    "datacite": 7,
+    "other": 9
   },
   "prior_removals": 11,
   "fallbacks": [
-    "dataverse (429) → DataCite (Harvard DOI prefix): 0",
+    "dataverse (403) → DataCite (Harvard DOI prefix): 0",
     "semantic-scholar (429) → Crossref (alternative paper coverage): 20"
   ],
   "errors": [],
   "catalog": {
-    "count": 376,
+    "count": 377,
     "flags": {
       "metadata_only_pashto_signal": 1,
       "check_language": 56,
       "missing_license": 70,
       "matching_title": 22,
-      "automated_discovery": 286,
+      "automated_discovery": 287,
       "placeholder_primary_use": 98,
       "generic_summary": 33,
       "missing_tasks": 208
@@ -3007,6 +3018,13 @@
         "flags": [
           "automated_discovery"
         ]
+      },
+      {
+        "id": "candidate-datacite-dataset-kandahari-pashto-lexical-and-pronunciation-corpus-afghanistan",
+        "relevance": "specific",
+        "flags": [
+          "automated_discovery"
+        ]
       }
     ],
     "title_groups": [
@@ -3058,6 +3076,76 @@
   },
   "records": [
     {
+      "id": "candidate-hf-dataset-anwarosmani1-pashtonews-10k",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/anwarosmani1/PashtoNews-10K",
+      "title": "anwarosmani1/PashtoNews-10K",
+      "reason": "license_review",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 0,
+        "task": 10,
+        "metadata": 0,
+        "revision": 5
+      },
+      "score": 85,
+      "decision": "enrich",
+      "next_check": "2027-01-09"
+    },
+    {
+      "id": "candidate-openalex-consonants-in-pashto",
+      "source": "openalex",
+      "url": "https://doi.org/10.34577/00005085",
+      "title": "Consonants in Pashto",
+      "failure": "HTTPError",
+      "http_status": 404,
+      "reason": "publisher_unavailable_or_invalid",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 0,
+        "access": 0,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 25,
+      "decision": "retry",
+      "next_check": "2027-01-09"
+    },
+    {
+      "id": "candidate-openalex-ergativity-in-pashto",
+      "source": "openalex",
+      "url": "https://doi.org/10.5281/zenodo.5789884",
+      "title": "Ergativity in Pashto",
+      "failure": "HTTPError",
+      "http_status": 302,
+      "reason": "publisher_unavailable_or_invalid",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 0,
+        "access": 0,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 25,
+      "decision": "retry",
+      "next_check": "2027-01-09"
+    },
+    {
       "id": "candidate-zenodo-paper-essential-skills-for-a-lexicographer-based-on-pashto-lexicography",
       "source": "zenodo",
       "url": "https://zenodo.org/records/24845999",
@@ -3077,94 +3165,6 @@
       },
       "score": 35,
       "decision": "exclude"
-    },
-    {
-      "id": "candidate-hf-dataset-fidamohammad-fida-pashto-text-corpus-fptc",
-      "source": "huggingface",
-      "url": "https://huggingface.co/datasets/Fidamohammad/Fida-Pashto-Text-Corpus-FPTC",
-      "title": "Fidamohammad/Fida-Pashto-Text-Corpus-FPTC",
-      "reason": "license_review",
-      "relevance": "specific",
-      "points": {
-        "language": 25,
-        "publisher": 10,
-        "access": 10,
-        "content": 15,
-        "documentation": 10,
-        "terms_or_citation": 0,
-        "task": 10,
-        "metadata": 0,
-        "revision": 5
-      },
-      "score": 85,
-      "decision": "enrich",
-      "next_check": "2027-01-08"
-    },
-    {
-      "id": "candidate-hf-model-fidamohammad-fida-pashto-tokenizer",
-      "source": "huggingface",
-      "url": "https://huggingface.co/Fidamohammad/Fida-Pashto-Tokenizer",
-      "title": "Fidamohammad/Fida-Pashto-Tokenizer",
-      "reason": "license_review",
-      "relevance": "specific",
-      "points": {
-        "language": 25,
-        "publisher": 10,
-        "access": 10,
-        "content": 15,
-        "documentation": 10,
-        "terms_or_citation": 0,
-        "task": 10,
-        "metadata": 0,
-        "revision": 5
-      },
-      "score": 85,
-      "decision": "enrich",
-      "next_check": "2027-01-08"
-    },
-    {
-      "id": "candidate-hf-dataset-fidamohammad-pashto-english-noticeqa",
-      "source": "huggingface",
-      "url": "https://huggingface.co/datasets/Fidamohammad/Pashto-English-NoticeQA",
-      "title": "Fidamohammad/Pashto-English-NoticeQA",
-      "reason": "license_review",
-      "relevance": "inclusive",
-      "points": {
-        "language": 22,
-        "publisher": 10,
-        "access": 10,
-        "content": 15,
-        "documentation": 10,
-        "terms_or_citation": 0,
-        "task": 0,
-        "metadata": 0,
-        "revision": 5
-      },
-      "score": 72,
-      "decision": "enrich",
-      "next_check": "2027-01-08"
-    },
-    {
-      "id": "candidate-hf-dataset-fidamohammad-pashto-variationqa",
-      "source": "huggingface",
-      "url": "https://huggingface.co/datasets/Fidamohammad/Pashto-VariationQA",
-      "title": "Fidamohammad/Pashto-VariationQA",
-      "reason": "license_review",
-      "relevance": "inclusive",
-      "points": {
-        "language": 22,
-        "publisher": 10,
-        "access": 10,
-        "content": 15,
-        "documentation": 10,
-        "terms_or_citation": 0,
-        "task": 0,
-        "metadata": 0,
-        "revision": 5
-      },
-      "score": 72,
-      "decision": "enrich",
-      "next_check": "2027-01-08"
     },
     {
       "id": "candidate-zenodo-paper-from-macaulay-s-codifications-to-the-adaptation-of-laws-order-of-1947-and-the-pe",
@@ -3188,6 +3188,52 @@
       "decision": "exclude"
     },
     {
+      "id": "candidate-hf-dataset-hussainshafiq-pashto-sft-mixture",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/hussainshafiq/Pashto-SFT-Mixture",
+      "title": "hussainshafiq/Pashto-SFT-Mixture",
+      "reason": "license_review",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 0,
+        "task": 10,
+        "metadata": 0,
+        "revision": 5
+      },
+      "score": 85,
+      "decision": "enrich",
+      "next_check": "2027-01-16"
+    },
+    {
+      "id": "candidate-openalex-ilm-shaili-package-pashto-pashto",
+      "source": "openalex",
+      "url": "https://doi.org/10.5281/zenodo.20704658",
+      "title": "ILM Shaili Package — pashto (pashto)",
+      "failure": "HTTPError",
+      "http_status": 302,
+      "reason": "publisher_unavailable_or_invalid",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 0,
+        "access": 0,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 25,
+      "decision": "retry",
+      "next_check": "2027-01-09"
+    },
+    {
       "id": "candidate-openalex-intermediate-pashto-interim-pashto-english-glossary",
       "source": "openalex",
       "url": "https://eric.ed.gov/?id=ED338075",
@@ -3207,6 +3253,126 @@
       },
       "score": 25,
       "decision": "exclude"
+    },
+    {
+      "id": "candidate-datacite-dataset-kandahari-pashto-lexical-and-pronunciation-corpus-afghanistan",
+      "source": "datacite",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25703650",
+      "title": "Kandahari Pashto Lexical and Pronunciation Corpus — Afghanistan",
+      "metadata": {
+        "authors": [
+          "Abulazaz Ishaqzai, Ajaz Ahmad"
+        ],
+        "year": "2026",
+        "license": "cc-by-4.0",
+        "tasks": [
+          "nlp"
+        ],
+        "concept": "25696259"
+      },
+      "reason": "checks_passed",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 10,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 100,
+      "decision": "publish"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-polish-pashto-sft",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-polish-pashto-sft",
+      "title": "nassimjp/pashto-polish-pashto-sft",
+      "reason": "unclassified_task",
+      "relevance": "inclusive",
+      "points": {
+        "language": 22,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 0,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 87,
+      "decision": "enrich",
+      "next_check": "2027-01-16"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-reasoning-2027-jan",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-reasoning-2027-Jan",
+      "title": "nassimjp/pashto-reasoning-2027-Jan",
+      "reason": "missing_language_tag",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 45,
+      "decision": "hold",
+      "next_check": "2027-01-09"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-trove-of-words",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-trove-of-words",
+      "title": "nassimjp/pashto-trove-of-words",
+      "reason": "license_review",
+      "relevance": "inclusive",
+      "points": {
+        "language": 22,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 0,
+        "task": 10,
+        "metadata": 0,
+        "revision": 5
+      },
+      "score": 82,
+      "decision": "enrich",
+      "next_check": "2027-01-16"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-zirak-pashto-thinking-sft",
+      "source": "huggingface",
+      "url": "https://huggingface.co/datasets/nassimjp/Zirak-Pashto-Thinking-SFT",
+      "title": "nassimjp/Zirak-Pashto-Thinking-SFT",
+      "reason": "missing_language_tag",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 45,
+      "decision": "hold",
+      "next_check": "2027-01-16"
     },
     {
       "id": "candidate-openalex-pashto-conversation-manual-and-pashto-conversation-tapescript",
@@ -3230,6 +3396,76 @@
       "decision": "exclude"
     },
     {
+      "id": "candidate-datacite-code-pashto-faker-a-dependency-free-synthetic-data-generator-for-the-pashto-language",
+      "source": "datacite",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25895775",
+      "title": "Pashto Faker: A Dependency-Free Synthetic Data Generator for the Pashto Language",
+      "failure": "HTTPError",
+      "http_status": 302,
+      "reason": "publisher_unavailable_or_invalid",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 0,
+        "access": 0,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 25,
+      "decision": "retry",
+      "next_check": "2027-01-03"
+    },
+    {
+      "id": "candidate-datacite-code-pashto-stemmer-a-grammar-driven-rule-based-stemmer-for-pashto",
+      "source": "datacite",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25643188",
+      "title": "Pashto Stemmer: A Grammar-Driven Rule-Based Stemmer for Pashto",
+      "failure": "HTTPError",
+      "http_status": 302,
+      "reason": "publisher_unavailable_or_invalid",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 0,
+        "access": 0,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 10,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 35,
+      "decision": "retry",
+      "next_check": "2027-01-09"
+    },
+    {
+      "id": "candidate-datacite-code-pashto-toolkit",
+      "source": "datacite",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25896345",
+      "title": "Pashto Toolkit",
+      "reason": "missing_implementation",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 45,
+      "decision": "hold",
+      "next_check": "2027-01-09"
+    },
+    {
       "id": "candidate-openalex-pashto-english-glossary-for-the-cal-pashto-materials",
       "source": "openalex",
       "url": "https://eric.ed.gov/?id=ED364083",
@@ -3251,33 +3487,11 @@
       "decision": "exclude"
     },
     {
-      "id": "candidate-hf-dataset-pashtonlp-lab-pashto-paired-evaluation",
+      "id": "candidate-hf-model-pashtonlp-lab-pashto-yehrank",
       "source": "huggingface",
-      "url": "https://huggingface.co/datasets/PashtoNLP-Lab/Pashto-Paired-Evaluation",
-      "title": "PashtoNLP-Lab/Pashto-Paired-Evaluation",
-      "reason": "license_review",
-      "relevance": "inclusive",
-      "points": {
-        "language": 22,
-        "publisher": 10,
-        "access": 10,
-        "content": 15,
-        "documentation": 10,
-        "terms_or_citation": 0,
-        "task": 10,
-        "metadata": 0,
-        "revision": 5
-      },
-      "score": 82,
-      "decision": "enrich",
-      "next_check": "2027-01-08"
-    },
-    {
-      "id": "candidate-hf-dataset-pashtonlp-lab-pashto-yeh-recovery",
-      "source": "huggingface",
-      "url": "https://huggingface.co/datasets/PashtoNLP-Lab/Pashto-Yeh-Recovery",
-      "title": "PashtoNLP-Lab/Pashto-Yeh-Recovery",
-      "reason": "missing_language_tag",
+      "url": "https://huggingface.co/PashtoNLP-Lab/Pashto-YehRank",
+      "title": "PashtoNLP-Lab/Pashto-YehRank",
+      "reason": "missing_weights",
       "relevance": "specific",
       "points": {
         "language": 25,
@@ -3292,7 +3506,7 @@
       },
       "score": 45,
       "decision": "hold",
-      "next_check": "2027-01-08"
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-zenodo-dataset-pushto-dictionary-top-1-000-core-pashto-words-open-sample",
@@ -3314,198 +3528,299 @@
       },
       "score": 35,
       "decision": "exclude"
-    }
-  ],
-  "rechecks": [
-    {
-      "id": "candidate-datacite-code-pashto-stemmer-a-grammar-driven-rule-based-stemmer-for-pashto",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.25643189",
-      "category": "code",
-      "source": "datacite",
-      "title": "Pashto Stemmer: A Grammar-Driven Rule-Based Stemmer for Pashto",
-      "attempt": 1,
-      "next": "2027-01-02"
-    },
-    {
-      "id": "candidate-datacite-code-pashto-stemmer-a-grammar-driven-rule-based-stemmer-for-pashto",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.25643188",
-      "category": "code",
-      "source": "datacite",
-      "title": "Pashto Stemmer: A Grammar-Driven Rule-Based Stemmer for Pashto",
-      "attempt": 3,
-      "next": "2027-01-02"
-    },
-    {
-      "id": "candidate-datacite-dataset-pushto-dictionary-top-1-000-core-pashto-words-open-sample",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.24692596",
-      "category": "dataset",
-      "source": "datacite",
-      "title": "Pushto Dictionary — Top 1,000 Core Pashto Words (Open Sample)",
-      "attempt": 3,
-      "next": "2027-01-02"
-    },
-    {
-      "id": "candidate-datacite-project-transcription-rules-for-arabic-dari-farsi-and-pashto",
-      "url": "https://zenodo.org/doi/10.5281/zenodo.25529716",
-      "category": "project",
-      "source": "datacite",
-      "title": "Transcription Rules for Arabic, Dari, Farsi, and Pashto",
-      "attempt": 3,
-      "next": "2027-01-02"
-    },
-    {
-      "id": "candidate-hf-dataset-hussainshafiq-pashto-sft-mixture",
-      "url": "https://huggingface.co/datasets/hussainshafiq/Pashto-SFT-Mixture",
-      "category": "dataset",
-      "source": "huggingface",
-      "title": "hussainshafiq/Pashto-SFT-Mixture",
-      "attempt": 1,
-      "next": "2027-01-02"
-    },
-    {
-      "id": "candidate-hf-dataset-nassimjp-pashto-polish-pashto-sft",
-      "url": "https://huggingface.co/datasets/nassimjp/pashto-polish-pashto-sft",
-      "category": "dataset",
-      "source": "huggingface",
-      "title": "nassimjp/pashto-polish-pashto-sft",
-      "attempt": 1,
-      "next": "2027-01-02"
-    },
-    {
-      "id": "candidate-hf-dataset-nassimjp-pashto-trove-of-words",
-      "url": "https://huggingface.co/datasets/nassimjp/pashto-trove-of-words",
-      "category": "dataset",
-      "source": "huggingface",
-      "title": "nassimjp/pashto-trove-of-words",
-      "attempt": 1,
-      "next": "2027-01-02"
-    },
-    {
-      "id": "candidate-hf-dataset-nassimjp-zirak-pashto-thinking-sft",
-      "url": "https://huggingface.co/datasets/nassimjp/Zirak-Pashto-Thinking-SFT",
-      "category": "dataset",
-      "source": "huggingface",
-      "title": "nassimjp/Zirak-Pashto-Thinking-SFT",
-      "attempt": 1,
-      "next": "2027-01-02"
-    },
-    {
-      "id": "candidate-openalex-consonants-in-pashto",
-      "url": "https://doi.org/10.34577/00005085",
-      "category": "paper",
-      "source": "openalex",
-      "title": "Consonants in Pashto",
-      "attempt": 3,
-      "next": "2027-01-02"
-    },
-    {
-      "id": "candidate-openalex-ergativity-in-pashto",
-      "url": "https://doi.org/10.5281/zenodo.5789884",
-      "category": "paper",
-      "source": "openalex",
-      "title": "Ergativity in Pashto",
-      "attempt": 3,
-      "next": "2027-01-02"
-    },
-    {
-      "id": "candidate-openalex-ilm-shaili-package-pashto-pashto",
-      "url": "https://doi.org/10.5281/zenodo.20704658",
-      "category": "paper",
-      "source": "openalex",
-      "title": "ILM Shaili Package — pashto (pashto)",
-      "attempt": 3,
-      "next": "2027-01-02"
     },
     {
       "id": "candidate-openalex-transformation-in-pashto-language-an-analysis-of-pashto-phrases-and-sentences",
-      "url": "https://doi.org/10.58329/criss.v2i4.57",
-      "category": "paper",
       "source": "openalex",
+      "url": "https://doi.org/10.58329/criss.v2i4.57",
       "title": "Transformation in Pashto Language An Analysis of Pashto Phrases and Sentences",
-      "attempt": 1,
-      "next": "2027-01-02"
+      "reason": "unclassified_task",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 0,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 90,
+      "decision": "enrich",
+      "next_check": "2027-01-16"
+    },
+    {
+      "id": "candidate-datacite-code-pashto-stemmer-a-grammar-driven-rule-based-stemmer-for-pashto",
+      "source": "datacite",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25643189",
+      "title": "Pashto Stemmer: A Grammar-Driven Rule-Based Stemmer for Pashto",
+      "reason": "missing_implementation",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 10,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 55,
+      "decision": "hold",
+      "next_check": "2027-01-16"
+    },
+    {
+      "id": "candidate-datacite-dataset-pushto-dictionary-top-1-000-core-pashto-words-open-sample",
+      "source": "datacite",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.24692596",
+      "title": "Pushto Dictionary — Top 1,000 Core Pashto Words (Open Sample)",
+      "failure": "HTTPError",
+      "http_status": 302,
+      "reason": "publisher_unavailable_or_invalid",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 0,
+        "access": 0,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 10,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 35,
+      "decision": "retry",
+      "next_check": "2027-01-09"
+    },
+    {
+      "id": "candidate-datacite-project-transcription-rules-for-arabic-dari-farsi-and-pashto",
+      "source": "datacite",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25529716",
+      "title": "Transcription Rules for Arabic, Dari, Farsi, and Pashto",
+      "failure": "HTTPError",
+      "http_status": 302,
+      "reason": "publisher_unavailable_or_invalid",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 0,
+        "access": 0,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 25,
+      "decision": "retry",
+      "next_check": "2027-01-09"
     },
     {
       "id": "candidate-s2-a-study-on-the-agreement-of-transitive-compounds-in-the-pashto-language",
-      "url": "https://doi.org/10.70436/nussj.v3i04.111",
-      "category": "paper",
       "source": "other",
+      "url": "https://doi.org/10.70436/nussj.v3i04.111",
       "title": "A Study on the Agreement of Transitive Compounds in the Pashto Language",
-      "attempt": 1,
-      "next": "2027-01-02"
+      "reason": "unclassified_task",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 0,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 90,
+      "decision": "enrich",
+      "next_check": "2027-01-16"
     },
     {
       "id": "candidate-s2-paragraph-writing-skills-in-the-pashto-language-structure-types-functions-and-pr",
-      "url": "https://doi.org/10.55544/ijrah.6.5.33",
-      "category": "paper",
       "source": "other",
+      "url": "https://doi.org/10.55544/ijrah.6.5.33",
       "title": "Paragraph Writing Skills in the Pashto Language: Structure, Types, Functions, and Principles",
-      "attempt": 1,
-      "next": "2027-01-02"
+      "reason": "unclassified_task",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 0,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 90,
+      "decision": "enrich",
+      "next_check": "2027-01-16"
     },
     {
       "id": "candidate-s2-pashto-fricatives-in-english-speech-and-x-production-among-yusafzai-undergraduat",
-      "url": "https://doi.org/10.68156/hqmssf94",
-      "category": "paper",
       "source": "other",
+      "url": "https://doi.org/10.68156/hqmssf94",
       "title": "PASHTO FRICATIVES IN ENGLISH SPEECH: /Ħ/ AND /X/ PRODUCTION AMONG YUSAFZAI UNDERGRADUATES IN KHYBER PAKHTUNKHWA, PAKISTAN",
-      "attempt": 1,
-      "next": "2027-01-02"
+      "reason": "publisher_title_mismatch",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 0,
+        "access": 0,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 10,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 35,
+      "decision": "hold",
+      "next_check": "2027-01-16"
     },
     {
       "id": "candidate-s2-pashto-language-development-planning-and-policy",
-      "url": "https://doi.org/10.47175/rielsj.v7i3.1320",
-      "category": "paper",
       "source": "other",
+      "url": "https://doi.org/10.47175/rielsj.v7i3.1320",
       "title": "Pashto Language Development Planning and Policy",
-      "attempt": 1,
-      "next": "2027-01-02"
+      "reason": "unclassified_task",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 0,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 90,
+      "decision": "enrich",
+      "next_check": "2027-01-16"
     },
     {
       "id": "candidate-s2-pashto-language-planning-in-pakistan-1947-2026-from-marginalisation-to-revitalis",
-      "url": "https://doi.org/10.1080/14664208.2026.2775410",
-      "category": "paper",
       "source": "other",
+      "url": "https://doi.org/10.1080/14664208.2026.2775410",
       "title": "Pashto Language Planning in Pakistan (1947–2026): From Marginalisation to Revitalisation",
-      "attempt": 1,
-      "next": "2027-01-02"
+      "reason": "abstract_not_confirmed",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 45,
+      "decision": "hold",
+      "next_check": "2027-01-16"
     },
     {
       "id": "candidate-s2-resource-6f4e94c4e168c3ee",
-      "url": "https://doi.org/10.63468/alrr.165",
-      "category": "paper",
       "source": "other",
+      "url": "https://doi.org/10.63468/alrr.165",
       "title": "په کاکړۍ غاړو او ټپو کښي د پښتو د ادب تيوري څرکونه",
-      "attempt": 1,
-      "next": "2027-01-02"
+      "reason": "abstract_not_confirmed",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 0,
+        "documentation": 0,
+        "terms_or_citation": 0,
+        "task": 0,
+        "metadata": 0,
+        "revision": 0
+      },
+      "score": 45,
+      "decision": "hold",
+      "next_check": "2027-01-16"
     },
     {
       "id": "candidate-s2-the-challenges-of-pashto-dictation-at-schools-of-afghanistan",
-      "url": "https://doi.org/10.36099/ajahss8.9.4",
-      "category": "paper",
       "source": "other",
+      "url": "https://doi.org/10.36099/ajahss8.9.4",
       "title": "The Challenges of Pashto Dictation at Schools of Afghanistan",
-      "attempt": 1,
-      "next": "2027-01-02"
+      "reason": "unclassified_task",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 0,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 90,
+      "decision": "enrich",
+      "next_check": "2027-01-16"
     },
     {
       "id": "candidate-s2-the-technique-of-interior-monologue-in-pashto-narrative",
-      "url": "https://doi.org/10.64394/10.64394/njll.v3i1.79",
-      "category": "paper",
       "source": "other",
+      "url": "https://doi.org/10.64394/10.64394/njll.v3i1.79",
       "title": "The Technique of Interior Monologue in Pashto Narrative",
-      "attempt": 1,
-      "next": "2027-01-02"
+      "reason": "unclassified_task",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 0,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 90,
+      "decision": "enrich",
+      "next_check": "2027-01-16"
     },
     {
       "id": "candidate-s2-the-use-of-polysemous-words-in-the-pashto-language",
-      "url": "https://doi.org/10.70436/nujah.v2i01.24",
-      "category": "paper",
       "source": "other",
+      "url": "https://doi.org/10.70436/nujah.v2i01.24",
       "title": "The Use of Polysemous Words in the Pashto Language",
-      "attempt": 1,
-      "next": "2027-01-02"
-    },
+      "reason": "unclassified_task",
+      "relevance": "specific",
+      "points": {
+        "language": 25,
+        "publisher": 10,
+        "access": 10,
+        "content": 15,
+        "documentation": 10,
+        "terms_or_citation": 10,
+        "task": 0,
+        "metadata": 5,
+        "revision": 5
+      },
+      "score": 90,
+      "decision": "enrich",
+      "next_check": "2027-01-16"
+    }
+  ],
+  "rechecks": [
     {
       "id": "candidate-datacite-code-awesome-afghanistan-datasets-v3-0-normalized-multi-domain-open-database-sqlite-d",
       "url": "https://zenodo.org/doi/10.5281/zenodo.25451830",
@@ -3522,6 +3837,15 @@
       "source": "datacite",
       "title": "Khairullah-Ibrahim-Khail/pashto-toolkit: Pashto Faker v0.1.0",
       "attempt": 3,
+      "next": "2027-01-03"
+    },
+    {
+      "id": "candidate-datacite-code-pashto-faker-a-dependency-free-synthetic-data-generator-for-the-pashto-language",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25895775",
+      "category": "code",
+      "source": "datacite",
+      "title": "Pashto Faker: A Dependency-Free Synthetic Data Generator for the Pashto Language",
+      "attempt": 1,
       "next": "2027-01-03"
     },
     {
@@ -3948,12 +4272,39 @@
       "next": "2027-01-09"
     },
     {
+      "id": "candidate-datacite-code-pashto-stemmer-a-grammar-driven-rule-based-stemmer-for-pashto",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25643188",
+      "category": "code",
+      "source": "datacite",
+      "title": "Pashto Stemmer: A Grammar-Driven Rule-Based Stemmer for Pashto",
+      "attempt": 4,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-datacite-code-pashto-toolkit",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25896345",
+      "category": "code",
+      "source": "datacite",
+      "title": "Pashto Toolkit",
+      "attempt": 1,
+      "next": "2027-01-09"
+    },
+    {
       "id": "candidate-datacite-code-vidya-open-free-offline-learning-app-with-verified-lessons-in-16-languages",
       "url": "https://zenodo.org/doi/10.5281/zenodo.25362563",
       "category": "code",
       "source": "datacite",
       "title": "Vidya Open: free, offline learning app with verified lessons in 16 languages",
       "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-datacite-dataset-pushto-dictionary-top-1-000-core-pashto-words-open-sample",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.24692596",
+      "category": "dataset",
+      "source": "datacite",
+      "title": "Pushto Dictionary — Top 1,000 Core Pashto Words (Open Sample)",
+      "attempt": 4,
       "next": "2027-01-09"
     },
     {
@@ -3990,6 +4341,15 @@
       "source": "datacite",
       "title": "د ویجاړۍ او نا امیدۍ شعرونه: د شخړې او جګړې له امله د غم او بېلتون زغمل",
       "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-datacite-project-transcription-rules-for-arabic-dari-farsi-and-pashto",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25529716",
+      "category": "project",
+      "source": "datacite",
+      "title": "Transcription Rules for Arabic, Dari, Farsi, and Pashto",
+      "attempt": 4,
       "next": "2027-01-09"
     },
     {
@@ -4062,6 +4422,24 @@
       "source": "gitlab",
       "title": "golamrabbiii/Persian-Urdu-Nastaliq-Fonts-Archive",
       "attempt": 2,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-hf-dataset-anwarosmani1-pashtonews-10k",
+      "url": "https://huggingface.co/datasets/anwarosmani1/PashtoNews-10K",
+      "category": "dataset",
+      "source": "huggingface",
+      "title": "anwarosmani1/PashtoNews-10K",
+      "attempt": 1,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-reasoning-2027-jan",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-reasoning-2027-Jan",
+      "category": "dataset",
+      "source": "huggingface",
+      "title": "nassimjp/pashto-reasoning-2027-Jan",
+      "attempt": 1,
       "next": "2027-01-09"
     },
     {
@@ -4173,6 +4551,15 @@
       "next": "2027-01-09"
     },
     {
+      "id": "candidate-hf-model-pashtonlp-lab-pashto-yehrank",
+      "url": "https://huggingface.co/PashtoNLP-Lab/Pashto-YehRank",
+      "category": "model",
+      "source": "huggingface",
+      "title": "PashtoNLP-Lab/Pashto-YehRank",
+      "attempt": 1,
+      "next": "2027-01-09"
+    },
+    {
       "id": "candidate-hf-model-plda-pashto-pashto-spell-corrector-byt5",
       "url": "https://huggingface.co/PLDA-Pashto/pashto-spell-corrector-byt5",
       "category": "model",
@@ -4281,6 +4668,33 @@
       "next": "2027-01-09"
     },
     {
+      "id": "candidate-openalex-consonants-in-pashto",
+      "url": "https://doi.org/10.34577/00005085",
+      "category": "paper",
+      "source": "openalex",
+      "title": "Consonants in Pashto",
+      "attempt": 4,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-openalex-ergativity-in-pashto",
+      "url": "https://doi.org/10.5281/zenodo.5789884",
+      "category": "paper",
+      "source": "openalex",
+      "title": "Ergativity in Pashto",
+      "attempt": 4,
+      "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-openalex-ilm-shaili-package-pashto-pashto",
+      "url": "https://doi.org/10.5281/zenodo.20704658",
+      "category": "paper",
+      "source": "openalex",
+      "title": "ILM Shaili Package — pashto (pashto)",
+      "attempt": 4,
+      "next": "2027-01-09"
+    },
+    {
       "id": "candidate-openalex-learning-pashto-intensive-elementary-and-secondary-pashto-for-students-and-profe",
       "url": "https://kb.osu.edu/bitstream/1811/62188/1/MESC_Pashto_Course_Azami.pdf",
       "category": "paper",
@@ -4342,6 +4756,141 @@
       "title": "د ویجاړۍ او نا امیدۍ شعرونه: د شخړې او جګړې له امله د غم او بېلتون زغمل",
       "attempt": 2,
       "next": "2027-01-09"
+    },
+    {
+      "id": "candidate-datacite-code-pashto-stemmer-a-grammar-driven-rule-based-stemmer-for-pashto",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25643189",
+      "category": "code",
+      "source": "datacite",
+      "title": "Pashto Stemmer: A Grammar-Driven Rule-Based Stemmer for Pashto",
+      "attempt": 2,
+      "next": "2027-01-16"
+    },
+    {
+      "id": "candidate-hf-dataset-hussainshafiq-pashto-sft-mixture",
+      "url": "https://huggingface.co/datasets/hussainshafiq/Pashto-SFT-Mixture",
+      "category": "dataset",
+      "source": "huggingface",
+      "title": "hussainshafiq/Pashto-SFT-Mixture",
+      "attempt": 2,
+      "next": "2027-01-16"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-polish-pashto-sft",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-polish-pashto-sft",
+      "category": "dataset",
+      "source": "huggingface",
+      "title": "nassimjp/pashto-polish-pashto-sft",
+      "attempt": 2,
+      "next": "2027-01-16"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-pashto-trove-of-words",
+      "url": "https://huggingface.co/datasets/nassimjp/pashto-trove-of-words",
+      "category": "dataset",
+      "source": "huggingface",
+      "title": "nassimjp/pashto-trove-of-words",
+      "attempt": 2,
+      "next": "2027-01-16"
+    },
+    {
+      "id": "candidate-hf-dataset-nassimjp-zirak-pashto-thinking-sft",
+      "url": "https://huggingface.co/datasets/nassimjp/Zirak-Pashto-Thinking-SFT",
+      "category": "dataset",
+      "source": "huggingface",
+      "title": "nassimjp/Zirak-Pashto-Thinking-SFT",
+      "attempt": 2,
+      "next": "2027-01-16"
+    },
+    {
+      "id": "candidate-openalex-transformation-in-pashto-language-an-analysis-of-pashto-phrases-and-sentences",
+      "url": "https://doi.org/10.58329/criss.v2i4.57",
+      "category": "paper",
+      "source": "openalex",
+      "title": "Transformation in Pashto Language An Analysis of Pashto Phrases and Sentences",
+      "attempt": 2,
+      "next": "2027-01-16"
+    },
+    {
+      "id": "candidate-s2-a-study-on-the-agreement-of-transitive-compounds-in-the-pashto-language",
+      "url": "https://doi.org/10.70436/nussj.v3i04.111",
+      "category": "paper",
+      "source": "other",
+      "title": "A Study on the Agreement of Transitive Compounds in the Pashto Language",
+      "attempt": 2,
+      "next": "2027-01-16"
+    },
+    {
+      "id": "candidate-s2-paragraph-writing-skills-in-the-pashto-language-structure-types-functions-and-pr",
+      "url": "https://doi.org/10.55544/ijrah.6.5.33",
+      "category": "paper",
+      "source": "other",
+      "title": "Paragraph Writing Skills in the Pashto Language: Structure, Types, Functions, and Principles",
+      "attempt": 2,
+      "next": "2027-01-16"
+    },
+    {
+      "id": "candidate-s2-pashto-fricatives-in-english-speech-and-x-production-among-yusafzai-undergraduat",
+      "url": "https://doi.org/10.68156/hqmssf94",
+      "category": "paper",
+      "source": "other",
+      "title": "PASHTO FRICATIVES IN ENGLISH SPEECH: /Ħ/ AND /X/ PRODUCTION AMONG YUSAFZAI UNDERGRADUATES IN KHYBER PAKHTUNKHWA, PAKISTAN",
+      "attempt": 2,
+      "next": "2027-01-16"
+    },
+    {
+      "id": "candidate-s2-pashto-language-development-planning-and-policy",
+      "url": "https://doi.org/10.47175/rielsj.v7i3.1320",
+      "category": "paper",
+      "source": "other",
+      "title": "Pashto Language Development Planning and Policy",
+      "attempt": 2,
+      "next": "2027-01-16"
+    },
+    {
+      "id": "candidate-s2-pashto-language-planning-in-pakistan-1947-2026-from-marginalisation-to-revitalis",
+      "url": "https://doi.org/10.1080/14664208.2026.2775410",
+      "category": "paper",
+      "source": "other",
+      "title": "Pashto Language Planning in Pakistan (1947–2026): From Marginalisation to Revitalisation",
+      "attempt": 2,
+      "next": "2027-01-16"
+    },
+    {
+      "id": "candidate-s2-resource-6f4e94c4e168c3ee",
+      "url": "https://doi.org/10.63468/alrr.165",
+      "category": "paper",
+      "source": "other",
+      "title": "په کاکړۍ غاړو او ټپو کښي د پښتو د ادب تيوري څرکونه",
+      "attempt": 2,
+      "next": "2027-01-16"
+    },
+    {
+      "id": "candidate-s2-the-challenges-of-pashto-dictation-at-schools-of-afghanistan",
+      "url": "https://doi.org/10.36099/ajahss8.9.4",
+      "category": "paper",
+      "source": "other",
+      "title": "The Challenges of Pashto Dictation at Schools of Afghanistan",
+      "attempt": 2,
+      "next": "2027-01-16"
+    },
+    {
+      "id": "candidate-s2-the-technique-of-interior-monologue-in-pashto-narrative",
+      "url": "https://doi.org/10.64394/10.64394/njll.v3i1.79",
+      "category": "paper",
+      "source": "other",
+      "title": "The Technique of Interior Monologue in Pashto Narrative",
+      "attempt": 2,
+      "next": "2027-01-16"
+    },
+    {
+      "id": "candidate-s2-the-use-of-polysemous-words-in-the-pashto-language",
+      "url": "https://doi.org/10.70436/nujah.v2i01.24",
+      "category": "paper",
+      "source": "other",
+      "title": "The Use of Polysemous Words in the Pashto Language",
+      "attempt": 2,
+      "next": "2027-01-16"
     }
   ],
   "history": {
@@ -4358,7 +4907,8 @@
     "2026-12-29": 371,
     "2026-12-30": 376,
     "2026-12-31": 376,
-    "2027-01-01": 376
+    "2027-01-01": 376,
+    "2027-01-02": 377
   },
   "simulation": false
 }

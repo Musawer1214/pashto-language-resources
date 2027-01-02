@@ -276,6 +276,24 @@
     "url": "https://data.mendeley.com/datasets/x64drybfw4/1",
     "added": "2026-03-10"
   },
+  "candidate-datacite-dataset-kandahari-pashto-lexical-and-pronunciation-corpus-afghanistan": {
+    "url": "https://zenodo.org/doi/10.5281/zenodo.25703650",
+    "added": "2027-01-02",
+    "checked": "2027-01-02",
+    "provider": "zenodo",
+    "facts": {
+      "published": "2026-12-28",
+      "updated": "2026-12-28",
+      "authors": [
+        "Abulazaz Ishaqzai, Ajaz Ahmad"
+      ],
+      "version": "1.0.1",
+      "formats": [
+        "csv"
+      ],
+      "doi": "10.5281/zenodo.25703650"
+    }
+  },
   "candidate-datacite-dataset-navoiy-terra-corpus-v1-0-first-computational-corpus-of-alisher-navoi-works-with-": {
     "url": "https://zenodo.org/doi/10.5281/zenodo.18602634",
     "checked": "2026-12-29",

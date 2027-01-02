@@ -1,6 +1,6 @@
 {
   "version": "1.1.1",
-  "updated_on": "2026-12-30",
+  "updated_on": "2027-01-02",
   "resources": [
     {
       "id": "dataset-google-fleurs",
@@ -9642,6 +9642,38 @@
       },
       "license": "apache-2.0",
       "license_url": "https://huggingface.co/datasets/nassimjp/Confusing-Pashto-Reasoning",
+      "access_type": "open"
+    },
+    {
+      "id": "candidate-datacite-dataset-kandahari-pashto-lexical-and-pronunciation-corpus-afghanistan",
+      "title": "Kandahari Pashto Lexical and Pronunciation Corpus — Afghanistan",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25703650",
+      "category": "dataset",
+      "source": "datacite",
+      "status": "verified",
+      "summary": "Pashto title and description with matching files on Zenodo.",
+      "primary_use": "Check the language split and sampling method for text processing.",
+      "tasks": [
+        "nlp"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "pashto_evidence": {
+        "evidence_text": "Pashto title and description with matching files on Zenodo.",
+        "evidence_url": "https://zenodo.org/records/25703650",
+        "markers": [
+          "pashto"
+        ]
+      },
+      "concept": "25696259",
+      "authors": [
+        "Abulazaz Ishaqzai, Ajaz Ahmad"
+      ],
+      "year": "2026",
+      "license": "cc-by-4.0",
+      "license_url": "https://zenodo.org/records/25703650",
       "access_type": "open"
     }
   ]

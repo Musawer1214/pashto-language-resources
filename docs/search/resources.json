@@ -1,6 +1,6 @@
 {
-  "generated_on": "2026-12-30T00:00:00Z",
-  "count": 189,
+  "generated_on": "2027-01-02T00:00:00Z",
+  "count": 190,
   "resources": [
     {
       "id": "dataset-google-fleurs",
@@ -8669,6 +8669,53 @@
       ],
       "evidence_text": "Pashto language tag and category-specific files verified on Hugging Face.",
       "evidence_url": "https://huggingface.co/datasets/nassimjp/Confusing-Pashto-Reasoning",
+      "markers": [
+        "pashto"
+      ],
+      "signal_origin": "direct",
+      "direct_pashto_signal": true,
+      "quality_flags": [
+        "automated_discovery"
+      ]
+    },
+    {
+      "id": "candidate-datacite-dataset-kandahari-pashto-lexical-and-pronunciation-corpus-afghanistan",
+      "title": "Kandahari Pashto Lexical and Pronunciation Corpus — Afghanistan",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25703650",
+      "category": "dataset",
+      "source": "datacite",
+      "status": "verified",
+      "review_state": "automated_verified",
+      "suggested_tasks": [],
+      "license": "cc-by-4.0",
+      "license_url": "https://zenodo.org/records/25703650",
+      "access_type": "open",
+      "metadata": {
+        "published": "2026-12-28",
+        "updated": "2026-12-28",
+        "authors": [
+          "Abulazaz Ishaqzai, Ajaz Ahmad"
+        ],
+        "version": "1.0.1",
+        "formats": [
+          "csv"
+        ],
+        "doi": "10.5281/zenodo.25703650",
+        "added": "2027-01-02",
+        "checked": "2027-01-02",
+        "provider": "zenodo"
+      },
+      "summary": "Pashto title and description with matching files on Zenodo.",
+      "primary_use": "Check the language split and sampling method for text processing.",
+      "tasks": [
+        "nlp"
+      ],
+      "tags": [
+        "pashto",
+        "dataset"
+      ],
+      "evidence_text": "Pashto title and description with matching files on Zenodo.",
+      "evidence_url": "https://zenodo.org/records/25703650",
       "markers": [
         "pashto"
       ],
